@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#14243b">
-<title>Units, Measurements & Errors — Basics Test</title>
+<title>Units, Measurements & Errors — Mock Test</title>
 <style>
 :root{--navy:#14243b;--navy2:#1d3554;--blue:#2878d0;--blue2:#e8f2ff;--bg:#edf2f7;--card:#fff;--ink:#1c2938;--muted:#66768a;--line:#d9e1ea;--green:#168653;--greenbg:#e5f5ed;--red:#c43b42;--redbg:#fff0f0;--amber:#a66b0b;--amberbg:#fff4d9;--shadow:0 3px 12px #1b355015}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-size:14px;line-height:1.48}
@@ -162,9 +162,9 @@ footer{text-align:center;color:var(--muted);font-size:11px;padding:18px 10px}foo
 </head>
 <body>
 <header>
- <div class="headline"><div class="brand"><h1>SSC CGL ENGLISH • ADVANCED MOCK TEST</h1><p>Pronouns • Word Roots • Vocabulary • Idioms • Spelling</p></div></div>
+ <div class="headline"><div class="brand"><h1>UNITS, MEASUREMENTS & ERRORS</h1><p>Significant Figures • Measurement Errors • Basic Calculations</p></div></div>
  <div class="toolbar">
- <div class="timer" id="timer">00:30</div><span class="stat" id="timerLabel" style="font-weight:700">Total time remaining</span><span class="stat" id="liveScore" style="font-weight:800;white-space:nowrap">Score: 0</span><span class="stat" id="count">0 / 30 answered</span><div class="progress"><span id="progress"></span></div>
+ <div class="timer" id="timer">00:36</div><span class="stat" id="timerLabel" style="font-weight:700">Total time remaining</span><span class="stat" id="liveScore" style="font-weight:800;white-space:nowrap">Score: 0</span><span class="stat" id="count">0 / 30 answered</span><div class="progress"><span id="progress"></span></div>
  <label class="live-language-wrap hidden" id="liveLanguageWrap" title="Change question language while solving">
   <span>Language</span>
   <select id="liveLanguageSelect" aria-label="Question language">
@@ -181,7 +181,7 @@ footer{text-align:center;color:var(--muted);font-size:11px;padding:18px 10px}foo
  </div>
 </header>
 <main>
- <section class="startpanel" id="startPanel"><div><h2>Units, Measurements & Errors — Basics Test</h2><p>30 questions • 60 marks • +2 correct • −0.5 incorrect • 0 unanswered.</p></div><div class="actionrow"><button class="primary" id="startBtn">Start Exam</button><button class="secondary" id="startNewBtn" type="button">Start New Test</button></div></section>
+ <section class="startpanel" id="startPanel"><div><h2>Significant Figures & Errors — Quick Test</h2><p>30 questions • 60 marks • +2 correct • −0.5 incorrect • 0 unanswered.</p></div><div class="actionrow"><button class="primary" id="startBtn">Start Exam</button><button class="secondary" id="startNewBtn" type="button">Start New Test</button></div></section>
  <div class="setupbackdrop" id="setupModal" aria-hidden="true">
   <div class="setupcard" role="dialog" aria-modal="true" aria-labelledby="setupTitle">
    <div class="setup-kicker">TEST SETUP / পরীক্ষার প্রস্তুতি</div>
@@ -189,14 +189,14 @@ footer{text-align:center;color:var(--muted);font-size:11px;padding:18px 10px}foo
    <p class="setup-intro">Choose a timed stage or practise without a time limit.</p>
    <div class="mode-options" role="group" aria-label="Choose practice mode">
     <button type="button" class="mode-option active" id="timedModeBtn" aria-pressed="true">
-     <strong>⏱️ 10 Seconds / Question</strong>
-     <span>Each question has a 10-second countdown and advances automatically.</span>
+     <strong>⏱️ 30 Seconds / Question</strong>
+     <span>Each question has a 36-second countdown and advances automatically.</span>
     </button>
-    <button type="button" class="mode-option" id="untimedModeBtn" aria-pressed="false" style="display:none">
-     <strong>⏱️ 10 Seconds / Question</strong>
-     <span>Each question has a 10-second countdown and advances automatically.</span>
+    <button type="button" class="mode-option" id="untimedModeBtn" style="display:none" aria-pressed="false">
+     <strong>⏱️ 1 Minute / Question</strong>
+     <span>Each question has a 60-second countdown and advances automatically.</span>
     </button>
-    <button type="button" class="mode-option" id="unlimitedModeBtn" aria-pressed="false" style="display:none">
+    <button type="button" class="mode-option" id="unlimitedModeBtn" style="display:none" aria-pressed="false">
      <strong>♾️ Unlimited Practice Mode</strong>
      <span>No countdown and no time limit. Solve every question at your own pace.</span>
     </button>
@@ -212,7 +212,7 @@ footer{text-align:center;color:var(--muted);font-size:11px;padding:18px 10px}foo
     <option value="bilingual" selected>English + বাংলা (Bilingual)</option>
     <option value="bengali">বাংলা (Bengali)</option>
    </select>
-   <div class="timepreview" id="timepreviewWrap"><span>Time limit <small id="timePerQuestion" style="display:block;font-weight:500;color:var(--muted)">10 seconds per question</small></span><strong id="timePreview">30 sec</strong></div>
+   <div class="timepreview" id="timepreviewWrap"><span>Time limit <small id="timePerQuestion" style="display:block;font-weight:500;color:var(--muted)">36 seconds per question</small></span><strong id="timePreview">36 sec</strong></div>
    <div class="setup-actions"><button class="setup-cancel" id="setupCancel">Cancel</button><button class="setup-start" id="setupStart">Begin Exam</button></div>
   </div>
  </div>
@@ -252,427 +252,427 @@ footer{text-align:center;color:var(--muted);font-size:11px;padding:18px 10px}foo
 <script>
 
 "use strict";
-const TEST_KEY="physics|units-measurements-errors|basics-30q-10sec-v2";
+const TEST_KEY="physics|units-measurements-errors|sigfig-errors-calculations-30q-36s-v2";
 const questions=[
   {
-    "topic": "Units, Measurements & Errors",
-    "sub": "Basics Check · 1/30",
-    "q": "Which of the following is a fundamental physical quantity?",
-    "bn": "নিচের কোনটি মৌলিক ভৌত রাশি?",
-    "o": [
-      "Area|||ক্ষেত্রফল",
-      "Speed|||দ্রুতি",
-      "Electric current|||তড়িৎ প্রবাহ",
-      "Density|||ঘনত্ব"
-    ],
-    "a": 2,
-    "e": "Electric current is one of the seven SI base quantities. / তড়িৎ প্রবাহ সাতটি মৌলিক SI রাশির একটি।"
-  },
-  {
-    "topic": "Units, Measurements & Errors",
-    "sub": "Basics Check · 2/30",
-    "q": "Which pair is correctly matched?",
-    "bn": "কোন জোড়াটি সঠিকভাবে মেলানো হয়েছে?",
-    "o": [
-      "Mass — m³|||ভর — m³",
-      "Volume — m³|||আয়তন — m³",
-      "Force — kg|||বল — kg",
-      "Density — m/s|||ঘনত্ব — m/s"
-    ],
-    "a": 1,
-    "e": "Volume has SI unit cubic metre (m³). / আয়তনের SI একক ঘনমিটার (m³)।"
-  },
-  {
-    "topic": "Units, Measurements & Errors",
-    "sub": "Basics Check · 3/30",
-    "q": "Which statement about mass is correct?",
-    "bn": "ভর সম্পর্কে কোন বক্তব্যটি সঠিক?",
-    "o": [
-      "Mass changes on the Moon|||চাঁদে ভর পরিবর্তিত হয়",
-      "Mass is the amount of matter|||ভর হলো পদার্থের পরিমাণ",
-      "Mass measures space occupied|||ভর দখলকৃত স্থান মাপে",
-      "Mass is measured in newton|||ভর নিউটনে মাপা হয়"
-    ],
-    "a": 1,
-    "e": "Mass is the amount of matter and its SI unit is kilogram. / ভর হলো পদার্থের পরিমাণ; SI একক কিলোগ্রাম।"
-  },
-  {
-    "topic": "Units, Measurements & Errors",
-    "sub": "Basics Check · 4/30",
-    "q": "The SI unit of amount of substance is:",
-    "bn": "পদার্থের পরিমাণের SI একক কী?",
-    "o": [
-      "Candela|||ক্যান্ডেলা",
-      "Kelvin|||কেলভিন",
-      "Mole|||মোল",
-      "Ampere|||অ্যাম্পিয়ার"
-    ],
-    "a": 2,
-    "e": "The SI base unit of amount of substance is mole (mol). / পদার্থের পরিমাণের SI মৌলিক একক মোল।"
-  },
-  {
-    "topic": "Units, Measurements & Errors",
-    "sub": "Basics Check · 5/30",
-    "q": "Which symbol is written correctly for kilogram?",
-    "bn": "কিলোগ্রামের সঠিক প্রতীক কোনটি?",
-    "o": [
-      "Kg",
-      "KG",
-      "kg",
-      "kG"
-    ],
-    "a": 2,
-    "e": "The correct SI symbol is kg, with lowercase k and g. / সঠিক প্রতীক kg—দুটিই ছোট হাতের অক্ষর।"
-  },
-  {
-    "topic": "Units, Measurements & Errors",
-    "sub": "Basics Check · 6/30",
-    "q": "Which system uses centimetre, gram and second?",
-    "bn": "কোন পদ্ধতিতে সেন্টিমিটার, গ্রাম ও সেকেন্ড ব্যবহৃত হয়?",
-    "o": [
-      "MKS",
-      "CGS",
-      "FPS",
-      "SI"
-    ],
-    "a": 1,
-    "e": "CGS stands for centimetre–gram–second. / CGS-এর পূর্ণরূপ সেন্টিমিটার–গ্রাম–সেকেন্ড।"
-  },
-  {
-    "topic": "Units, Measurements & Errors",
-    "sub": "Basics Check · 7/30",
-    "q": "FPS is also known as the:",
-    "bn": "FPS পদ্ধতি আর কী নামে পরিচিত?",
-    "o": [
-      "Metric system|||মেট্রিক পদ্ধতি",
-      "Gaussian system|||গাউসীয় পদ্ধতি",
-      "British system|||ব্রিটিশ পদ্ধতি",
-      "International system|||আন্তর্জাতিক পদ্ধতি"
-    ],
-    "a": 2,
-    "e": "FPS is also known as the British system. / FPS ব্রিটিশ পদ্ধতি নামেও পরিচিত।"
-  },
-  {
-    "topic": "Units, Measurements & Errors",
-    "sub": "Basics Check · 8/30",
-    "q": "Which of these is a derived unit?",
-    "bn": "নিচের কোনটি লব্ধ একক?",
-    "o": [
-      "Second (s)|||সেকেন্ড (s)",
-      "Kilogram (kg)|||কিলোগ্রাম (kg)",
-      "Metre (m)|||মিটার (m)",
-      "Metre per second (m/s)|||মিটার প্রতি সেকেন্ড (m/s)"
-    ],
-    "a": 3,
-    "e": "m/s is formed from base units and is a derived unit. / m/s মৌলিক একক থেকে গঠিত লব্ধ একক।"
-  },
-  {
-    "topic": "Units, Measurements & Errors",
-    "sub": "Basics Check · 9/30",
-    "q": "The SI unit of area is:",
-    "bn": "ক্ষেত্রফলের SI একক কী?",
-    "o": [
-      "m|||m",
-      "m²|||m²",
-      "m³|||m³",
-      "m/s|||m/s"
-    ],
-    "a": 1,
-    "e": "Area is length × breadth, so its unit is m². / ক্ষেত্রফল = দৈর্ঘ্য × প্রস্থ; একক m²।"
-  },
-  {
-    "topic": "Units, Measurements & Errors",
-    "sub": "Basics Check · 10/30",
-    "q": "A square has a side of 4 m. Its area is:",
-    "bn": "একটি বর্গের বাহু ৪ মিটার। ক্ষেত্রফল কত?",
-    "o": [
-      "8 m²|||৮ m²",
-      "12 m²|||১২ m²",
-      "16 m²|||১৬ m²",
-      "64 m²|||৬৪ m²"
-    ],
-    "a": 2,
-    "e": "Area = side² = 4² = 16 m². / ক্ষেত্রফল = বাহু² = ১৬ m²।"
-  },
-  {
-    "topic": "Units, Measurements & Errors",
-    "sub": "Basics Check · 11/30",
-    "q": "An object has mass 12 kg and volume 3 m³. Its density is:",
-    "bn": "একটি বস্তুর ভর ১২ kg ও আয়তন ৩ m³। ঘনত্ব কত?",
-    "o": [
-      "4 kg/m³|||৪ kg/m³",
-      "9 kg/m³|||৯ kg/m³",
-      "15 kg/m³|||১৫ kg/m³",
-      "36 kg/m³|||৩৬ kg/m³"
-    ],
-    "a": 0,
-    "e": "Density = mass ÷ volume = 12 ÷ 3 = 4 kg/m³. / ঘনত্ব = ভর ÷ আয়তন = ৪ kg/m³।"
-  },
-  {
-    "topic": "Units, Measurements & Errors",
-    "sub": "Basics Check · 12/30",
-    "q": "Which quantity depends on displacement rather than distance?",
-    "bn": "কোন রাশি দূরত্বের বদলে সরণের উপর নির্ভর করে?",
-    "o": [
-      "Speed|||দ্রুতি",
-      "Average velocity|||গড় বেগ",
-      "Mass|||ভর",
-      "Density|||ঘনত্ব"
-    ],
-    "a": 1,
-    "e": "Average velocity = displacement ÷ time. / গড় বেগ = সরণ ÷ সময়।"
-  },
-  {
-    "topic": "Units, Measurements & Errors",
-    "sub": "Basics Check · 13/30",
-    "q": "A person returns to the starting point. Their total displacement is:",
-    "bn": "কেউ যাত্রা শুরু করার স্থানে ফিরে এলে মোট সরণ কত?",
-    "o": [
-      "Equal to total distance|||মোট দূরত্বের সমান",
-      "Always positive|||সর্বদা ধনাত্মক",
-      "Zero|||শূন্য",
-      "Cannot be zero|||শূন্য হতে পারে না"
-    ],
-    "a": 2,
-    "e": "Final and initial positions are the same, so displacement is zero. / আদি ও অন্তিম অবস্থান একই, তাই সরণ শূন্য।"
-  },
-  {
-    "topic": "Units, Measurements & Errors",
-    "sub": "Basics Check · 14/30",
-    "q": "Which is a scalar quantity?",
-    "bn": "কোনটি অদিক রাশি?",
-    "o": [
-      "Velocity|||বেগ",
-      "Displacement|||সরণ",
-      "Speed|||দ্রুতি",
-      "Acceleration|||ত্বরণ"
-    ],
-    "a": 2,
-    "e": "Speed has magnitude only; velocity, displacement and acceleration are vectors. / দ্রুতির শুধু মান আছে; বাকিগুলি সদিক রাশি।"
-  },
-  {
-    "topic": "Units, Measurements & Errors",
-    "sub": "Basics Check · 15/30",
-    "q": "The SI unit of acceleration is:",
-    "bn": "ত্বরণের SI একক কী?",
-    "o": [
-      "m/s|||m/s",
-      "m/s²|||m/s²",
-      "kg·m/s|||kg·m/s",
-      "N|||N"
-    ],
-    "a": 1,
-    "e": "Acceleration is change in velocity per unit time, giving m/s². / একক সময়ে বেগের পরিবর্তন; একক m/s²।"
-  },
-  {
-    "topic": "Units, Measurements & Errors",
-    "sub": "Basics Check · 16/30",
-    "q": "Velocity changes from 5 m/s to 15 m/s in 5 s. Acceleration is:",
-    "bn": "৫ সেকেন্ডে বেগ ৫ m/s থেকে ১৫ m/s হয়। ত্বরণ কত?",
-    "o": [
-      "1 m/s²|||১ m/s²",
-      "2 m/s²|||২ m/s²",
-      "5 m/s²|||৫ m/s²",
-      "10 m/s²|||১০ m/s²"
-    ],
-    "a": 1,
-    "e": "a = (15 − 5) ÷ 5 = 2 m/s². / ত্বরণ = (১৫−৫) ÷ ৫ = ২ m/s²।"
-  },
-  {
-    "topic": "Units, Measurements & Errors",
-    "sub": "Basics Check · 17/30",
-    "q": "Linear momentum is the product of:",
-    "bn": "রৈখিক ভরবেগ কোন দুটি রাশির গুণফল?",
-    "o": [
-      "Mass and acceleration|||ভর ও ত্বরণ",
-      "Mass and velocity|||ভর ও বেগ",
-      "Force and distance|||বল ও দূরত্ব",
-      "Velocity and time|||বেগ ও সময়"
-    ],
-    "a": 1,
-    "e": "Linear momentum p = mv. / রৈখিক ভরবেগ p = mv।"
-  },
-  {
-    "topic": "Units, Measurements & Errors",
-    "sub": "Basics Check · 18/30",
-    "q": "The SI unit of linear momentum is:",
-    "bn": "রৈখিক ভরবেগের SI একক কী?",
-    "o": [
-      "N|||N",
-      "kg/m³|||kg/m³",
-      "kg·m/s|||kg·m/s",
-      "m/s²|||m/s²"
-    ],
-    "a": 2,
-    "e": "Momentum = mass × velocity, so its unit is kg·m/s. / একক kg·m/s।"
-  },
-  {
-    "topic": "Units, Measurements & Errors",
-    "sub": "Basics Check · 19/30",
-    "q": "A 4 kg body accelerates at 3 m/s². The force is:",
-    "bn": "৪ kg ভরের বস্তুর ত্বরণ ৩ m/s²। বল কত?",
-    "o": [
-      "7 N|||৭ N",
-      "12 N|||১২ N",
-      "1.33 N|||১.৩৩ N",
-      "24 N|||২৪ N"
-    ],
-    "a": 1,
-    "e": "F = ma = 4 × 3 = 12 N. / বল = ৪ × ৩ = ১২ N।"
-  },
-  {
-    "topic": "Units, Measurements & Errors",
-    "sub": "Basics Check · 20/30",
-    "q": "In dimensional formulae, T represents:",
-    "bn": "মাত্রিক সূত্রে T কী বোঝায়?",
-    "o": [
-      "Temperature|||তাপমাত্রা",
-      "Time|||সময়",
-      "Torque|||টর্ক",
-      "Thrust|||থ্রাস্ট"
-    ],
-    "a": 1,
-    "e": "T represents time. / T দ্বারা সময় বোঝায়।"
-  },
-  {
-    "topic": "Units, Measurements & Errors",
-    "sub": "Basics Check · 21/30",
-    "q": "The dimensional formula of force is:",
-    "bn": "বলের মাত্রিক সূত্র কোনটি?",
-    "o": [
-      "[MLT⁻¹]|||[MLT⁻¹]",
-      "[MLT⁻²]|||[MLT⁻²]",
-      "[ML²T⁻²]|||[ML²T⁻²]",
-      "[M⁰LT⁻¹]|||[M⁰LT⁻¹]"
-    ],
-    "a": 1,
-    "e": "Force = mass × acceleration, so [F] = [MLT⁻²]. / বল = ভর × ত্বরণ।"
-  },
-  {
-    "topic": "Units, Measurements & Errors",
-    "sub": "Basics Check · 22/30",
-    "q": "The dimensional formula of area is:",
-    "bn": "ক্ষেত্রফলের মাত্রিক সূত্র কোনটি?",
-    "o": [
-      "[L]|||[L]",
-      "[L²]|||[L²]",
-      "[L³]|||[L³]",
-      "[LT⁻¹]|||[LT⁻¹]"
-    ],
-    "a": 1,
-    "e": "Area = length × length = [L²]. / ক্ষেত্রফলের মাত্রা [L²]।"
-  },
-  {
-    "topic": "Units, Measurements & Errors",
-    "sub": "Basics Check · 23/30",
-    "q": "Accuracy means:",
-    "bn": "Accuracy বা যথার্থতা বলতে কী বোঝায়?",
-    "o": [
-      "Agreement between repeated readings|||বারবার পাঠের মধ্যে সামঞ্জস্য",
-      "Closeness to the true value|||প্রকৃত মানের কাছাকাছি হওয়া",
-      "Smallest scale division|||স্কেলের ক্ষুদ্রতম ভাগ",
-      "Difference between two units|||দুটি এককের পার্থক্য"
-    ],
-    "a": 1,
-    "e": "Accuracy is closeness to the true value. / প্রকৃত মানের নিকটবর্তী হওয়াই যথার্থতা।"
-  },
-  {
-    "topic": "Units, Measurements & Errors",
-    "sub": "Basics Check · 24/30",
-    "q": "Precision means:",
-    "bn": "Precision বা সূক্ষ্মতা বলতে কী বোঝায়?",
-    "o": [
-      "Closeness to true value|||প্রকৃত মানের কাছাকাছি হওয়া",
-      "Agreement between repeated readings|||পুনরাবৃত্ত পাঠগুলির পারস্পরিক সামঞ্জস্য",
-      "Least count only|||শুধু লঘিষ্ঠ গণনা",
-      "Zero error|||শূন্য ত্রুটি"
-    ],
-    "a": 1,
-    "e": "Precision is how closely repeated readings agree. / পুনরাবৃত্ত পাঠের সামঞ্জস্যই সূক্ষ্মতা।"
-  },
-  {
-    "topic": "Units, Measurements & Errors",
-    "sub": "Basics Check · 25/30",
-    "q": "An error that occurs irregularly is:",
-    "bn": "যে ত্রুটি অনিয়মিতভাবে ঘটে তা কী?",
-    "o": [
-      "Systematic error|||পদ্ধতিগত ত্রুটি",
-      "Random error|||আকস্মিক ত্রুটি",
-      "Least count error|||লঘিষ্ঠ গণনাজনিত ত্রুটি",
-      "Fixed error|||স্থির ত্রুটি"
-    ],
-    "a": 1,
-    "e": "Random errors occur irregularly. / আকস্মিক ত্রুটি অনিয়মিতভাবে ঘটে।"
-  },
-  {
-    "topic": "Units, Measurements & Errors",
-    "sub": "Basics Check · 26/30",
-    "q": "An error that occurs in one direction (+ or −) is:",
-    "bn": "একই দিকে (+ অথবা −) ঘটে এমন ত্রুটি কোনটি?",
-    "o": [
-      "Random error|||আকস্মিক ত্রুটি",
-      "Systematic error|||পদ্ধতিগত ত্রুটি",
-      "Least count error|||লঘিষ্ঠ গণনাজনিত ত্রুটি",
-      "Reading average|||গড় পাঠ"
-    ],
-    "a": 1,
-    "e": "Systematic error acts in one direction. / পদ্ধতিগত ত্রুটি একদিকে কাজ করে।"
-  },
-  {
-    "topic": "Units, Measurements & Errors",
-    "sub": "Basics Check · 27/30",
-    "q": "Mean absolute error is:",
-    "bn": "গড় পরম ত্রুটি কীভাবে নির্ণয় করা হয়?",
-    "o": [
-      "Largest error × readings|||সর্বাধিক ত্রুটি × পাঠসংখ্যা",
-      "Sum of absolute errors ÷ number of observations|||পরম ত্রুটির যোগফল ÷ পর্যবেক্ষণের সংখ্যা",
-      "Mean value ÷ errors|||গড় মান ÷ ত্রুটি",
-      "True value − unit|||প্রকৃত মান − একক"
-    ],
-    "a": 1,
-    "e": "Mean absolute error is the average of absolute errors. / পরম ত্রুটিগুলির গড়ই গড় পরম ত্রুটি।"
-  },
-  {
-    "topic": "Units, Measurements & Errors",
-    "sub": "Basics Check · 28/30",
-    "q": "If mean absolute error = 0.2 and mean value = 10, relative error is:",
-    "bn": "গড় পরম ত্রুটি ০.২ এবং গড় মান ১০ হলে আপেক্ষিক ত্রুটি কত?",
-    "o": [
-      "0.2|||০.২",
-      "0.02|||০.০২",
-      "2|||২",
-      "20|||২০"
-    ],
-    "a": 1,
-    "e": "Relative error = 0.2 ÷ 10 = 0.02. / আপেক্ষিক ত্রুটি = ০.০২।"
-  },
-  {
-    "topic": "Units, Measurements & Errors",
-    "sub": "Basics Check · 29/30",
-    "q": "How many significant figures are in 0.00450?",
-    "bn": "0.00450 সংখ্যাটিতে কয়টি সার্থক অঙ্ক আছে?",
+    "topic": "Significant Figures & Measurement Errors",
+    "sub": "Quick Check · 1/30",
+    "q": "How many significant figures are in 40.000?",
+    "bn": "40.000 সংখ্যাটিতে কয়টি সার্থক অঙ্ক আছে?",
     "o": [
       "2|||২",
       "3|||৩",
-      "4|||৪",
-      "5|||৫"
+      "5|||৫",
+      "4|||৪"
     ],
-    "a": 1,
-    "e": "Leading zeros are not significant; the trailing decimal zero is significant. / শুরুর শূন্যগুলি গণ্য নয়, দশমিকের পরের শেষ শূন্যটি গণ্য।"
+    "a": 2,
+    "e": "All zeros after the decimal point are significant here. Total = 5. / দশমিকের পরের সব শূন্য সার্থক; মোট ৫টি।"
   },
   {
-    "topic": "Units, Measurements & Errors",
-    "sub": "Basics Check · 30/30",
-    "q": "In addition and subtraction, the final result is rounded according to the fewest:",
-    "bn": "যোগ ও বিয়োগে চূড়ান্ত ফল কোনটির সর্বনিম্ন সংখ্যার ভিত্তিতে রাউন্ড করা হয়?",
+    "topic": "Significant Figures & Measurement Errors",
+    "sub": "Quick Check · 2/30",
+    "q": "How many significant figures are in 0.00670?",
+    "bn": "0.00670 সংখ্যাটিতে কয়টি সার্থক অঙ্ক আছে?",
     "o": [
-      "Significant figures|||সার্থক অঙ্ক",
-      "Decimal places|||দশমিক স্থান",
-      "Digits before decimal|||দশমিকের আগের অঙ্ক",
-      "Units|||একক"
+      "2|||২",
+      "4|||৪",
+      "3|||৩",
+      "5|||৫"
+    ],
+    "a": 2,
+    "e": "Leading zeros are not significant; the final decimal zero is significant. Total = 3. / শুরুর শূন্য গণ্য নয়; শেষ শূন্যটি গণ্য।"
+  },
+  {
+    "topic": "Significant Figures & Measurement Errors",
+    "sub": "Quick Check · 3/30",
+    "q": "How many significant figures are in 305.08?",
+    "bn": "305.08 সংখ্যাটিতে কয়টি সার্থক অঙ্ক আছে?",
+    "o": [
+      "3|||৩",
+      "5|||৫",
+      "4|||৪",
+      "6|||৬"
     ],
     "a": 1,
-    "e": "For addition/subtraction, use the fewest decimal places. / যোগ-বিয়োগে সর্বনিম্ন দশমিক স্থানের নিয়ম মানা হয়।"
+    "e": "Zeros between non-zero digits are significant. Total = 5. / অশূন্য অঙ্কের মাঝের শূন্য সার্থক।"
+  },
+  {
+    "topic": "Significant Figures & Measurement Errors",
+    "sub": "Quick Check · 4/30",
+    "q": "How many significant figures are in 4500, written without a decimal point?",
+    "bn": "দশমিক বিন্দু ছাড়া লেখা 4500-এ কয়টি সার্থক অঙ্ক আছে?",
+    "o": [
+      "1|||১",
+      "3|||৩",
+      "2|||২",
+      "4|||৪"
+    ],
+    "a": 2,
+    "e": "Trailing zeros in a whole number without a decimal point are not counted under the stated rule. / দশমিকবিহীন পূর্ণসংখ্যার শেষের শূন্য গণ্য নয়।"
+  },
+  {
+    "topic": "Significant Figures & Measurement Errors",
+    "sub": "Quick Check · 5/30",
+    "q": "How many significant figures are in 45.00?",
+    "bn": "45.00 সংখ্যাটিতে কয়টি সার্থক অঙ্ক আছে?",
+    "o": [
+      "2|||২",
+      "3|||৩",
+      "5|||৫",
+      "4|||৪"
+    ],
+    "a": 3,
+    "e": "Trailing zeros after a decimal point are significant. Total = 4. / দশমিকের পরের শেষের শূন্য সার্থক।"
+  },
+  {
+    "topic": "Significant Figures & Measurement Errors",
+    "sub": "Quick Check · 6/30",
+    "q": "How many significant figures are in 0.000809?",
+    "bn": "0.000809 সংখ্যাটিতে কয়টি সার্থক অঙ্ক আছে?",
+    "o": [
+      "2|||২",
+      "4|||৪",
+      "3|||৩",
+      "5|||৫"
+    ],
+    "a": 2,
+    "e": "Leading zeros are not significant; the zero between 8 and 9 is significant. Total = 3. / শুরুর শূন্য বাদ, ৮ ও ৯-এর মাঝের শূন্য গণ্য।"
+  },
+  {
+    "topic": "Significant Figures & Measurement Errors",
+    "sub": "Quick Check · 7/30",
+    "q": "How many significant figures are in 2.0300?",
+    "bn": "2.0300 সংখ্যাটিতে কয়টি সার্থক অঙ্ক আছে?",
+    "o": [
+      "3|||৩",
+      "4|||৪",
+      "5|||৫",
+      "6|||৬"
+    ],
+    "a": 2,
+    "e": "The interior zero and both trailing decimal zeros are significant. Total = 5. / মাঝের শূন্য ও দশমিকের পরের শেষের শূন্যগুলি সার্থক।"
+  },
+  {
+    "topic": "Significant Figures & Measurement Errors",
+    "sub": "Quick Check · 8/30",
+    "q": "How many significant figures are in 700.0?",
+    "bn": "700.0 সংখ্যাটিতে কয়টি সার্থক অঙ্ক আছে?",
+    "o": [
+      "1|||১",
+      "2|||২",
+      "3|||৩",
+      "4|||৪"
+    ],
+    "a": 3,
+    "e": "The decimal point makes the trailing zeros significant. Total = 4. / দশমিক বিন্দুর কারণে শেষের শূন্যগুলিও সার্থক।"
+  },
+  {
+    "topic": "Significant Figures & Measurement Errors",
+    "sub": "Quick Check · 9/30",
+    "q": "How many significant figures are in 0.05060?",
+    "bn": "0.05060 সংখ্যাটিতে কয়টি সার্থক অঙ্ক আছে?",
+    "o": [
+      "4|||৪",
+      "3|||৩",
+      "5|||৫",
+      "2|||২"
+    ],
+    "a": 0,
+    "e": "The leading zeros are not significant; 5, 0, 6 and the final 0 are significant. / সার্থক অঙ্ক ৪টি।"
+  },
+  {
+    "topic": "Significant Figures & Measurement Errors",
+    "sub": "Quick Check · 10/30",
+    "q": "A length is 2.308 m. After conversion to 230.8 cm, how many significant figures remain?",
+    "bn": "2.308 m-কে 230.8 cm-এ রূপান্তর করলে কয়টি সার্থক অঙ্ক থাকবে?",
+    "o": [
+      "3|||৩",
+      "4|||৪",
+      "5|||৫",
+      "6|||৬"
+    ],
+    "a": 1,
+    "e": "Changing units does not change the number of significant figures. / একক পরিবর্তনে সার্থক অঙ্কের সংখ্যা বদলায় না।"
+  },
+  {
+    "topic": "Significant Figures & Measurement Errors",
+    "sub": "Quick Check · 11/30",
+    "q": "What is 12.11 + 18.0 + 1.013, rounded correctly?",
+    "bn": "12.11 + 18.0 + 1.013-এর সঠিকভাবে রাউন্ড করা ফল কত?",
+    "o": [
+      "31.123|||31.123",
+      "31.12|||31.12",
+      "31.1|||31.1",
+      "31|||31"
+    ],
+    "a": 2,
+    "e": "The fewest decimal places is 1 (18.0), so 31.123 rounds to 31.1. / সর্বনিম্ন দশমিক স্থান ১টি, তাই ফল 31.1।"
+  },
+  {
+    "topic": "Significant Figures & Measurement Errors",
+    "sub": "Quick Check · 12/30",
+    "q": "Calculate 4.5 × 2.34 using significant-figure rules.",
+    "bn": "সার্থক অঙ্কের নিয়ম মেনে 4.5 × 2.34 নির্ণয় করো।",
+    "o": [
+      "10.53|||10.53",
+      "10.5|||10.5",
+      "11|||11",
+      "10|||10"
+    ],
+    "a": 2,
+    "e": "4.5 has 2 significant figures; 10.53 rounds to 2 significant figures = 11. / 4.5-এ ২টি সার্থক অঙ্ক; ফল ১১।"
+  },
+  {
+    "topic": "Significant Figures & Measurement Errors",
+    "sub": "Quick Check · 13/30",
+    "q": "Calculate 4.56 × 1.4 with the correct significant figures.",
+    "bn": "সঠিক সার্থক অঙ্ক রেখে 4.56 × 1.4 নির্ণয় করো।",
+    "o": [
+      "6.384|||6.384",
+      "6.38|||6.38",
+      "6.4|||6.4",
+      "6.|||6."
+    ],
+    "a": 2,
+    "e": "1.4 has 2 significant figures; 6.384 rounds to 6.4. / সর্বনিম্ন ২টি সার্থক অঙ্ক, তাই 6.4।"
+  },
+  {
+    "topic": "Significant Figures & Measurement Errors",
+    "sub": "Quick Check · 14/30",
+    "q": "Calculate 12.0 ÷ 3.0 with the correct significant figures.",
+    "bn": "সঠিক সার্থক অঙ্ক রেখে 12.0 ÷ 3.0 নির্ণয় করো।",
+    "o": [
+      "4|||4",
+      "4.0|||4.0",
+      "4.00|||4.00",
+      "40|||40"
+    ],
+    "a": 1,
+    "e": "Both values have 2 significant figures, so write the result as 4.0. / উভয় সংখ্যায় ২টি সার্থক অঙ্ক, তাই 4.0।"
+  },
+  {
+    "topic": "Significant Figures & Measurement Errors",
+    "sub": "Quick Check · 15/30",
+    "q": "What is the absolute error if the true value is 25.0 cm and the measured value is 24.6 cm?",
+    "bn": "প্রকৃত মান 25.0 cm এবং পরিমাপকৃত মান 24.6 cm হলে পরম ত্রুটি কত?",
+    "o": [
+      "0.2 cm|||0.2 cm",
+      "0.4 cm|||0.4 cm",
+      "0.6 cm|||0.6 cm",
+      "1.4 cm|||1.4 cm"
+    ],
+    "a": 1,
+    "e": "Absolute error = |25.0 − 24.6| = 0.4 cm. / পরম ত্রুটি = 0.4 cm।"
+  },
+  {
+    "topic": "Significant Figures & Measurement Errors",
+    "sub": "Quick Check · 16/30",
+    "q": "Three absolute errors are 0.2 cm, 0.1 cm and 0.3 cm. What is the mean absolute error?",
+    "bn": "তিনটি পরম ত্রুটি 0.2 cm, 0.1 cm ও 0.3 cm। গড় পরম ত্রুটি কত?",
+    "o": [
+      "0.1 cm|||0.1 cm",
+      "0.2 cm|||0.2 cm",
+      "0.3 cm|||0.3 cm",
+      "0.6 cm|||0.6 cm"
+    ],
+    "a": 1,
+    "e": "Mean absolute error = (0.2 + 0.1 + 0.3) ÷ 3 = 0.2 cm. / গড় পরম ত্রুটি 0.2 cm।"
+  },
+  {
+    "topic": "Significant Figures & Measurement Errors",
+    "sub": "Quick Check · 17/30",
+    "q": "If mean absolute error is 0.5 cm and mean value is 25 cm, what is the relative error?",
+    "bn": "গড় পরম ত্রুটি 0.5 cm এবং গড় মান 25 cm হলে আপেক্ষিক ত্রুটি কত?",
+    "o": [
+      "0.2|||0.2",
+      "0.02|||0.02",
+      "0.002|||0.002",
+      "2|||2"
+    ],
+    "a": 1,
+    "e": "Relative error = 0.5 ÷ 25 = 0.02. / আপেক্ষিক ত্রুটি 0.02।"
+  },
+  {
+    "topic": "Significant Figures & Measurement Errors",
+    "sub": "Quick Check · 18/30",
+    "q": "If the relative error is 0.04, what is the percentage error?",
+    "bn": "আপেক্ষিক ত্রুটি 0.04 হলে শতকরা ত্রুটি কত?",
+    "o": [
+      "0.4%|||০.৪%",
+      "4%|||৪%",
+      "40%|||৪০%",
+      "0.04%|||০.০৪%"
+    ],
+    "a": 1,
+    "e": "Percentage error = 0.04 × 100 = 4%. / শতকরা ত্রুটি ৪%।"
+  },
+  {
+    "topic": "Significant Figures & Measurement Errors",
+    "sub": "Quick Check · 19/30",
+    "q": "Readings are 9.8 cm, 10.0 cm and 10.2 cm. What is their mean value?",
+    "bn": "পাঠগুলি 9.8 cm, 10.0 cm ও 10.2 cm। গড় মান কত?",
+    "o": [
+      "9.8 cm|||9.8 cm",
+      "9.9 cm|||9.9 cm",
+      "10.0 cm|||10.0 cm",
+      "10.2 cm|||10.2 cm"
+    ],
+    "a": 2,
+    "e": "Mean = (9.8 + 10.0 + 10.2) ÷ 3 = 10.0 cm. / গড় মান 10.0 cm।"
+  },
+  {
+    "topic": "Significant Figures & Measurement Errors",
+    "sub": "Quick Check · 20/30",
+    "q": "Which type of error occurs irregularly due to changing conditions such as wind or humidity?",
+    "bn": "বাতাস বা আর্দ্রতার পরিবর্তনে অনিয়মিতভাবে কোন ধরনের ত্রুটি ঘটে?",
+    "o": [
+      "Systematic error|||পদ্ধতিগত ত্রুটি",
+      "Random error|||আকস্মিক ত্রুটি",
+      "Least count error|||লঘিষ্ঠ গণনাজনিত ত্রুটি",
+      "Zero error|||শূন্য ত্রুটি"
+    ],
+    "a": 1,
+    "e": "Random errors occur irregularly and may vary in sign. / আকস্মিক ত্রুটি অনিয়মিতভাবে ঘটে।"
+  },
+  {
+    "topic": "Basic Formula Calculations",
+    "sub": "Quick Check · 21/30",
+    "q": "A rectangle is 6 m long and 4 m wide. Find its area.",
+    "bn": "একটি আয়তক্ষেত্রের দৈর্ঘ্য ৬ m ও প্রস্থ ৪ m। ক্ষেত্রফল কত?",
+    "o": [
+      "10 m²|||10 m²",
+      "20 m²|||20 m²",
+      "24 m²|||24 m²",
+      "48 m²|||48 m²"
+    ],
+    "a": 2,
+    "e": "Area = length × breadth = 6 × 4 = 24 m². / ক্ষেত্রফল ২৪ m²।"
+  },
+  {
+    "topic": "Basic Formula Calculations",
+    "sub": "Quick Check · 22/30",
+    "q": "A triangle has base 10 m and height 6 m. Find its area.",
+    "bn": "একটি ত্রিভুজের ভূমি ১০ m ও উচ্চতা ৬ m। ক্ষেত্রফল কত?",
+    "o": [
+      "60 m²|||60 m²",
+      "30 m²|||30 m²",
+      "16 m²|||16 m²",
+      "25 m²|||25 m²"
+    ],
+    "a": 1,
+    "e": "Area = ½ × base × height = ½ × 10 × 6 = 30 m². / ক্ষেত্রফল ৩০ m²।"
+  },
+  {
+    "topic": "Basic Formula Calculations",
+    "sub": "Quick Check · 23/30",
+    "q": "A cuboid measures 5 m × 2 m × 3 m. What is its volume?",
+    "bn": "একটি ঘনায়তের মাপ ৫ m × ২ m × ৩ m। আয়তন কত?",
+    "o": [
+      "10 m³|||10 m³",
+      "15 m³|||15 m³",
+      "30 m³|||30 m³",
+      "60 m³|||60 m³"
+    ],
+    "a": 2,
+    "e": "Volume = l × b × h = 5 × 2 × 3 = 30 m³. / আয়তন ৩০ m³।"
+  },
+  {
+    "topic": "Basic Formula Calculations",
+    "sub": "Quick Check · 24/30",
+    "q": "A body has mass 18 kg and volume 3 m³. Find its density.",
+    "bn": "একটি বস্তুর ভর ১৮ kg ও আয়তন ৩ m³। ঘনত্ব কত?",
+    "o": [
+      "3 kg/m³|||3 kg/m³",
+      "6 kg/m³|||6 kg/m³",
+      "15 kg/m³|||15 kg/m³",
+      "54 kg/m³|||54 kg/m³"
+    ],
+    "a": 1,
+    "e": "Density = mass ÷ volume = 18 ÷ 3 = 6 kg/m³. / ঘনত্ব ৬ kg/m³।"
+  },
+  {
+    "topic": "Basic Formula Calculations",
+    "sub": "Quick Check · 25/30",
+    "q": "A person travels 150 m in 30 s. What is the average speed?",
+    "bn": "একজন ৩০ s-এ ১৫০ m অতিক্রম করেন। গড় দ্রুতি কত?",
+    "o": [
+      "3 m/s|||3 m/s",
+      "5 m/s|||5 m/s",
+      "30 m/s|||30 m/s",
+      "180 m/s|||180 m/s"
+    ],
+    "a": 1,
+    "e": "Average speed = distance ÷ time = 150 ÷ 30 = 5 m/s. / গড় দ্রুতি ৫ m/s।"
+  },
+  {
+    "topic": "Basic Formula Calculations",
+    "sub": "Quick Check · 26/30",
+    "q": "Velocity changes from 8 m/s to 20 m/s in 4 s. Find acceleration.",
+    "bn": "৪ s-এ বেগ ৮ m/s থেকে ২০ m/s হয়। ত্বরণ কত?",
+    "o": [
+      "2 m/s²|||2 m/s²",
+      "3 m/s²|||3 m/s²",
+      "4 m/s²|||4 m/s²",
+      "7 m/s²|||7 m/s²"
+    ],
+    "a": 1,
+    "e": "Acceleration = (20 − 8) ÷ 4 = 3 m/s². / ত্বরণ ৩ m/s²।"
+  },
+  {
+    "topic": "Basic Formula Calculations",
+    "sub": "Quick Check · 27/30",
+    "q": "A 4 kg object moves at 6 m/s. Find its momentum.",
+    "bn": "৪ kg ভরের বস্তু ৬ m/s বেগে চলছে। ভরবেগ কত?",
+    "o": [
+      "10 kg·m/s|||10 kg·m/s",
+      "24 kg·m/s|||24 kg·m/s",
+      "2 kg·m/s|||2 kg·m/s",
+      "48 kg·m/s|||48 kg·m/s"
+    ],
+    "a": 1,
+    "e": "Momentum = mass × velocity = 4 × 6 = 24 kg·m/s. / ভরবেগ ২৪ kg·m/s।"
+  },
+  {
+    "topic": "Basic Formula Calculations",
+    "sub": "Quick Check · 28/30",
+    "q": "A 7 kg body accelerates at 2 m/s². Find the force.",
+    "bn": "৭ kg ভরের বস্তুর ত্বরণ ২ m/s²। বল কত?",
+    "o": [
+      "9 N|||9 N",
+      "14 N|||14 N",
+      "3.5 N|||3.5 N",
+      "28 N|||28 N"
+    ],
+    "a": 1,
+    "e": "Force = mass × acceleration = 7 × 2 = 14 N. / বল ১৪ N।"
+  },
+  {
+    "topic": "Basic Formula Calculations",
+    "sub": "Quick Check · 29/30",
+    "q": "A person walks 12 m east and then 12 m west back to the start in 12 s. What is average velocity?",
+    "bn": "একজন ১২ m পূর্বে গিয়ে ১২ m পশ্চিমে শুরুর স্থানে ফেরেন; সময় ১২ s। গড় বেগ কত?",
+    "o": [
+      "0 m/s|||0 m/s",
+      "1 m/s east|||1 m/s পূর্বে",
+      "2 m/s|||2 m/s",
+      "24 m/s|||24 m/s"
+    ],
+    "a": 0,
+    "e": "Total displacement is zero, so average velocity = 0 ÷ 12 = 0 m/s. / মোট সরণ শূন্য, তাই গড় বেগ ০।"
+  },
+  {
+    "topic": "Basic Formula Calculations",
+    "sub": "Quick Check · 30/30",
+    "q": "A 7 kg body accelerates at 2 m/s². Find the force.",
+    "bn": "৭ kg ভরের বস্তুর ত্বরণ ২ m/s²। বল কত?",
+    "o": [
+      "9 N|||9 N",
+      "14 N|||14 N",
+      "3.5 N|||3.5 N",
+      "28 N|||28 N"
+    ],
+    "a": 1,
+    "e": "Force = mass × acceleration = 7 × 2 = 14 N. / বল ১৪ N।"
   }
 ];
 const sourceQuestions=questions.map((q,i)=>({...q,_sourceIndex:i}));
@@ -727,7 +727,7 @@ function optionLabel(op){
  if(language==="english")return english;
  return bengali?`${english} / ${bengali}`:english;
 }
-let answers=Array(questions.length).fill(null),burned=Array(questions.length).fill(false),review=Array(questions.length).fill(false),viewed=Array(questions.length).fill(false),times=Array(questions.length).fill(0),expired=Array(questions.length).fill(false),started=false,submitted=false,untimedMode=false,selectedMode="stage30",remaining=10,stageSeconds=10,questionRemaining=Array(questions.length).fill(10),lastTick=Date.now(),difficulty="medium",language="bilingual",activeQ=0,currentQuestion=0,observer=null,soundOn=true,audioCtx=null,timerId=null,modalAction=null;
+let answers=Array(questions.length).fill(null),burned=Array(questions.length).fill(false),review=Array(questions.length).fill(false),viewed=Array(questions.length).fill(false),times=Array(questions.length).fill(0),expired=Array(questions.length).fill(false),started=false,submitted=false,untimedMode=false,selectedMode="timed",remaining=30,stageSeconds=36,questionRemaining=Array(questions.length).fill(36),lastTick=Date.now(),difficulty="medium",language="bilingual",activeQ=0,currentQuestion=0,observer=null,soundOn=true,audioCtx=null,timerId=null,modalAction=null;
 let notebook=loadNotebook();
 function loadAttempt(){try{return JSON.parse(localStorage.getItem(TEST_KEY+"|attempt")||"null")}catch(e){return null}}
 function saveAttempt(){if(submitted)return;try{localStorage.setItem(TEST_KEY+"|attempt",JSON.stringify({answers,burned,review,viewed,times,expired,remaining:Math.max(0,Number(remaining)||0),stageSeconds,questionRemaining,started,untimedMode,difficulty,language,currentQuestion,questionOrder:questions.map(q=>q._sourceIndex),optionOrders:questions.map(q=>({o:[...q.o],a:q.a}))}))}catch(e){}}
@@ -741,10 +741,10 @@ function restoreAttempt(){
  viewed=Array.isArray(a.viewed)?a.viewed:viewed;
  times=Array.isArray(a.times)&&a.times.length===questions.length?a.times:times;
  expired=Array.isArray(a.expired)&&a.expired.length===questions.length?a.expired:expired;
- stageSeconds=10; questionRemaining=Array.isArray(a.questionRemaining)&&a.questionRemaining.length===questions.length?a.questionRemaining:Array(questions.length).fill(stageSeconds); remaining=Math.max(0,Number(questionRemaining[currentQuestion])||0);
+ stageSeconds=36; questionRemaining=Array.isArray(a.questionRemaining)&&a.questionRemaining.length===questions.length?a.questionRemaining:Array(questions.length).fill(stageSeconds); remaining=Math.max(0,Number(questionRemaining[currentQuestion])||0);
  difficulty="medium";
  untimedMode=!!a.untimedMode;
- selectedMode="stage30"; untimedMode=false;
+ selectedMode=untimedMode?"unlimited":(Number(a.stageSeconds)===60?"stage60":"stage30");
  language=["english","bilingual","bengali"].includes(a.language)?a.language:"bilingual";
  currentQuestion=Math.max(0,Math.min(questions.length-1,Number(a.currentQuestion)||0));
  $("#levelSelect").value=difficulty;
@@ -921,16 +921,16 @@ function updateSetupPreview(){
   $("#timePerQuestion").textContent="No time limit";
   $("#levelHint").textContent="Unlimited practice: take as much time as you need. No countdown or automatic advancement.";
  }else{
-  const sec=10;
+  const sec=36;
   $("#timePreview").textContent=sec+" sec";
   $("#timePerQuestion").textContent=sec+" seconds per question";
   $("#levelHint").textContent="Each question gets its own "+sec+"-second countdown. On timeout, the test moves to the next question.";
  }
 }
 function setPracticeMode(mode){
- selectedMode="stage30";
- untimedMode=false;
- stageSeconds=10;
+ selectedMode=["stage30","stage60","unlimited"].includes(mode)?mode:"stage30";
+ untimedMode=selectedMode==="unlimited";
+ stageSeconds=36;
  $("#timedModeBtn").classList.toggle("active",selectedMode==="stage30");
  $("#untimedModeBtn").classList.toggle("active",selectedMode==="stage60");
  $("#unlimitedModeBtn").classList.toggle("active",untimedMode);
@@ -946,7 +946,7 @@ function openSetup(){
  if(started)return;
  const saved=loadAttempt();
  const resumable=!!(saved&&saved.started&&Array.isArray(saved.answers)&&saved.answers.length===questions.length&&Array.isArray(saved.questionRemaining));
- setPracticeMode(resumable?(saved.untimedMode?"unlimited":("stage30")):"stage30");
+ setPracticeMode(resumable?(saved.untimedMode?"unlimited":(Number(saved.stageSeconds)===60?"stage60":"stage30")):"stage30");
  $("#setupModal").classList.add("show");$("#setupModal").setAttribute("aria-hidden","false");updateSetupPreview()
 }
 function start(){
@@ -954,10 +954,10 @@ function start(){
  const saved=loadAttempt();
  const resuming=!!(saved&&saved.started&&Array.isArray(saved.answers)&&saved.answers.length===questions.length&&Array.isArray(saved.questionRemaining));
  if(!resuming){
-  stageSeconds=10;
+  stageSeconds=36;
   untimedMode=selectedMode==="unlimited";
   expired=Array(questions.length).fill(false);
-  questionRemaining=Array(questions.length).fill(stageSeconds);
+  questionRemaining=Array(questions.length).fill(36);
   remaining=stageSeconds;
   answers=Array(questions.length).fill(null);
   burned=Array(questions.length).fill(false);
@@ -966,9 +966,9 @@ function start(){
   times=Array(questions.length).fill(0);
   currentQuestion=0;
  }else{
-  stageSeconds=10;
+  stageSeconds=36;
   untimedMode=!!saved.untimedMode;
-  selectedMode="stage30"; untimedMode=false;
+  selectedMode=untimedMode?"unlimited":(stageSeconds===60?"stage60":"stage30");
   expired=Array.isArray(saved.expired)&&saved.expired.length===questions.length?saved.expired:expired;
   questionRemaining=saved.questionRemaining;
   answers=saved.answers;
@@ -1241,7 +1241,7 @@ function resetToLanding(){
  review=Array(questions.length).fill(false);
  viewed=Array(questions.length).fill(false);
  times=Array(questions.length).fill(0);expired=Array(questions.length).fill(false);
- started=false;submitted=false;untimedMode=selectedMode==="unlimited";stageSeconds=10;remaining=untimedMode?0:stageSeconds;questionRemaining=Array(questions.length).fill(stageSeconds);
+ started=false;submitted=false;untimedMode=selectedMode==="unlimited";stageSeconds=36;remaining=untimedMode?0:stageSeconds;questionRemaining=Array(questions.length).fill(36);
  activeQ=0;currentQuestion=0;lastTick=Date.now();
  $("#results").style.display="none";
  $("#examLayout").classList.add("hidden");
