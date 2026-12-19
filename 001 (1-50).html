@@ -1,0 +1,3258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#14243b">
+<title>Pipes & Cisterns — All Types Covered for SSC CGL</title>
+<style>
+:root{--navy:#14243b;--navy2:#1d3554;--blue:#2878d0;--blue2:#e8f2ff;--bg:#edf2f7;--card:#fff;--ink:#1c2938;--muted:#66768a;--line:#d9e1ea;--green:#168653;--greenbg:#e5f5ed;--red:#c43b42;--redbg:#fff0f0;--amber:#a66b0b;--amberbg:#fff4d9;--shadow:0 3px 12px #1b355015}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-size:14px;line-height:1.48}
+body.dark{--bg:#101923;--card:#1a2735;--ink:#e8eef5;--muted:#a7b5c5;--line:#344455;--blue2:#203b57;--greenbg:#173c30;--redbg:#47272b;--amberbg:#46381f;--shadow:0 3px 14px #0005}
+button{font:inherit;cursor:pointer}button:focus-visible,a:focus-visible{outline:3px solid #75b8ff;outline-offset:2px}
+header{position:sticky;top:0;z-index:30;background:linear-gradient(115deg,var(--navy),var(--navy2));color:white;padding:13px max(14px,calc((100% - 1080px)/2)) 12px;box-shadow:0 3px 14px #0b1b2b35}
+.headline{display:flex;align-items:center;justify-content:space-between;gap:10px}.brand{min-width:0}.brand h1{font-size:17px;line-height:1.2;margin:0 0 3px;font-weight:750;letter-spacing:.1px}.brand p{margin:0;color:#c4d2e2;font-size:11px}
+.toolbar{max-width:1080px;margin:11px auto 0;display:flex;align-items:center;gap:8px;flex-wrap:wrap}.timer{background:#fff;color:#14243b;border-radius:8px;padding:6px 10px;font-size:18px;font-weight:800;min-width:78px;text-align:center;font-variant-numeric:tabular-nums}.timer.warn{color:#b4232b;background:#fff0f0}
+.stat{font-size:12px;color:#dce7f3;white-space:nowrap}.progress{height:6px;background:#ffffff35;border-radius:9px;flex:1;min-width:65px;overflow:hidden}.progress span{display:block;height:100%;background:#69b4ff;width:0;transition:width .2s}
+.toolbtn{height:34px;min-width:34px;padding:0 9px;border:1px solid #ffffff45;border-radius:7px;background:#ffffff13;color:white;font-size:12px}.toolbtn.icon{width:34px;padding:0;font-size:16px}.submit{background:#c83d45;border-color:#c83d45;color:white;font-weight:700;padding:0 14px;height:34px;border-radius:7px}
+main{max-width:1080px;margin:14px auto;padding:0 12px 30px}.startpanel{background:var(--card);border:1px solid var(--line);border-radius:11px;padding:18px;box-shadow:var(--shadow);margin-bottom:12px;display:flex;align-items:center;justify-content:space-between;gap:16px}.startpanel h2{margin:0 0 3px;font-size:17px}.startpanel p{margin:0;color:var(--muted);font-size:12px}.primary{background:var(--blue);color:#fff;border:0;border-radius:7px;padding:10px 17px;font-weight:700;white-space:nowrap}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 222px;gap:12px;align-items:start}.questions{min-width:0}.palettebox{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px;box-shadow:var(--shadow);position:sticky;top:125px}.palettebox h3{margin:0 0 9px;font-size:13px}.palette{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}.pal.burned{background:#351308!important;color:#ff8b3d!important;border-color:#ff6a16!important;box-shadow:inset 0 0 0 1px rgba(255,106,22,.35)}.pal{height:31px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);font-size:11px;font-weight:650}.pal.answered{background:var(--greenbg);border-color:#80c8a5;color:var(--green)}.pal.review{background:var(--amberbg);border-color:#e5c477;color:var(--amber)}.pal.expired{background:#e3e7ec;border-color:#9aa5b1;color:#657180;text-decoration:line-through;cursor:not-allowed}.pal.viewed{background:var(--blue2);border-color:#7aaee8;color:var(--blue)}.legend{display:grid;grid-template-columns:1fr 1fr;gap:6px 8px;margin-top:10px;color:var(--muted);font-size:10px}.dot{display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:4px;background:#aab5c1}.dot.g{background:#39a879}.dot.a{background:#d9a43e}.dot.b{background:#428bd5}
+.qcard{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 15px;margin-bottom:11px;box-shadow:var(--shadow);scroll-margin-top:150px}.qtop{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px}.qnum{font-size:12px;font-weight:800;color:var(--blue)}.qmeta{display:flex;gap:6px;align-items:center;flex-wrap:wrap}.tag,.timebadge{font-size:10px;padding:3px 7px;border-radius:20px;background:var(--blue2);color:var(--blue);font-weight:650}.timebadge{background:var(--bg);color:var(--muted);font-variant-numeric:tabular-nums}.qactions{display:flex;gap:5px;flex-wrap:wrap}.mini{font-size:10px;padding:5px 8px;border:1px solid var(--line);background:var(--card);color:var(--muted);border-radius:6px}.mini.reviewbtn.active{background:var(--amberbg);color:var(--amber);border-color:#e5c477}.mini.solution{color:var(--blue);border-color:#9bbfe7}
+.question{font-size:15px;font-weight:730;line-height:1.42;margin:8px 0 4px}.bn{font-family:"Noto Sans Bengali","Nirmala UI","Vrinda",sans-serif;font-weight:500;color:var(--muted);font-size:13px;line-height:1.55;margin:0 0 10px}
+.options{display:grid;gap:7px}.option{display:flex;align-items:flex-start;gap:9px;width:100%;text-align:left;padding:9px 10px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:7px;line-height:1.4;font-size:13px}.option .letter{flex:0 0 22px;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;background:var(--bg);color:var(--muted);font-size:11px;font-weight:750}.option.selected{border-color:var(--blue);background:var(--blue2)}.option.selected .letter{background:var(--blue);color:#fff}.option:disabled{cursor:default;opacity:1}.option.correct{border-color:#3ba779;background:var(--greenbg)}.option.wrong{border-color:#d45b60;background:var(--redbg)}
+.solutionbox{display:none;margin-top:10px;padding:10px 12px;border-radius:7px;background:var(--blue2);border:1px solid #9bbfe7;font-size:12px}.solutionbox.show{display:block}.solutionbox strong{color:var(--blue)}
+.overlay{position:fixed;inset:0;background:#0a1726a8;display:none;align-items:center;justify-content:center;padding:18px;z-index:20}.overlay.show{display:flex}.modal{max-width:390px;width:100%;background:var(--card);color:var(--ink);padding:18px;border-radius:12px;box-shadow:0 15px 55px #0005}
+.auto-submit-modal .modal{animation:autoSubmitPop .55s cubic-bezier(.2,.9,.25,1.25) both;text-align:center;border:2px solid var(--blue)}
+.auto-submit-modal #modalTitle{font-size:22px;animation:autoSubmitPulse .8s ease-in-out infinite alternate}
+.auto-submit-modal #modalText{font-size:14px;margin-top:10px}
+@keyframes autoSubmitPop{0%{opacity:0;transform:translateY(22px) scale(.72)}70%{opacity:1;transform:translateY(-4px) scale(1.04)}100%{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes autoSubmitPulse{from{transform:scale(1)}to{transform:scale(1.045)}}
+.modal h3{margin:0 0 7px}.modal p{font-size:13px;color:var(--muted);margin:0 0 14px}.modalactions{display:flex;justify-content:flex-end;gap:8px}.secondary{background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:7px;padding:8px 13px}
+#results{display:none}#results .section{display:none}#results .section.open{display:block;scroll-margin-top:150px}.resulthead{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:17px;margin-bottom:12px}.score{font-size:34px;font-weight:850;color:var(--blue);line-height:1.15}.metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:13px}.metric{padding:9px;background:var(--bg);border-radius:7px}.metric b{display:block;font-size:16px}.metric span{font-size:10px;color:var(--muted)}
+.section{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;margin-bottom:11px}.section h3{font-size:14px;margin:0 0 10px}.section table{width:100%;border-collapse:collapse;font-size:12px}.section th,.section td{padding:7px 6px;border-bottom:1px solid var(--line);text-align:left}.section th{color:var(--muted);font-weight:650}.reviewrow{padding:10px 0;border-bottom:1px solid var(--line);font-size:12px}.reviewrow:last-child{border:0}.status{font-weight:750}.status.correct{color:var(--green)}.status.incorrect{color:var(--red)}.status.unanswered,.status.viewed{color:var(--amber)}
+footer{text-align:center;color:var(--muted);font-size:11px;padding:18px 10px}footer a{color:var(--blue);text-decoration:none}
+.actionrow{display:flex;gap:7px;flex-wrap:wrap}.hidden{display:none!important}.notebookitem{padding:9px 0;border-bottom:1px solid var(--line);font-size:12px}.retakeopt{display:block;width:100%;text-align:left;margin:6px 0;padding:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:6px}.feedback{margin-top:7px;font-weight:700}
+@media(max-width:700px){.palettebox{display:none;position:fixed;z-index:60;left:10px;right:10px;top:112px;max-height:65vh;overflow:auto;box-shadow:0 12px 35px #0005}.palettebox.palette-open{display:block}.palettebox{order:0}header{padding:11px 12px}.brand h1{font-size:15px}.layout{grid-template-columns:1fr}.palettebox{order:0}.palette{grid-template-columns:repeat(10,minmax(0,1fr));gap:4px}.pal{height:29px;font-size:10px}.legend{grid-template-columns:repeat(4,1fr)}.qcard{padding:12px}.question{font-size:14px}.toolbar{gap:6px}.timer{font-size:16px;min-width:70px}.stat{font-size:11px}.startpanel{align-items:flex-start;flex-direction:column}.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:390px){.toolbtn{height:32px;min-width:32px;padding:0 7px}.toolbtn.icon{width:32px}.submit{height:32px;padding:0 10px}.qactions{gap:4px}.mini{padding:5px 6px;font-size:9px}.palette{grid-template-columns:repeat(10,minmax(0,1fr));gap:3px}.pal{height:27px;font-size:9px}.brand h1{font-size:14px}}
+
+/* Extra clearance in fullscreen so the top header stays below the selfie-camera/notch area. */
+:fullscreen header { padding-top: calc(44px + env(safe-area-inset-top, 0px)); top:0; }
+:fullscreen main { scroll-padding-top: 18px; }
+
+.resultactions{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 12px;position:relative}
+.resultactions button{border:0;border-radius:8px;padding:11px 13px;font-weight:750;font-size:12px;cursor:pointer}
+.printbtn{background:#1769aa;color:#fff;box-shadow:0 2px 5px #1769aa40}
+.resulttoggle{background:var(--blue2);color:var(--blue);border:1px solid #8bb6e5!important}
+.resulttoggle.active{background:var(--blue);color:#fff}
+.restarttop{background:var(--green);color:#fff;margin-left:auto}
+@media(max-width:520px){.resultactions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.resultactions button{width:100%;padding:11px 7px}.restarttop{margin-left:0}}
+@media print{
+  *{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}
+  body{background:#fff!important;color:#172536!important}
+  header,.resultactions,footer,.overlay{display:none!important}
+  #results{display:block!important}
+  #results .section{display:block!important;break-inside:avoid}
+  .resulthead,.section{box-shadow:none!important;border:1px solid #cbd5df!important}
+  .resulthead{background:#eef4fb!important}
+  .metric{background:#edf2f7!important}
+  .score{color:#1769aa!important}
+  .status.correct{color:#168653!important}.status.incorrect{color:#c43b42!important}
+}
+
+
+.setupbackdrop{display:none;position:fixed;inset:0;z-index:100;background:#081525bd;backdrop-filter:blur(5px);padding:18px;align-items:center;justify-content:center}
+.setupbackdrop.show{display:flex}.setupcard{width:min(100%,430px);background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:18px;padding:23px;box-shadow:0 20px 70px #0005;animation:setupPop .18s ease-out}
+@keyframes setupPop{from{opacity:0;transform:translateY(10px) scale(.98)}to{opacity:1;transform:none}}
+.setup-kicker{font-size:10px;font-weight:850;letter-spacing:1.5px;color:var(--blue);margin-bottom:7px}.setupcard h2{font-size:22px;margin:0 0 5px}
+.setup-intro{font-size:13px;color:var(--muted);margin:0 0 19px}.setup-label{display:block;font-size:12px;font-weight:800;margin:14px 0 6px}
+.setup-select{width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:inherit;font-size:14px}
+.mode-options{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:13px 0 17px}.mode-option{min-width:0;text-align:left;padding:13px 12px;border:1.5px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);cursor:pointer;transition:border-color .15s,background .15s,transform .15s}.mode-option strong{display:block;font-size:13px;margin-bottom:5px}.mode-option span{display:block;font-size:11px;line-height:1.45;color:var(--muted)}.mode-option.active{border-color:var(--blue);background:var(--blue2);box-shadow:inset 0 0 0 1px var(--blue)}.mode-option:active{transform:scale(.985)}
+@media(max-width:360px){.mode-options{grid-template-columns:1fr}}
+.levelhint{font-size:11px;color:var(--muted);margin-top:6px;min-height:16px}.timepreview{display:flex;align-items:center;justify-content:space-between;background:var(--blue2);border-radius:11px;padding:12px 14px;margin-top:17px;color:var(--ink)}
+.timepreview span{font-size:12px;font-weight:700}.timepreview strong{font-size:22px;color:var(--blue);font-variant-numeric:tabular-nums}
+.setup-actions{display:flex;gap:9px;margin-top:17px}.setup-actions button{flex:1;border:0;border-radius:10px;padding:12px;font-weight:800}
+.setup-cancel{background:var(--bg);color:var(--ink);border:1px solid var(--line)!important}.setup-start{background:var(--blue);color:white}
+@media(max-width:420px){.setupcard{padding:19px}.setupcard h2{font-size:20px}}
+
+
+.level-confirm-backdrop{position:fixed;inset:0;background:rgba(8,14,30,.72);display:none;align-items:center;justify-content:center;padding:18px;z-index:1200;backdrop-filter:blur(5px)}
+.level-confirm-backdrop.show{display:flex}
+.level-confirm-card{width:min(100%,410px);background:var(--panel,#fff);color:var(--ink,#172033);border:1px solid var(--line,#dce2ed);border-radius:20px;padding:25px 22px 20px;box-shadow:0 24px 80px rgba(0,0,0,.3);text-align:center;animation:levelPop .2s ease-out}
+@keyframes levelPop{from{opacity:0;transform:translateY(10px) scale(.97)}to{opacity:1;transform:translateY(0) scale(1)}}
+.level-confirm-emoji{font-size:35px;margin-bottom:8px}
+.level-confirm-card h3{font-size:22px;line-height:1.25;margin:5px 0 10px}
+.level-confirm-card p{font-size:14px;line-height:1.55;color:var(--muted);margin:0 auto 20px;max-width:330px}
+.level-confirm-actions{display:flex;gap:10px}
+.level-confirm-actions button{flex:1;border:0;border-radius:11px;padding:12px 10px;font-weight:750;font-size:14px;cursor:pointer}
+.level-rethink{background:var(--blue2,#edf3ff);color:var(--ink)}
+.level-accept{background:var(--blue,#315efb);color:white}
+
+/* Lightweight burning-paper effect: fewer animated layers, no expensive filters */
+.burnbtn{color:#d64b12!important;border-color:#ff9a55!important;background:rgba(255,119,35,.09)!important}
+.qcard.burned-out{position:relative!important;isolation:isolate;overflow:hidden!important;border-color:#ef6b21!important;box-shadow:0 0 16px rgba(255,91,0,.22)!important}
+.qcard.burned-out>*:not(.burn-overlay){position:relative;z-index:1}
+.qcard.burned-out .question,.qcard.burned-out .bn{color:var(--ink)}
+.qcard.burned-out .option{opacity:.82}
+.burn-overlay{position:absolute;z-index:8;inset:0;overflow:hidden;pointer-events:none;background:linear-gradient(180deg,rgba(255,70,0,.025),rgba(255,102,0,.055) 55%,rgba(255,48,0,.15))}
+.burn-overlay .flame{position:absolute;bottom:var(--bottom);left:var(--x);font-size:var(--size);line-height:1;opacity:0;animation:paperFlame var(--duration) ease-in-out var(--delay) infinite;will-change:transform,opacity}
+.burn-overlay .ember{position:absolute;width:3px;height:3px;border-radius:50%;background:#ffd16b;box-shadow:0 0 5px 2px #ff6b00;left:var(--x);bottom:var(--bottom);opacity:0;animation:emberDrift var(--duration) linear var(--delay) infinite}
+.burn-overlay .heat{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 100%,rgba(255,111,0,.13),transparent 62%);animation:heatPulse 1.2s ease-in-out infinite alternate}
+.burn-overlay.paused .flame,.burn-overlay.paused .ember,.burn-overlay.paused .heat{animation-play-state:paused}
+@keyframes paperFlame{0%{transform:translate3d(0,20px,0) rotate(-10deg) scale(.7);opacity:0}12%{opacity:.92}45%{transform:translate3d(8px,-25px,0) rotate(7deg) scale(1);opacity:.9}100%{transform:translate3d(-7px,-100px,0) rotate(-8deg) scale(.72);opacity:0}}
+@keyframes emberDrift{0%{transform:translate(0,0);opacity:0}20%{opacity:.8}100%{transform:translate(12px,-110px);opacity:0}}
+@keyframes heatPulse{from{opacity:.25}to{opacity:.75}}
+@media(prefers-reduced-motion:reduce){.burn-overlay .flame,.burn-overlay .ember,.burn-overlay .heat{animation:none}.burn-overlay .flame{opacity:.7}}
+@media print{.burn-overlay{display:none!important}.qcard.burned-out{box-shadow:none!important}}
+.live-language-wrap{display:flex;align-items:center;gap:5px;color:#dce7f3;font-size:11px;white-space:nowrap}
+.live-language-wrap select{height:34px;max-width:112px;padding:0 7px;border:1px solid #ffffff55;border-radius:7px;background:#ffffff16;color:#fff;font-size:12px;font-weight:700}
+.live-language-wrap select option{color:#172033;background:#fff}
+@media(max-width:480px){.live-language-wrap span{display:none}.live-language-wrap select{max-width:94px;font-size:11px;padding:0 4px}}
+
+/* FIX: question palette remains available from the sticky header at every scroll position */
+@media(max-width:700px){
+  #examLayout .palettebox{
+    display:none;
+    position:fixed !important;
+    top:calc(env(safe-area-inset-top, 0px) + 112px) !important;
+    left:10px !important;
+    right:10px !important;
+    bottom:auto !important;
+    z-index:1000 !important;
+    max-height:calc(100dvh - 135px) !important;
+    overflow-y:auto !important;
+    overscroll-behavior:contain;
+    background:var(--card) !important;
+    border:1px solid var(--line);
+    border-radius:12px;
+    box-shadow:0 12px 35px #0007;
+    order:0 !important;
+  }
+  #examLayout .palettebox.palette-open{display:block !important}
+}
+@media(min-width:701px){
+  #examLayout .palettebox.palette-open{
+    position:fixed !important;
+    top:100px !important;
+    right:max(14px,calc((100% - 1080px)/2)) !important;
+    z-index:1000 !important;
+    max-height:calc(100vh - 120px);
+    overflow-y:auto;
+    width:260px;
+  }
+}
+#paletteToggle[aria-expanded="true"]{background:#ffffff35;border-color:#ffffffaa}
+#shuffleBtn{font-size:19px;font-weight:900;transition:transform .25s ease}#shuffleBtn.shuffle-spin{animation:shuffleSpin .22s ease}@keyframes shuffleSpin{0%{transform:rotate(0) scale(1)}50%{transform:rotate(180deg) scale(1.12)}100%{transform:rotate(360deg) scale(1)}}#shuffleBtn:disabled{opacity:.35;cursor:not-allowed}
+
+
+/* One-question-at-a-time fast exam mode */
+#questions .qcard{display:none;min-height:calc(100dvh - 230px)}
+#questions .qcard.active-question{display:block}
+.question-nav{position:sticky;bottom:0;z-index:25;display:flex;gap:10px;align-items:center;justify-content:space-between;padding:10px 0 calc(10px + env(safe-area-inset-bottom,0px));background:linear-gradient(180deg,transparent,var(--bg) 18%)}
+.question-nav button{min-height:48px;border:0;border-radius:11px;padding:0 18px;font-weight:800;font-size:14px}
+.question-nav .prev-question{background:var(--card);color:var(--ink);border:1px solid var(--line)}
+.question-nav .next-question{flex:1;background:#9aa8b7;color:white;opacity:.55}
+.question-nav .next-question.ready{background:linear-gradient(100deg,#0878df,#25a5ff);opacity:1;box-shadow:0 0 0 2px #58b7ff55,0 0 18px #168cffb8;animation:nextGlow 1.15s ease-in-out infinite alternate}
+.question-nav button:disabled{opacity:.35;box-shadow:none;animation:none}
+@keyframes nextGlow{from{box-shadow:0 0 0 1px #58b7ff55,0 0 8px #168cff80}to{box-shadow:0 0 0 3px #58b7ff66,0 0 22px #168cffdd}}
+.option.feedback-correct{border-color:#168653;background:var(--greenbg);box-shadow:inset 0 0 0 1px #16865355}
+.option.feedback-wrong{border-color:#c43b42;background:var(--redbg);box-shadow:inset 0 0 0 1px #c43b4255}
+#liveScore{font-variant-numeric:tabular-nums;background:#ffffff18;border:1px solid #ffffff35;border-radius:7px;padding:5px 8px}
+@media(max-width:700px){#questions .qcard{min-height:calc(100dvh - 205px);padding-bottom:18px}.question-nav{position:fixed;left:0;right:0;bottom:0;padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));background:var(--card);border-top:1px solid var(--line);box-shadow:0 -5px 18px #14243b18}.question-nav button{min-height:50px}main{padding-bottom:85px}}
+
+#shuffleToast{position:fixed;left:50%;bottom:82px;transform:translate(-50%,12px);opacity:0;pointer-events:none;z-index:2000;background:#14243b;color:#fff;padding:10px 15px;border-radius:999px;font-weight:700;font-size:13px;transition:.2s}#shuffleToast.show{opacity:1;transform:translate(-50%,0)}
+</style>
+</head>
+<body>
+<header>
+ <div class="headline"><div class="brand"><h1>ROOT WORDS & VOCABULARY – COMPLETE PRACTICE</h1><p>English Vocabulary • 165 Questions • 50 Roots + 115 Examples</p></div></div>
+ <div class="toolbar">
+ <div class="timer" id="timer">00:30</div><span class="stat" id="timerLabel" style="font-weight:700">Total time remaining</span><span class="stat" id="liveScore" style="font-weight:800;white-space:nowrap">Score: 0</span><span class="stat" id="count">0 / 165 answered</span><div class="progress"><span id="progress"></span></div>
+ <label class="live-language-wrap hidden" id="liveLanguageWrap" title="Change question language while solving">
+  <span>Language</span>
+  <select id="liveLanguageSelect" aria-label="Question language">
+   <option value="english">English</option>
+   <option value="bilingual" selected>English + বাংলা (Bilingual)</option>
+   <option value="bengali">বাংলা (Bengali)</option>
+  </select>
+ </label>
+ <button class="toolbtn" id="paletteToggle" title="Open question palette" aria-label="Open question palette">☷</button>
+ <button class="toolbtn" id="shuffleBtn" type="button" title="Reshuffle all questions and options" aria-label="Reshuffle all questions and options" disabled>⇄</button>
+  <button class="toolbtn" id="darkBtn" aria-label="Toggle dark mode" title="Dark mode">◐</button>
+ <button class="toolbtn icon" id="fullBtn" aria-label="Toggle full screen" title="Full screen">⛶</button>
+ <button class="toolbtn icon" id="soundBtn" aria-label="Toggle sound" title="Sound on">🔊</button>
+ <button class="submit hidden" id="submitBtn" type="button">Submit</button>
+ </div>
+</header>
+<div id="shuffleToast" role="status" aria-live="polite"></div>
+<main>
+ <section class="startpanel" id="startPanel"><div><h2>Root Words & Vocabulary</h2><p>165 questions • 330 marks • +2 correct • −0.5 incorrect • 0 unanswered.</p></div><div class="actionrow"><button type="button" class="primary" id="startBtn">Start Exam</button><button class="secondary" id="startNewBtn" type="button">Start New Test</button></div></section>
+ <div class="setupbackdrop" id="setupModal" aria-hidden="true">
+  <div class="setupcard" role="dialog" aria-modal="true" aria-labelledby="setupTitle">
+   <div class="setup-kicker">TEST SETUP / পরীক্ষার প্রস্তুতি</div>
+   <h2 id="setupTitle">Choose your practice mode</h2>
+   <p class="setup-intro">Choose a timed stage or practise without a time limit.</p>
+   <div class="mode-options" role="group" aria-label="Choose practice mode">
+    <button type="button" class="mode-option active" id="timedModeBtn" aria-pressed="true">
+     <strong>⏱️ 5 Seconds / Question</strong>
+     <span>Each question has a 5-second countdown and advances automatically.</span>
+    </button>
+    <button type="button" class="mode-option" id="stage10ModeBtn" aria-pressed="false">
+     <strong>⏱️ 10 Seconds / Question</strong>
+     <span>Each question has a 10-second countdown and advances automatically.</span>
+    </button>
+    <button type="button" class="mode-option" id="stage15ModeBtn" aria-pressed="false">
+     <strong>⏱️ 15 Seconds / Question</strong>
+     <span>Each question has a 15-second countdown and advances automatically.</span>
+    </button>
+    <button type="button" class="mode-option" id="unlimitedModeBtn" aria-pressed="false">
+     <strong>♾️ Unlimited Practice Mode</strong>
+     <span>No countdown and no time limit. Solve every question at your own pace.</span>
+    </button>
+   </div>
+   <label class="setup-label" id="setupLanguageLabel" for="languageSelect">Choose your language</label>
+   <label class="setup-label" for="levelSelect" style="display:none">Difficulty level</label>
+   <select id="levelSelect" class="setup-select" style="display:none">
+    <option value="noob">Easy — Beginner</option><option value="medium" selected>Medium — Intermediate</option>
+    <option value="pro">Hard — Expert</option><option value="superhuman">Extreme — Superhuman</option>
+   </select><div class="levelhint" id="levelHint" style="display:none">Balanced challenge with a comfortable time limit.</div>
+   <select id="languageSelect" class="setup-select">
+    <option value="english">English</option>
+    <option value="bilingual" selected>English + বাংলা (Bilingual)</option>
+    <option value="bengali">বাংলা (Bengali)</option>
+   </select>
+   <div class="timepreview" id="timepreviewWrap"><span>Time limit <small id="timePerQuestion" style="display:block;font-weight:500;color:var(--muted)">5 seconds per question</small></span><strong id="timePreview">5 sec</strong></div>
+   <div class="setup-actions"><button class="setup-cancel" id="setupCancel">Cancel</button><button class="setup-start" id="setupStart">Begin Exam</button></div>
+  </div>
+ </div>
+ <div class="level-confirm-backdrop" id="levelConfirmModal" aria-hidden="true">
+  <div class="level-confirm-card" role="dialog" aria-modal="true" aria-labelledby="levelConfirmTitle">
+   <div class="level-confirm-emoji" id="levelConfirmEmoji">😏</div>
+   <h3 id="levelConfirmTitle">Feeling brave?</h3>
+   <p id="levelConfirmMessage"></p>
+   <div class="level-confirm-actions">
+    <button type="button" class="level-rethink" id="levelRethink">Let me reconsider</button>
+    <button type="button" class="level-accept" id="levelAccept">Bring it on!</button>
+   </div>
+  </div>
+ </div>
+ <div class="layout hidden" id="examLayout">
+ <section class="questions" id="questions"></section>
+ <aside class="palettebox"><h3>Question Palette</h3><div class="palette" id="palette"></div><div class="legend"><span><i class="dot g"></i>Answered</span><span><i class="dot a"></i>Review</span><span><i class="dot b"></i>Solution viewed</span><span><i class="dot"></i>Unanswered</span></div></aside>
+ </div>
+ <section id="results">
+ <div class="resultactions" id="resultActions">
+  <button class="printbtn" id="printResultBtn" onclick="window.print()">🖨 Print Result</button>
+  <button class="resulttoggle" data-toggle="topicStatsSection">Topic Analysis</button>
+  <button class="resulttoggle" data-toggle="timeStatsSection">Question Time Analysis</button>
+  <button class="resulttoggle" data-toggle="answerReviewSection">Answer Review</button>
+  <button class="resulttoggle" data-toggle="notebookSection">Mistake Notebook</button>
+  <button class="restarttop" id="restartBtn">Restart Test</button>
+ </div>
+ <div class="resulthead"><div style="font-size:12px;color:var(--muted);font-weight:700">YOUR RESULT</div><div class="score" id="score">0 / 60</div><div id="resultline" style="color:var(--muted);font-size:12px"></div><div class="metrics" id="metrics"></div></div>
+ <div class="section" id="topicStatsSection"><h3>Topic-wise analysis</h3><div id="topicStats"></div></div>
+ <div class="section" id="timeStatsSection"><h3>Question-wise time analysis <small style="font-weight:400;color:var(--muted)">(based on the most visible question)</small></h3><div id="timeStats"></div></div>
+ <div class="section" id="answerReviewSection"><h3>Answer review</h3><div id="answerReview"></div></div>
+ <div class="section" id="notebookSection"><h3>Mistake Notebook</h3><p style="font-size:11px;color:var(--muted)">Incorrectly answered questions are saved on this browser/device only.</p><div class="actionrow"><button class="primary" id="retakeBtn">Retake incorrect questions</button><button class="secondary" id="clearNotebook">Clear notebook</button></div><div id="notebookList"></div><div id="retakeArea"></div></div>
+ </section>
+</main>
+<div class="overlay" id="modal"><div class="modal"><h3 id="modalTitle">Confirm</h3><p id="modalText"></p><div class="modalactions"><button class="secondary" id="cancelModal">Cancel</button><button class="primary" id="confirmModal">Confirm</button></div></div></div>
+<footer><a href="https://t.me/tanmoyadd44" target="_blank" rel="noopener">Give feedback on Telegram: @tanmoyadd44</a></footer>
+<script>
+
+"use strict";
+const TEST_KEY="ssc-cgl|root-words|complete-165q-v1";
+const questions=[
+  {
+    "topic": "Root-word meanings",
+    "sub": "Root Words · Meaning 1 of 50",
+    "q": "What is the meaning of the root word “ac, acr”?",
+    "bn": "",
+    "o": [
+      "pressure; weight",
+      "love; friendly",
+      "sharp; bitter",
+      "to burn"
+    ],
+    "a": 2,
+    "e": "The source gives “sharp; bitter” as the meaning of ac, acr."
+  },
+  {
+    "topic": "Root-word meanings",
+    "sub": "Root Words · Meaning 2 of 50",
+    "q": "What is the meaning of the root word “acer, acri”?",
+    "bn": "",
+    "o": [
+      "man; male",
+      "bitter; unpleasant",
+      "color; pigment",
+      "universe"
+    ],
+    "a": 1,
+    "e": "The source gives “bitter; unpleasant” as the meaning of acer, acri."
+  },
+  {
+    "topic": "Root-word meanings",
+    "sub": "Root Words · Meaning 3 of 50",
+    "q": "What is the meaning of the root word “aer, aero”?",
+    "bn": "",
+    "o": [
+      "color; pigment",
+      "star; outer space",
+      "air",
+      "other; another"
+    ],
+    "a": 2,
+    "e": "The source gives “air” as the meaning of aer, aero."
+  },
+  {
+    "topic": "Root-word meanings",
+    "sub": "Root Words · Meaning 4 of 50",
+    "q": "What is the meaning of the root word “agog”?",
+    "bn": "",
+    "o": [
+      "to lean toward",
+      "skull",
+      "brain",
+      "leading; curiosity"
+    ],
+    "a": 3,
+    "e": "The source gives “leading; curiosity” as the meaning of agog."
+  },
+  {
+    "topic": "Root-word meanings",
+    "sub": "Root Words · Meaning 5 of 50",
+    "q": "What is the meaning of the root word “agr, agri, agro”?",
+    "bn": "",
+    "o": [
+      "bird; flight",
+      "farming",
+      "star; outer space",
+      "to take; receive; get"
+    ],
+    "a": 1,
+    "e": "The source gives “farming” as the meaning of agr, agri, agro."
+  },
+  {
+    "topic": "Root-word meanings",
+    "sub": "Root Words · Meaning 6 of 50",
+    "q": "What is the meaning of the root word “alg, algo”?",
+    "bn": "",
+    "o": [
+      "circle",
+      "shout; cry out",
+      "pain",
+      "bees"
+    ],
+    "a": 2,
+    "e": "The source gives “pain” as the meaning of alg, algo."
+  },
+  {
+    "topic": "Root-word meanings",
+    "sub": "Root Words · Meaning 7 of 50",
+    "q": "What is the meaning of the root word “ali, alter”?",
+    "bn": "",
+    "o": [
+      "life; spirit",
+      "book",
+      "blame; fault",
+      "other; another"
+    ],
+    "a": 3,
+    "e": "The source gives “other; another” as the meaning of ali, alter."
+  },
+  {
+    "topic": "Root-word meanings",
+    "sub": "Root Words · Meaning 8 of 50",
+    "q": "What is the meaning of the root word “ambul, amble”?",
+    "bn": "",
+    "o": [
+      "walk; move",
+      "glowing; shine; white",
+      "tree",
+      "time"
+    ],
+    "a": 0,
+    "e": "The source gives “walk; move” as the meaning of ambul, amble."
+  },
+  {
+    "topic": "Root-word meanings",
+    "sub": "Root Words · Meaning 9 of 50",
+    "q": "What is the meaning of the root word “ami”?",
+    "bn": "",
+    "o": [
+      "human",
+      "pain",
+      "increase; growth; assist",
+      "love; friendly"
+    ],
+    "a": 3,
+    "e": "The source gives “love; friendly” as the meaning of ami."
+  },
+  {
+    "topic": "Root-word meanings",
+    "sub": "Root Words · Meaning 10 of 50",
+    "q": "What is the meaning of the root word “andr, andro”?",
+    "bn": "",
+    "o": [
+      "flesh; meat",
+      "belief; believe",
+      "man; male",
+      "walk; move"
+    ],
+    "a": 2,
+    "e": "The source gives “man; male” as the meaning of andr, andro."
+  },
+  {
+    "topic": "Root-word meanings",
+    "sub": "Root Words · Meaning 11 of 50",
+    "q": "What is the meaning of the root word “anim”?",
+    "bn": "",
+    "o": [
+      "life; spirit",
+      "circle",
+      "joint",
+      "leading; curiosity"
+    ],
+    "a": 0,
+    "e": "The source gives “life; spirit” as the meaning of anim."
+  },
+  {
+    "topic": "Root-word meanings",
+    "sub": "Root Words · Meaning 12 of 50",
+    "q": "What is the meaning of the root word “ann, enn”?",
+    "bn": "",
+    "o": [
+      "heart",
+      "air",
+      "hear",
+      "year"
+    ],
+    "a": 3,
+    "e": "The source gives “year” as the meaning of ann, enn."
+  },
+  {
+    "topic": "Root-word meanings",
+    "sub": "Root Words · Meaning 13 of 50",
+    "q": "What is the meaning of the root word “anthrop, anthropo”?",
+    "bn": "",
+    "o": [
+      "human",
+      "glowing; shine; white",
+      "know",
+      "skull"
+    ],
+    "a": 0,
+    "e": "The source gives “human” as the meaning of anthrop, anthropo."
+  },
+  {
+    "topic": "Root-word meanings",
+    "sub": "Root Words · Meaning 14 of 50",
+    "q": "What is the meaning of the root word “api”?",
+    "bn": "",
+    "o": [
+      "pressure; weight",
+      "to take; receive; get",
+      "bees",
+      "star; outer space"
+    ],
+    "a": 2,
+    "e": "The source gives “bees” as the meaning of api."
+  },
+  {
+    "topic": "Root-word meanings",
+    "sub": "Root Words · Meaning 15 of 50",
+    "q": "What is the meaning of the root word “apt, ept”?",
+    "bn": "",
+    "o": [
+      "skill; ability",
+      "heart",
+      "body",
+      "air"
+    ],
+    "a": 0,
+    "e": "The source gives “skill; ability” as the meaning of apt, ept."
+  },
+  {
+    "topic": "Root-word meanings",
+    "sub": "Root Words · Meaning 16 of 50",
+    "q": "What is the meaning of the root word “aqu, aqua, aqui”?",
+    "bn": "",
+    "o": [
+      "skin",
+      "war; fight",
+      "water",
+      "to sing; charm"
+    ],
+    "a": 2,
+    "e": "The source gives “water” as the meaning of aqu, aqua, aqui."
+  },
+  {
+    "topic": "Root-word meanings",
+    "sub": "Root Words · Meaning 17 of 50",
+    "q": "What is the meaning of the root word “arbor”?",
+    "bn": "",
+    "o": [
+      "sharp; bitter",
+      "tree",
+      "to sing; charm",
+      "know"
+    ],
+    "a": 1,
+    "e": "The source gives “tree” as the meaning of arbor."
+  },
+  {
+    "topic": "Root-word meanings",
+    "sub": "Root Words · Meaning 18 of 50",
+    "q": "What is the meaning of the root word “art”?",
+    "bn": "",
+    "o": [
+      "belief; believe",
+      "bees",
+      "skill",
+      "people"
+    ],
+    "a": 2,
+    "e": "The source gives “skill” as the meaning of art."
+  },
+  {
+    "topic": "Root-word meanings",
+    "sub": "Root Words · Meaning 19 of 50",
+    "q": "What is the meaning of the root word “arthr, arthro”?",
+    "bn": "",
+    "o": [
+      "bird; flight",
+      "book",
+      "skin",
+      "joint"
+    ],
+    "a": 3,
+    "e": "The source gives “joint” as the meaning of arthr, arthro."
+  },
+  {
+    "topic": "Root-word meanings",
+    "sub": "Root Words · Meaning 20 of 50",
+    "q": "What is the meaning of the root word “astro, aster”?",
+    "bn": "",
+    "o": [
+      "star; outer space",
+      "book",
+      "pain",
+      "man; male"
+    ],
+    "a": 0,
+    "e": "The source gives “star; outer space” as the meaning of astro, aster."
+  },
+  {
+    "topic": "Root-word meanings",
+    "sub": "Root Words · Meaning 21 of 50",
+    "q": "What is the meaning of the root word “aud, audi, audio”?",
+    "bn": "",
+    "o": [
+      "tree",
+      "man; male",
+      "know",
+      "hear"
+    ],
+    "a": 3,
+    "e": "The source gives “hear” as the meaning of aud, audi, audio."
+  },
+  {
+    "topic": "Root-word meanings",
+    "sub": "Root Words · Meaning 22 of 50",
+    "q": "What is the meaning of the root word “aug, aux, auc”?",
+    "bn": "",
+    "o": [
+      "increase; growth; assist",
+      "skull",
+      "tooth",
+      "flesh; meat"
+    ],
+    "a": 0,
+    "e": "The source gives “increase; growth; assist” as the meaning of aug, aux, auc."
+  },
+  {
+    "topic": "Root-word meanings",
+    "sub": "Root Words · Meaning 23 of 50",
+    "q": "What is the meaning of the root word “avi, avia”?",
+    "bn": "",
+    "o": [
+      "bird; flight",
+      "to take; receive; get",
+      "pain",
+      "sharp; bitter"
+    ],
+    "a": 0,
+    "e": "The source gives “bird; flight” as the meaning of avi, avia."
+  },
+  {
+    "topic": "Root-word meanings",
+    "sub": "Root Words · Meaning 24 of 50",
+    "q": "What is the meaning of the root word “bar, baro”?",
+    "bn": "",
+    "o": [
+      "skill",
+      "bitter; unpleasant",
+      "air",
+      "pressure; weight"
+    ],
+    "a": 3,
+    "e": "The source gives “pressure; weight” as the meaning of bar, baro."
+  },
+  {
+    "topic": "Root-word meanings",
+    "sub": "Root Words · Meaning 25 of 50",
+    "q": "What is the meaning of the root word “bell, belli”?",
+    "bn": "",
+    "o": [
+      "war; fight",
+      "brief; short",
+      "sharp; bitter",
+      "to take; receive; get"
+    ],
+    "a": 0,
+    "e": "The source gives “war; fight” as the meaning of bell, belli."
+  },
+  {
+    "topic": "Root-word meanings",
+    "sub": "Root Words · Meaning 26 of 50",
+    "q": "What is the meaning of the root word “bibli, biblio”?",
+    "bn": "",
+    "o": [
+      "skill; ability",
+      "book",
+      "tree",
+      "center"
+    ],
+    "a": 1,
+    "e": "The source gives “book” as the meaning of bibli, biblio."
+  },
+  {
+    "topic": "Root-word meanings",
+    "sub": "Root Words · Meaning 27 of 50",
+    "q": "What is the meaning of the root word “bri, brev”?",
+    "bn": "",
+    "o": [
+      "brief; short",
+      "universe",
+      "shout; cry out",
+      "year"
+    ],
+    "a": 0,
+    "e": "The source gives “brief; short” as the meaning of bri, brev."
+  },
+  {
+    "topic": "Root-word meanings",
+    "sub": "Root Words · Meaning 28 of 50",
+    "q": "What is the meaning of the root word “cand”?",
+    "bn": "",
+    "o": [
+      "body",
+      "glowing; shine; white",
+      "farming",
+      "tooth"
+    ],
+    "a": 1,
+    "e": "The source gives “glowing; shine; white” as the meaning of cand."
+  },
+  {
+    "topic": "Root-word meanings",
+    "sub": "Root Words · Meaning 29 of 50",
+    "q": "What is the meaning of the root word “cant, cent, chant”?",
+    "bn": "",
+    "o": [
+      "war; fight",
+      "to sing; charm",
+      "increase; growth; assist",
+      "star; outer space"
+    ],
+    "a": 1,
+    "e": "The source gives “to sing; charm” as the meaning of cant, cent, chant."
+  },
+  {
+    "topic": "Root-word meanings",
+    "sub": "Root Words · Meaning 30 of 50",
+    "q": "What is the meaning of the root word “cap, cip, cept”?",
+    "bn": "",
+    "o": [
+      "to take; receive; get",
+      "skin",
+      "human",
+      "know"
+    ],
+    "a": 0,
+    "e": "The source gives “to take; receive; get” as the meaning of cap, cip, cept."
+  },
+  {
+    "topic": "Root-word meanings",
+    "sub": "Root Words · Meaning 31 of 50",
+    "q": "What is the meaning of the root word “cardi, cardio”?",
+    "bn": "",
+    "o": [
+      "bitter; unpleasant",
+      "heart",
+      "time",
+      "life; spirit"
+    ],
+    "a": 1,
+    "e": "The source gives “heart” as the meaning of cardi, cardio."
+  },
+  {
+    "topic": "Root-word meanings",
+    "sub": "Root Words · Meaning 32 of 50",
+    "q": "What is the meaning of the root word “carn, carni”?",
+    "bn": "",
+    "o": [
+      "life; spirit",
+      "pain",
+      "flesh; meat",
+      "farming"
+    ],
+    "a": 2,
+    "e": "The source gives “flesh; meat” as the meaning of carn, carni."
+  },
+  {
+    "topic": "Root-word meanings",
+    "sub": "Root Words · Meaning 33 of 50",
+    "q": "What is the meaning of the root word “caust, caut”?",
+    "bn": "",
+    "o": [
+      "hear",
+      "to burn",
+      "water",
+      "skin"
+    ],
+    "a": 1,
+    "e": "The source gives “to burn” as the meaning of caust, caut."
+  },
+  {
+    "topic": "Root-word meanings",
+    "sub": "Root Words · Meaning 34 of 50",
+    "q": "What is the meaning of the root word “centr, centro, centri”?",
+    "bn": "",
+    "o": [
+      "farming",
+      "other; another",
+      "center",
+      "brain"
+    ],
+    "a": 2,
+    "e": "The source gives “center” as the meaning of centr, centro, centri."
+  },
+  {
+    "topic": "Root-word meanings",
+    "sub": "Root Words · Meaning 35 of 50",
+    "q": "What is the meaning of the root word “cerebr, cerebro”?",
+    "bn": "",
+    "o": [
+      "skull",
+      "hear",
+      "sharp; bitter",
+      "brain"
+    ],
+    "a": 3,
+    "e": "The source gives “brain” as the meaning of cerebr, cerebro."
+  },
+  {
+    "topic": "Root-word meanings",
+    "sub": "Root Words · Meaning 36 of 50",
+    "q": "What is the meaning of the root word “chrom, chromo, chromat, chromato”?",
+    "bn": "",
+    "o": [
+      "air",
+      "color; pigment",
+      "belief; believe",
+      "glowing; shine; white"
+    ],
+    "a": 1,
+    "e": "The source gives “color; pigment” as the meaning of chrom, chromo, chromat, chromato."
+  },
+  {
+    "topic": "Root-word meanings",
+    "sub": "Root Words · Meaning 37 of 50",
+    "q": "What is the meaning of the root word “chron, chrono”?",
+    "bn": "",
+    "o": [
+      "belief; believe",
+      "time",
+      "love; friendly",
+      "blame; fault"
+    ],
+    "a": 1,
+    "e": "The source gives “time” as the meaning of chron, chrono."
+  },
+  {
+    "topic": "Root-word meanings",
+    "sub": "Root Words · Meaning 38 of 50",
+    "q": "What is the meaning of the root word “clam, claim”?",
+    "bn": "",
+    "o": [
+      "shout; cry out",
+      "other; another",
+      "love; friendly",
+      "joint"
+    ],
+    "a": 0,
+    "e": "The source gives “shout; cry out” as the meaning of clam, claim."
+  },
+  {
+    "topic": "Root-word meanings",
+    "sub": "Root Words · Meaning 39 of 50",
+    "q": "What is the meaning of the root word “cli”?",
+    "bn": "",
+    "o": [
+      "skill; ability",
+      "tooth",
+      "pain",
+      "to lean toward"
+    ],
+    "a": 3,
+    "e": "The source gives “to lean toward” as the meaning of cli."
+  },
+  {
+    "topic": "Root-word meanings",
+    "sub": "Root Words · Meaning 40 of 50",
+    "q": "What is the meaning of the root word “cogn”?",
+    "bn": "",
+    "o": [
+      "love; friendly",
+      "war; fight",
+      "know",
+      "farming"
+    ],
+    "a": 2,
+    "e": "The source gives “know” as the meaning of cogn."
+  },
+  {
+    "topic": "Root-word meanings",
+    "sub": "Root Words · Meaning 41 of 50",
+    "q": "What is the meaning of the root word “corp”?",
+    "bn": "",
+    "o": [
+      "man; male",
+      "brain",
+      "body",
+      "glowing; shine; white"
+    ],
+    "a": 2,
+    "e": "The source gives “body” as the meaning of corp."
+  },
+  {
+    "topic": "Root-word meanings",
+    "sub": "Root Words · Meaning 42 of 50",
+    "q": "What is the meaning of the root word “cosm”?",
+    "bn": "",
+    "o": [
+      "brain",
+      "walk; move",
+      "time",
+      "universe"
+    ],
+    "a": 3,
+    "e": "The source gives “universe” as the meaning of cosm."
+  },
+  {
+    "topic": "Root-word meanings",
+    "sub": "Root Words · Meaning 43 of 50",
+    "q": "What is the meaning of the root word “cranio”?",
+    "bn": "",
+    "o": [
+      "walk; move",
+      "water",
+      "human",
+      "skull"
+    ],
+    "a": 3,
+    "e": "The source gives “skull” as the meaning of cranio."
+  },
+  {
+    "topic": "Root-word meanings",
+    "sub": "Root Words · Meaning 44 of 50",
+    "q": "What is the meaning of the root word “cred”?",
+    "bn": "",
+    "o": [
+      "skull",
+      "belief; believe",
+      "farming",
+      "people"
+    ],
+    "a": 1,
+    "e": "The source gives “belief; believe” as the meaning of cred."
+  },
+  {
+    "topic": "Root-word meanings",
+    "sub": "Root Words · Meaning 45 of 50",
+    "q": "What is the meaning of the root word “culp”?",
+    "bn": "",
+    "o": [
+      "center",
+      "skull",
+      "water",
+      "blame; fault"
+    ],
+    "a": 3,
+    "e": "The source gives “blame; fault” as the meaning of culp."
+  },
+  {
+    "topic": "Root-word meanings",
+    "sub": "Root Words · Meaning 46 of 50",
+    "q": "What is the meaning of the root word “cycl”?",
+    "bn": "",
+    "o": [
+      "circle",
+      "skill; ability",
+      "hear",
+      "walk; move"
+    ],
+    "a": 0,
+    "e": "The source gives “circle” as the meaning of cycl."
+  },
+  {
+    "topic": "Root-word meanings",
+    "sub": "Root Words · Meaning 47 of 50",
+    "q": "What is the meaning of the root word “dem, demo”?",
+    "bn": "",
+    "o": [
+      "to take; receive; get",
+      "body",
+      "people",
+      "human"
+    ],
+    "a": 2,
+    "e": "The source gives “people” as the meaning of dem, demo."
+  },
+  {
+    "topic": "Root-word meanings",
+    "sub": "Root Words · Meaning 48 of 50",
+    "q": "What is the meaning of the root word “dendr, dendro, dendri”?",
+    "bn": "",
+    "o": [
+      "joint",
+      "bees",
+      "tree",
+      "pain"
+    ],
+    "a": 2,
+    "e": "The source gives “tree” as the meaning of dendr, dendro, dendri."
+  },
+  {
+    "topic": "Root-word meanings",
+    "sub": "Root Words · Meaning 49 of 50",
+    "q": "What is the meaning of the root word “dent, dont”?",
+    "bn": "",
+    "o": [
+      "tooth",
+      "joint",
+      "to sing; charm",
+      "bird; flight"
+    ],
+    "a": 0,
+    "e": "The source gives “tooth” as the meaning of dent, dont."
+  },
+  {
+    "topic": "Root-word meanings",
+    "sub": "Root Words · Meaning 50 of 50",
+    "q": "What is the meaning of the root word “derm, derma”?",
+    "bn": "",
+    "o": [
+      "skin",
+      "leading; curiosity",
+      "man; male",
+      "skill"
+    ],
+    "a": 0,
+    "e": "The source gives “skin” as the meaning of derm, derma."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 1 of 115",
+    "q": "According to the source, what does “Acerbic” mean?",
+    "bn": "",
+    "o": [
+      "relating to the heart",
+      "harsh or sharp criticism in a clever way; sour or bitter taste",
+      "most exciting or important event or point in time",
+      "center point of a geometric figure"
+    ],
+    "a": 1,
+    "e": "Acerbic: harsh or sharp criticism in a clever way; sour or bitter taste. Related root: ac, acr (sharp; bitter)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 2 of 115",
+    "q": "According to the source, what does “Acrid” mean?",
+    "bn": "",
+    "o": [
+      "foreigner or stranger",
+      "friendly and lovable",
+      "musical composition for voices and instruments",
+      "smell or taste that is strong, sharp and usually unpleasant"
+    ],
+    "a": 3,
+    "e": "Acrid: smell or taste that is strong, sharp and usually unpleasant. Related root: ac, acr (sharp; bitter)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 3 of 115",
+    "q": "According to the source, what does “Acerophobia” mean?",
+    "bn": "",
+    "o": [
+      "exciting and pleasant",
+      "orator appealing to passions and prejudices",
+      "fear of sour tastes",
+      "process of acquiring knowledge"
+    ],
+    "a": 2,
+    "e": "Acerophobia: fear of sour tastes. Related root: acer, acri (bitter; unpleasant)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 4 of 115",
+    "q": "According to the source, what does “Acrimonious” mean?",
+    "bn": "",
+    "o": [
+      "increase amount, value or size",
+      "full of anger and strong bitter feelings",
+      "shorten writing by removing details",
+      "vehicle that moves a patient"
+    ],
+    "a": 1,
+    "e": "Acrimonious: full of anger and strong bitter feelings. Related root: acer, acri (bitter; unpleasant)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 5 of 115",
+    "q": "According to the source, what does “Aerate” mean?",
+    "bn": "",
+    "o": [
+      "relating to water",
+      "let air reach something",
+      "loud enough to be heard",
+      "place for keeping birds"
+    ],
+    "a": 1,
+    "e": "Aerate: let air reach something. Related root: aer, aero (air)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 6 of 115",
+    "q": "According to the source, what does “Aerodynamics” mean?",
+    "bn": "",
+    "o": [
+      "relating to sound and vision",
+      "love for mankind",
+      "branch of mechanics dealing with motion of gases and their effects on bodies in flow",
+      "loud enough to be heard"
+    ],
+    "a": 2,
+    "e": "Aerodynamics: branch of mechanics dealing with motion of gases and their effects on bodies in flow. Related root: aer, aero (air)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 7 of 115",
+    "q": "According to the source, what does “Demagogue” mean?",
+    "bn": "",
+    "o": [
+      "burn with a hot instrument",
+      "orator appealing to passions and prejudices",
+      "place where bees are reared",
+      "lasting for a long time"
+    ],
+    "a": 1,
+    "e": "Demagogue: orator appealing to passions and prejudices. Related root: agog (leading; curiosity)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 8 of 115",
+    "q": "According to the source, what does “Haemagogue” mean?",
+    "bn": "",
+    "o": [
+      "natural ability or skill",
+      "shady area formed by trees",
+      "pertaining to brain and spinal cord",
+      "promoting the flow of blood"
+    ],
+    "a": 3,
+    "e": "Haemagogue: promoting the flow of blood. Related root: agog (leading; curiosity)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 9 of 115",
+    "q": "According to the source, what does “Agrarian” mean?",
+    "bn": "",
+    "o": [
+      "of constant or equal pressure",
+      "wistful desire to return in thought",
+      "person blamed for wrongdoing or against the law",
+      "relating to management of land"
+    ],
+    "a": 3,
+    "e": "Agrarian: relating to management of land. Related root: agr, agri, agro (farming)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 10 of 115",
+    "q": "According to the source, what does “Agriculture” mean?",
+    "bn": "",
+    "o": [
+      "practice of growing crops or raising animals",
+      "orator appealing to passions and prejudices",
+      "rearing of bees",
+      "object made by a person's skill"
+    ],
+    "a": 0,
+    "e": "Agriculture: practice of growing crops or raising animals. Related root: agr, agri, agro (farming)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 11 of 115",
+    "q": "According to the source, what does “Agroforestry” mean?",
+    "bn": "",
+    "o": [
+      "fear of pain",
+      "date observed once a year",
+      "agriculture incorporating cultivation and conservation of trees",
+      "inflammation of the skin"
+    ],
+    "a": 2,
+    "e": "Agroforestry: agriculture incorporating cultivation and conservation of trees. Related root: agr, agri, agro (farming)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 12 of 115",
+    "q": "According to the source, what does “Analgesic” mean?",
+    "bn": "",
+    "o": [
+      "let air reach something",
+      "loud enough to be heard",
+      "practice of growing crops or raising animals",
+      "drug that makes one pain free"
+    ],
+    "a": 3,
+    "e": "Analgesic: drug that makes one pain free. Related root: alg, algo (pain)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 13 of 115",
+    "q": "According to the source, what does “Nostalgia” mean?",
+    "bn": "",
+    "o": [
+      "promoting the flow of blood",
+      "friendly and peaceful relations",
+      "pertaining to brain and spinal cord",
+      "wistful desire to return in thought"
+    ],
+    "a": 3,
+    "e": "Nostalgia: wistful desire to return in thought. Related root: alg, algo (pain)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 14 of 115",
+    "q": "According to the source, what does “Algophobia” mean?",
+    "bn": "",
+    "o": [
+      "fear of pain",
+      "relating to the heart",
+      "study of mankind",
+      "instrument measuring air pressure"
+    ],
+    "a": 0,
+    "e": "Algophobia: fear of pain. Related root: alg, algo (pain)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 15 of 115",
+    "q": "According to the source, what does “Alien” mean?",
+    "bn": "",
+    "o": [
+      "place for keeping birds",
+      "distinctive way of pronouncing language",
+      "foreigner or stranger",
+      "increase amount, value or size"
+    ],
+    "a": 2,
+    "e": "Alien: foreigner or stranger. Related root: ali, alter (other; another)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 16 of 115",
+    "q": "According to the source, what does “Alternative” mean?",
+    "bn": "",
+    "o": [
+      "a thing that can be chosen instead of another",
+      "Russian astronaut",
+      "practice of growing crops or raising animals",
+      "someone who studies stars"
+    ],
+    "a": 0,
+    "e": "Alternative: a thing that can be chosen instead of another. Related root: ali, alter (other; another)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 17 of 115",
+    "q": "According to the source, what does “Amble” mean?",
+    "bn": "",
+    "o": [
+      "pertaining to body or flesh",
+      "full of anger and strong bitter feelings",
+      "belief that something is true or valid",
+      "walk in a slow relaxed manner"
+    ],
+    "a": 3,
+    "e": "Amble: walk in a slow relaxed manner. Related root: ambul, amble (walk; move)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 18 of 115",
+    "q": "According to the source, what does “Ambulance” mean?",
+    "bn": "",
+    "o": [
+      "vehicle that moves a patient",
+      "repeated sequence of events",
+      "harsh or sharp criticism in a clever way; sour or bitter taste",
+      "increase amount, value or size"
+    ],
+    "a": 0,
+    "e": "Ambulance: vehicle that moves a patient. Related root: ambul, amble (walk; move)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 19 of 115",
+    "q": "According to the source, what does “Amiable” mean?",
+    "bn": "",
+    "o": [
+      "friendly and lovable",
+      "discover that one knows",
+      "study of color",
+      "star-shaped symbol"
+    ],
+    "a": 0,
+    "e": "Amiable: friendly and lovable. Related root: ami (love; friendly)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 20 of 115",
+    "q": "According to the source, what does “Amity” mean?",
+    "bn": "",
+    "o": [
+      "friendly and peaceful relations",
+      "most exciting or important event or point in time",
+      "person employed to assist others",
+      "rearing of bees"
+    ],
+    "a": 0,
+    "e": "Amity: friendly and peaceful relations. Related root: ami (love; friendly)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 21 of 115",
+    "q": "According to the source, what does “Androgynous” mean?",
+    "bn": "",
+    "o": [
+      "being both male and female",
+      "hatred towards men",
+      "a loud cry",
+      "relating to water"
+    ],
+    "a": 0,
+    "e": "Androgynous: being both male and female. Related root: andr, andro (man; male)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 22 of 115",
+    "q": "According to the source, what does “Android” mean?",
+    "bn": "",
+    "o": [
+      "someone who studies stars",
+      "public sale to highest bidder",
+      "machine that looks like a real person",
+      "deserving to be blamed"
+    ],
+    "a": 2,
+    "e": "Android: machine that looks like a real person. Related root: andr, andro (man; male)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 23 of 115",
+    "q": "According to the source, what does “Misandry” mean?",
+    "bn": "",
+    "o": [
+      "love for mankind",
+      "place for keeping birds",
+      "harsh or sharp criticism in a clever way; sour or bitter taste",
+      "hatred towards men"
+    ],
+    "a": 3,
+    "e": "Misandry: hatred towards men. Related root: andr, andro (man; male)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 24 of 115",
+    "q": "According to the source, what does “Animal” mean?",
+    "bn": "",
+    "o": [
+      "living organism",
+      "deserving to be blamed",
+      "increase amount, value or size",
+      "violent tropical storm"
+    ],
+    "a": 0,
+    "e": "Animal: living organism. Related root: anim (life; spirit)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 25 of 115",
+    "q": "According to the source, what does “Animate” mean?",
+    "bn": "",
+    "o": [
+      "orator appealing to passions and prejudices",
+      "make alive",
+      "pertaining to the skull",
+      "let air reach something"
+    ],
+    "a": 1,
+    "e": "Animate: make alive. Related root: anim (life; spirit)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 26 of 115",
+    "q": "According to the source, what does “Anniversary” mean?",
+    "bn": "",
+    "o": [
+      "rearing of bees",
+      "date observed once a year",
+      "instrument measuring air pressure",
+      "relating to water"
+    ],
+    "a": 1,
+    "e": "Anniversary: date observed once a year. Related root: ann, enn (year)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 27 of 115",
+    "q": "According to the source, what does “Annual” mean?",
+    "bn": "",
+    "o": [
+      "art of designing or operating aircraft",
+      "doctor for the skin",
+      "happening once a year",
+      "of constant or equal pressure"
+    ],
+    "a": 2,
+    "e": "Annual: happening once a year. Related root: ann, enn (year)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 28 of 115",
+    "q": "According to the source, what does “Millennium” mean?",
+    "bn": "",
+    "o": [
+      "pertaining to brain and spinal cord",
+      "agriculture incorporating cultivation and conservation of trees",
+      "walk in a slow relaxed manner",
+      "1,000 years"
+    ],
+    "a": 3,
+    "e": "Millennium: 1,000 years. Related root: ann, enn (year)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 29 of 115",
+    "q": "According to the source, what does “Anthropology” mean?",
+    "bn": "",
+    "o": [
+      "relating to the heart",
+      "study of mankind",
+      "hatred towards men",
+      "pertaining to brain and spinal cord"
+    ],
+    "a": 1,
+    "e": "Anthropology: study of mankind. Related root: anthrop, anthropo (human)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 30 of 115",
+    "q": "According to the source, what does “Philanthropy” mean?",
+    "bn": "",
+    "o": [
+      "pertaining to the brain",
+      "love for mankind",
+      "a loud cry",
+      "promoting the flow of blood"
+    ],
+    "a": 1,
+    "e": "Philanthropy: love for mankind. Related root: anthrop, anthropo (human)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 31 of 115",
+    "q": "According to the source, what does “Apiary” mean?",
+    "bn": "",
+    "o": [
+      "relating to the heart",
+      "full of anger and strong bitter feelings",
+      "place where bees are reared",
+      "object made by a person's skill"
+    ],
+    "a": 2,
+    "e": "Apiary: place where bees are reared. Related root: api (bees)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 32 of 115",
+    "q": "According to the source, what does “Apiculture” mean?",
+    "bn": "",
+    "o": [
+      "being both male and female",
+      "discover that one knows",
+      "rearing of bees",
+      "feeling that makes someone want to behave in a particular way"
+    ],
+    "a": 2,
+    "e": "Apiculture: rearing of bees. Related root: api (bees)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 33 of 115",
+    "q": "According to the source, what does “Aptitude” mean?",
+    "bn": "",
+    "o": [
+      "study of population",
+      "inflammation of the skin",
+      "natural ability or skill",
+      "water container for fish"
+    ],
+    "a": 2,
+    "e": "Aptitude: natural ability or skill. Related root: apt, ept (skill; ability)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 34 of 115",
+    "q": "According to the source, what does “Inept” mean?",
+    "bn": "",
+    "o": [
+      "agriculture incorporating cultivation and conservation of trees",
+      "having no skill",
+      "wistful desire to return in thought",
+      "cells that produce color"
+    ],
+    "a": 1,
+    "e": "Inept: having no skill. Related root: apt, ept (skill; ability)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 35 of 115",
+    "q": "According to the source, what does “Aquarium” mean?",
+    "bn": "",
+    "o": [
+      "warlike",
+      "water container for fish",
+      "pertaining to body or flesh",
+      "relating to sound and vision"
+    ],
+    "a": 1,
+    "e": "Aquarium: water container for fish. Related root: aqu, aqua, aqui (water)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 36 of 115",
+    "q": "According to the source, what does “Aquatic” mean?",
+    "bn": "",
+    "o": [
+      "relating to water",
+      "list of books used as sources",
+      "person traveling to the stars",
+      "loud enough to be heard"
+    ],
+    "a": 0,
+    "e": "Aquatic: relating to water. Related root: aqu, aqua, aqui (water)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 37 of 115",
+    "q": "According to the source, what does “Aquifer” mean?",
+    "bn": "",
+    "o": [
+      "underground layer of water-bearing rock",
+      "skull of vertebrates",
+      "machine that looks like a real person",
+      "arranging events in time order"
+    ],
+    "a": 0,
+    "e": "Aquifer: underground layer of water-bearing rock. Related root: aqu, aqua, aqui (water)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 38 of 115",
+    "q": "According to the source, what does “Arbor” mean?",
+    "bn": "",
+    "o": [
+      "process of acquiring knowledge",
+      "shady area formed by trees",
+      "increase amount, value or size",
+      "pertaining to the body"
+    ],
+    "a": 1,
+    "e": "Arbor: shady area formed by trees. Related root: arbor (tree)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 39 of 115",
+    "q": "According to the source, what does “Arborist” mean?",
+    "bn": "",
+    "o": [
+      "someone working with trees",
+      "relating to sound and vision",
+      "natural ability or skill",
+      "friendly and peaceful relations"
+    ],
+    "a": 0,
+    "e": "Arborist: someone working with trees. Related root: arbor (tree)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 40 of 115",
+    "q": "According to the source, what does “Artifact” mean?",
+    "bn": "",
+    "o": [
+      "increase amount, value or size",
+      "person traveling to the stars",
+      "object made by a person's skill",
+      "relating to sound and vision"
+    ],
+    "a": 2,
+    "e": "Artifact: object made by a person's skill. Related root: art (skill)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 41 of 115",
+    "q": "According to the source, what does “Artist” mean?",
+    "bn": "",
+    "o": [
+      "doctor for teeth",
+      "public sale to highest bidder",
+      "happening once a year",
+      "person who creates skillfully"
+    ],
+    "a": 3,
+    "e": "Artist: person who creates skillfully. Related root: art (skill)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 42 of 115",
+    "q": "According to the source, what does “Arthritis” mean?",
+    "bn": "",
+    "o": [
+      "loud enough to be heard",
+      "inflammation of a joint",
+      "repeated sequence of events",
+      "public sale to highest bidder"
+    ],
+    "a": 1,
+    "e": "Arthritis: inflammation of a joint. Related root: arthr, arthro (joint)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 43 of 115",
+    "q": "According to the source, what does “Arthroscope” mean?",
+    "bn": "",
+    "o": [
+      "instrument measuring air pressure",
+      "lasting for a long time",
+      "tool to see inside a joint",
+      "1,000 years"
+    ],
+    "a": 2,
+    "e": "Arthroscope: tool to see inside a joint. Related root: arthr, arthro (joint)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 44 of 115",
+    "q": "According to the source, what does “Astronaut” mean?",
+    "bn": "",
+    "o": [
+      "practice of growing crops or raising animals",
+      "person traveling to the stars",
+      "hatred towards men",
+      "climbing plant that grows on trees"
+    ],
+    "a": 1,
+    "e": "Astronaut: person traveling to the stars. Related root: astro, aster (star; outer space)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 45 of 115",
+    "q": "According to the source, what does “Astronomer” mean?",
+    "bn": "",
+    "o": [
+      "someone who studies stars",
+      "1,000 years",
+      "person who loves books",
+      "relating to teeth"
+    ],
+    "a": 0,
+    "e": "Astronomer: someone who studies stars. Related root: astro, aster (star; outer space)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 46 of 115",
+    "q": "According to the source, what does “Asterisk” mean?",
+    "bn": "",
+    "o": [
+      "the universe",
+      "1,000 years",
+      "happening once a year",
+      "star-shaped symbol"
+    ],
+    "a": 3,
+    "e": "Asterisk: star-shaped symbol. Related root: astro, aster (star; outer space)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 47 of 115",
+    "q": "According to the source, what does “Audible” mean?",
+    "bn": "",
+    "o": [
+      "loud enough to be heard",
+      "discover that one knows",
+      "happening once a year",
+      "repeated sequence of events"
+    ],
+    "a": 0,
+    "e": "Audible: loud enough to be heard. Related root: aud, audi, audio (hear)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 48 of 115",
+    "q": "According to the source, what does “Audience” mean?",
+    "bn": "",
+    "o": [
+      "public sale to highest bidder",
+      "people who listen to a program",
+      "instrument measuring air pressure",
+      "process of acquiring knowledge"
+    ],
+    "a": 1,
+    "e": "Audience: people who listen to a program. Related root: aud, audi, audio (hear)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 49 of 115",
+    "q": "According to the source, what does “Audiovisual” mean?",
+    "bn": "",
+    "o": [
+      "water container for fish",
+      "relating to sound and vision",
+      "dead body",
+      "process of acquiring knowledge"
+    ],
+    "a": 1,
+    "e": "Audiovisual: relating to sound and vision. Related root: aud, audi, audio (hear)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 50 of 115",
+    "q": "According to the source, what does “Augment” mean?",
+    "bn": "",
+    "o": [
+      "natural ability or skill",
+      "violent tropical storm",
+      "increase amount, value or size",
+      "art of designing or operating aircraft"
+    ],
+    "a": 2,
+    "e": "Augment: increase amount, value or size. Related root: aug, aux, auc (increase; growth; assist)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 51 of 115",
+    "q": "According to the source, what does “Auxiliary” mean?",
+    "bn": "",
+    "o": [
+      "skull of vertebrates",
+      "person employed to assist others",
+      "dating events by studying tree growth rings",
+      "inflammation of the skin"
+    ],
+    "a": 1,
+    "e": "Auxiliary: person employed to assist others. Related root: aug, aux, auc (increase; growth; assist)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 52 of 115",
+    "q": "According to the source, what does “Auction” mean?",
+    "bn": "",
+    "o": [
+      "person employed to assist others",
+      "practice of growing crops or raising animals",
+      "Russian astronaut",
+      "public sale to highest bidder"
+    ],
+    "a": 3,
+    "e": "Auction: public sale to highest bidder. Related root: aug, aux, auc (increase; growth; assist)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 53 of 115",
+    "q": "According to the source, what does “Aviary” mean?",
+    "bn": "",
+    "o": [
+      "people who listen to a program",
+      "1,000 years",
+      "warlike",
+      "place for keeping birds"
+    ],
+    "a": 3,
+    "e": "Aviary: place for keeping birds. Related root: avi, avia (bird; flight)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 54 of 115",
+    "q": "According to the source, what does “Aviation” mean?",
+    "bn": "",
+    "o": [
+      "pertaining to body or flesh",
+      "art of designing or operating aircraft",
+      "heart doctor",
+      "musical composition for voices and instruments"
+    ],
+    "a": 1,
+    "e": "Aviation: art of designing or operating aircraft. Related root: avi, avia (bird; flight)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 55 of 115",
+    "q": "According to the source, what does “Barometer” mean?",
+    "bn": "",
+    "o": [
+      "promoting the flow of blood",
+      "climbing plant that grows on trees",
+      "instrument measuring air pressure",
+      "discover that one knows"
+    ],
+    "a": 2,
+    "e": "Barometer: instrument measuring air pressure. Related root: bar, baro (pressure; weight)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 56 of 115",
+    "q": "According to the source, what does “Isobaric” mean?",
+    "bn": "",
+    "o": [
+      "branch of mechanics dealing with motion of gases and their effects on bodies in flow",
+      "friendly and lovable",
+      "of constant or equal pressure",
+      "object made by a person's skill"
+    ],
+    "a": 2,
+    "e": "Isobaric: of constant or equal pressure. Related root: bar, baro (pressure; weight)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 57 of 115",
+    "q": "According to the source, what does “Bellicose” mean?",
+    "bn": "",
+    "o": [
+      "warlike",
+      "deserving to be blamed",
+      "study of population",
+      "art of designing or operating aircraft"
+    ],
+    "a": 0,
+    "e": "Bellicose: warlike. Related root: bell, belli (war; fight)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 58 of 115",
+    "q": "According to the source, what does “Belligerent” mean?",
+    "bn": "",
+    "o": [
+      "increase amount, value or size",
+      "someone who studies stars",
+      "hostile and ready to fight",
+      "good at noticing and understanding things"
+    ],
+    "a": 2,
+    "e": "Belligerent: hostile and ready to fight. Related root: bell, belli (war; fight)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 59 of 115",
+    "q": "According to the source, what does “Bibliography” mean?",
+    "bn": "",
+    "o": [
+      "deserving to be blamed",
+      "having no skill",
+      "list of books used as sources",
+      "orator appealing to passions and prejudices"
+    ],
+    "a": 2,
+    "e": "Bibliography: list of books used as sources. Related root: bibli, biblio (book)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 60 of 115",
+    "q": "According to the source, what does “Bibliophile” mean?",
+    "bn": "",
+    "o": [
+      "Russian astronaut",
+      "praise or welcome publicly",
+      "agriculture incorporating cultivation and conservation of trees",
+      "person who loves books"
+    ],
+    "a": 3,
+    "e": "Bibliophile: person who loves books. Related root: bibli, biblio (book)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 61 of 115",
+    "q": "According to the source, what does “Abridge” mean?",
+    "bn": "",
+    "o": [
+      "shorten writing by removing details",
+      "exciting and pleasant",
+      "moving outward from a center",
+      "hostile and ready to fight"
+    ],
+    "a": 0,
+    "e": "Abridge: shorten writing by removing details. Related root: bri, brev (brief; short)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 62 of 115",
+    "q": "According to the source, what does “Brevity” mean?",
+    "bn": "",
+    "o": [
+      "process of acquiring knowledge",
+      "shorten writing by removing details",
+      "state of being short or quick",
+      "happening once a year"
+    ],
+    "a": 2,
+    "e": "Brevity: state of being short or quick. Related root: bri, brev (brief; short)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 63 of 115",
+    "q": "According to the source, what does “Candid” mean?",
+    "bn": "",
+    "o": [
+      "person who loves books",
+      "free from bias, prejudice or malice",
+      "walk in a slow relaxed manner",
+      "capable of burning or eating away"
+    ],
+    "a": 1,
+    "e": "Candid: free from bias, prejudice or malice. Related root: cand (glowing; shine; white)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 64 of 115",
+    "q": "According to the source, what does “Incandescent” mean?",
+    "bn": "",
+    "o": [
+      "object made by a person's skill",
+      "skull of vertebrates",
+      "smell or taste that is strong, sharp and usually unpleasant",
+      "white, glowing or luminous with intense heat"
+    ],
+    "a": 3,
+    "e": "Incandescent: white, glowing or luminous with intense heat. Related root: cand (glowing; shine; white)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 65 of 115",
+    "q": "According to the source, what does “Accent” mean?",
+    "bn": "",
+    "o": [
+      "fear of pain",
+      "drug that makes one pain free",
+      "distinctive way of pronouncing language",
+      "most exciting or important event or point in time"
+    ],
+    "a": 2,
+    "e": "Accent: distinctive way of pronouncing language. Related root: cant, cent, chant (to sing; charm)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 66 of 115",
+    "q": "According to the source, what does “Enchant” mean?",
+    "bn": "",
+    "o": [
+      "a thing that can be chosen instead of another",
+      "attract strongly or please greatly",
+      "relating to sound and vision",
+      "doctor for the skin"
+    ],
+    "a": 1,
+    "e": "Enchant: attract strongly or please greatly. Related root: cant, cent, chant (to sing; charm)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 67 of 115",
+    "q": "According to the source, what does “Cantata” mean?",
+    "bn": "",
+    "o": [
+      "shady area formed by trees",
+      "someone who studies stars",
+      "musical composition for voices and instruments",
+      "friendly and peaceful relations"
+    ],
+    "a": 2,
+    "e": "Cantata: musical composition for voices and instruments. Related root: cant, cent, chant (to sing; charm)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 68 of 115",
+    "q": "According to the source, what does “Captivating” mean?",
+    "bn": "",
+    "o": [
+      "shorten writing by removing details",
+      "pertaining to brain and spinal cord",
+      "love for mankind",
+      "exciting and pleasant"
+    ],
+    "a": 3,
+    "e": "Captivating: exciting and pleasant. Related root: cap, cip, cept (to take; receive; get)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 69 of 115",
+    "q": "According to the source, what does “Accept” mean?",
+    "bn": "",
+    "o": [
+      "flesh-eating",
+      "take willingly something offered",
+      "doctor for teeth",
+      "rearing of bees"
+    ],
+    "a": 1,
+    "e": "Accept: take willingly something offered. Related root: cap, cip, cept (to take; receive; get)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 70 of 115",
+    "q": "According to the source, what does “Percipient” mean?",
+    "bn": "",
+    "o": [
+      "good at noticing and understanding things",
+      "walk in a slow relaxed manner",
+      "doctor for the skin",
+      "inflammation of a joint"
+    ],
+    "a": 0,
+    "e": "Percipient: good at noticing and understanding things. Related root: cap, cip, cept (to take; receive; get)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 71 of 115",
+    "q": "According to the source, what does “Cardiac” mean?",
+    "bn": "",
+    "o": [
+      "walk in a slow relaxed manner",
+      "relating to the heart",
+      "fear of pain",
+      "plastid in plant cells containing color pigments"
+    ],
+    "a": 1,
+    "e": "Cardiac: relating to the heart. Related root: cardi, cardio (heart)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 72 of 115",
+    "q": "According to the source, what does “Cardiologist” mean?",
+    "bn": "",
+    "o": [
+      "living organism",
+      "people who listen to a program",
+      "study of color",
+      "heart doctor"
+    ],
+    "a": 3,
+    "e": "Cardiologist: heart doctor. Related root: cardi, cardio (heart)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 73 of 115",
+    "q": "According to the source, what does “Carnal” mean?",
+    "bn": "",
+    "o": [
+      "place for keeping birds",
+      "pertaining to body or flesh",
+      "relating to the heart",
+      "place where bees are reared"
+    ],
+    "a": 1,
+    "e": "Carnal: pertaining to body or flesh. Related root: carn, carni (flesh; meat)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 74 of 115",
+    "q": "According to the source, what does “Carnivorous” mean?",
+    "bn": "",
+    "o": [
+      "unbelievable",
+      "burn with a hot instrument",
+      "most exciting or important event or point in time",
+      "flesh-eating"
+    ],
+    "a": 3,
+    "e": "Carnivorous: flesh-eating. Related root: carn, carni (flesh; meat)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 75 of 115",
+    "q": "According to the source, what does “Caustic” mean?",
+    "bn": "",
+    "o": [
+      "hatred towards men",
+      "public sale to highest bidder",
+      "friendly and lovable",
+      "capable of burning or eating away"
+    ],
+    "a": 3,
+    "e": "Caustic: capable of burning or eating away. Related root: caust, caut (to burn)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 76 of 115",
+    "q": "According to the source, what does “Cauterize” mean?",
+    "bn": "",
+    "o": [
+      "free from bias, prejudice or malice",
+      "dead body",
+      "person blamed for wrongdoing or against the law",
+      "burn with a hot instrument"
+    ],
+    "a": 3,
+    "e": "Cauterize: burn with a hot instrument. Related root: caust, caut (to burn)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 77 of 115",
+    "q": "According to the source, what does “Centrifugal” mean?",
+    "bn": "",
+    "o": [
+      "moving outward from a center",
+      "a thing that can be chosen instead of another",
+      "study of color",
+      "flesh-eating"
+    ],
+    "a": 0,
+    "e": "Centrifugal: moving outward from a center. Related root: centr, centro, centri (center)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 78 of 115",
+    "q": "According to the source, what does “Egocentric” mean?",
+    "bn": "",
+    "o": [
+      "1,000 years",
+      "happening once a year",
+      "self-centered",
+      "study of color"
+    ],
+    "a": 2,
+    "e": "Egocentric: self-centered. Related root: centr, centro, centri (center)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 79 of 115",
+    "q": "According to the source, what does “Centroid” mean?",
+    "bn": "",
+    "o": [
+      "cells that produce color",
+      "full of anger and strong bitter feelings",
+      "people who listen to a program",
+      "center point of a geometric figure"
+    ],
+    "a": 3,
+    "e": "Centroid: center point of a geometric figure. Related root: centr, centro, centri (center)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 80 of 115",
+    "q": "According to the source, what does “Cerebral” mean?",
+    "bn": "",
+    "o": [
+      "climbing plant that grows on trees",
+      "pertaining to body or flesh",
+      "flesh-eating",
+      "pertaining to the brain"
+    ],
+    "a": 3,
+    "e": "Cerebral: pertaining to the brain. Related root: cerebr, cerebro (brain)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 81 of 115",
+    "q": "According to the source, what does “Cerebrospinal” mean?",
+    "bn": "",
+    "o": [
+      "arranging events in time order",
+      "branch of mechanics dealing with motion of gases and their effects on bodies in flow",
+      "people who listen to a program",
+      "pertaining to brain and spinal cord"
+    ],
+    "a": 3,
+    "e": "Cerebrospinal: pertaining to brain and spinal cord. Related root: cerebr, cerebro (brain)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 82 of 115",
+    "q": "According to the source, what does “Achromatic” mean?",
+    "bn": "",
+    "o": [
+      "happening once a year",
+      "without color",
+      "arranging events in time order",
+      "inflammation of a joint"
+    ],
+    "a": 1,
+    "e": "Achromatic: without color. Related root: chrom, chromo, chromat, chromato (color; pigment)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 83 of 115",
+    "q": "According to the source, what does “Chromatics” mean?",
+    "bn": "",
+    "o": [
+      "free from bias, prejudice or malice",
+      "study of color",
+      "machine that looks like a real person",
+      "a thing that can be chosen instead of another"
+    ],
+    "a": 1,
+    "e": "Chromatics: study of color. Related root: chrom, chromo, chromat, chromato (color; pigment)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 84 of 115",
+    "q": "According to the source, what does “Chromatophores” mean?",
+    "bn": "",
+    "o": [
+      "practice of growing crops or raising animals",
+      "cells that produce color",
+      "vehicle that moves a patient",
+      "date observed once a year"
+    ],
+    "a": 1,
+    "e": "Chromatophores: cells that produce color. Related root: chrom, chromo, chromat, chromato (color; pigment)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 85 of 115",
+    "q": "According to the source, what does “Chromoplast” mean?",
+    "bn": "",
+    "o": [
+      "foreigner or stranger",
+      "shady area formed by trees",
+      "specialist dentist who straightens teeth",
+      "plastid in plant cells containing color pigments"
+    ],
+    "a": 3,
+    "e": "Chromoplast: plastid in plant cells containing color pigments. Related root: chrom, chromo, chromat, chromato (color; pigment)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 86 of 115",
+    "q": "According to the source, what does “Chronic” mean?",
+    "bn": "",
+    "o": [
+      "lasting for a long time",
+      "full of anger and strong bitter feelings",
+      "someone who studies stars",
+      "someone working with trees"
+    ],
+    "a": 0,
+    "e": "Chronic: lasting for a long time. Related root: chron, chrono (time)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 87 of 115",
+    "q": "According to the source, what does “Chronological” mean?",
+    "bn": "",
+    "o": [
+      "arranging events in time order",
+      "pertaining to body or flesh",
+      "deserving to be blamed",
+      "burn with a hot instrument"
+    ],
+    "a": 0,
+    "e": "Chronological: arranging events in time order. Related root: chron, chrono (time)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 88 of 115",
+    "q": "According to the source, what does “Acclaim” mean?",
+    "bn": "",
+    "o": [
+      "place for keeping birds",
+      "praise or welcome publicly",
+      "center point of a geometric figure",
+      "full of anger and strong bitter feelings"
+    ],
+    "a": 1,
+    "e": "Acclaim: praise or welcome publicly. Related root: clam, claim (shout; cry out)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 89 of 115",
+    "q": "According to the source, what does “Clamour” mean?",
+    "bn": "",
+    "o": [
+      "fear of sour tastes",
+      "pertaining to the body",
+      "a loud cry",
+      "underground layer of water-bearing rock"
+    ],
+    "a": 2,
+    "e": "Clamour: a loud cry. Related root: clam, claim (shout; cry out)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 90 of 115",
+    "q": "According to the source, what does “Climax” mean?",
+    "bn": "",
+    "o": [
+      "violent tropical storm",
+      "heart doctor",
+      "friendly and lovable",
+      "most exciting or important event or point in time"
+    ],
+    "a": 3,
+    "e": "Climax: most exciting or important event or point in time. Related root: cli (to lean toward)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 91 of 115",
+    "q": "According to the source, what does “Inclination” mean?",
+    "bn": "",
+    "o": [
+      "deserving to be blamed",
+      "drug that makes one pain free",
+      "hatred towards men",
+      "feeling that makes someone want to behave in a particular way"
+    ],
+    "a": 3,
+    "e": "Inclination: feeling that makes someone want to behave in a particular way. Related root: cli (to lean toward)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 92 of 115",
+    "q": "According to the source, what does “Cognition” mean?",
+    "bn": "",
+    "o": [
+      "having no skill",
+      "make alive",
+      "feeling that makes someone want to behave in a particular way",
+      "process of acquiring knowledge"
+    ],
+    "a": 3,
+    "e": "Cognition: process of acquiring knowledge. Related root: cogn (know)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 93 of 115",
+    "q": "According to the source, what does “Recognize” mean?",
+    "bn": "",
+    "o": [
+      "discover that one knows",
+      "pertaining to the body",
+      "having no skill",
+      "government of the people"
+    ],
+    "a": 0,
+    "e": "Recognize: discover that one knows. Related root: cogn (know)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 94 of 115",
+    "q": "According to the source, what does “Corporal” mean?",
+    "bn": "",
+    "o": [
+      "pertaining to the body",
+      "exciting and pleasant",
+      "distinctive way of pronouncing language",
+      "arranging events in time order"
+    ],
+    "a": 0,
+    "e": "Corporal: pertaining to the body. Related root: corp (body)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 95 of 115",
+    "q": "According to the source, what does “Corpse” mean?",
+    "bn": "",
+    "o": [
+      "free from bias, prejudice or malice",
+      "warlike",
+      "orator appealing to passions and prejudices",
+      "dead body"
+    ],
+    "a": 3,
+    "e": "Corpse: dead body. Related root: corp (body)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 96 of 115",
+    "q": "According to the source, what does “Cosmonaut” mean?",
+    "bn": "",
+    "o": [
+      "arranging events in time order",
+      "pertaining to body or flesh",
+      "Russian astronaut",
+      "practice of growing crops or raising animals"
+    ],
+    "a": 2,
+    "e": "Cosmonaut: Russian astronaut. Related root: cosm (universe)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 97 of 115",
+    "q": "According to the source, what does “Cosmos” mean?",
+    "bn": "",
+    "o": [
+      "pertaining to body or flesh",
+      "praise or welcome publicly",
+      "1,000 years",
+      "the universe"
+    ],
+    "a": 3,
+    "e": "Cosmos: the universe. Related root: cosm (universe)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 98 of 115",
+    "q": "According to the source, what does “Cranial” mean?",
+    "bn": "",
+    "o": [
+      "discover that one knows",
+      "pertaining to the skull",
+      "inflammation of the skin",
+      "self-centered"
+    ],
+    "a": 1,
+    "e": "Cranial: pertaining to the skull. Related root: cranio (skull)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 99 of 115",
+    "q": "According to the source, what does “Cranium” mean?",
+    "bn": "",
+    "o": [
+      "skull of vertebrates",
+      "flesh-eating",
+      "public sale to highest bidder",
+      "belief that something is true or valid"
+    ],
+    "a": 0,
+    "e": "Cranium: skull of vertebrates. Related root: cranio (skull)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 100 of 115",
+    "q": "According to the source, what does “Credence” mean?",
+    "bn": "",
+    "o": [
+      "belief that something is true or valid",
+      "center point of a geometric figure",
+      "pertaining to the body",
+      "let air reach something"
+    ],
+    "a": 0,
+    "e": "Credence: belief that something is true or valid. Related root: cred (belief; believe)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 101 of 115",
+    "q": "According to the source, what does “Incredible” mean?",
+    "bn": "",
+    "o": [
+      "doctor for teeth",
+      "unbelievable",
+      "skull of vertebrates",
+      "people who listen to a program"
+    ],
+    "a": 1,
+    "e": "Incredible: unbelievable. Related root: cred (belief; believe)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 102 of 115",
+    "q": "According to the source, what does “Culpable” mean?",
+    "bn": "",
+    "o": [
+      "deserving to be blamed",
+      "pertaining to the body",
+      "promoting the flow of blood",
+      "praise or welcome publicly"
+    ],
+    "a": 0,
+    "e": "Culpable: deserving to be blamed. Related root: culp (blame; fault)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 103 of 115",
+    "q": "According to the source, what does “Culprit” mean?",
+    "bn": "",
+    "o": [
+      "center point of a geometric figure",
+      "person blamed for wrongdoing or against the law",
+      "violent tropical storm",
+      "friendly and lovable"
+    ],
+    "a": 1,
+    "e": "Culprit: person blamed for wrongdoing or against the law. Related root: culp (blame; fault)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 104 of 115",
+    "q": "According to the source, what does “Cycle” mean?",
+    "bn": "",
+    "o": [
+      "repeated sequence of events",
+      "good at noticing and understanding things",
+      "praise or welcome publicly",
+      "pertaining to brain and spinal cord"
+    ],
+    "a": 0,
+    "e": "Cycle: repeated sequence of events. Related root: cycl (circle)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 105 of 115",
+    "q": "According to the source, what does “Cyclone” mean?",
+    "bn": "",
+    "o": [
+      "violent tropical storm",
+      "Russian astronaut",
+      "people who listen to a program",
+      "belief that something is true or valid"
+    ],
+    "a": 0,
+    "e": "Cyclone: violent tropical storm. Related root: cycl (circle)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 106 of 115",
+    "q": "According to the source, what does “Democracy” mean?",
+    "bn": "",
+    "o": [
+      "branch of mechanics dealing with motion of gases and their effects on bodies in flow",
+      "underground layer of water-bearing rock",
+      "love for mankind",
+      "government of the people"
+    ],
+    "a": 3,
+    "e": "Democracy: government of the people. Related root: dem, demo (people)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 107 of 115",
+    "q": "According to the source, what does “Demography” mean?",
+    "bn": "",
+    "o": [
+      "state of being short or quick",
+      "without color",
+      "study of population",
+      "someone working with trees"
+    ],
+    "a": 2,
+    "e": "Demography: study of population. Related root: dem, demo (people)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 108 of 115",
+    "q": "According to the source, what does “Dendriform” mean?",
+    "bn": "",
+    "o": [
+      "burn with a hot instrument",
+      "star-shaped symbol",
+      "in shape of a tree",
+      "without color"
+    ],
+    "a": 2,
+    "e": "Dendriform: in shape of a tree. Related root: dendr, dendro, dendri (tree)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 109 of 115",
+    "q": "According to the source, what does “Dendrochronology” mean?",
+    "bn": "",
+    "o": [
+      "dating events by studying tree growth rings",
+      "relating to teeth",
+      "process of acquiring knowledge",
+      "public sale to highest bidder"
+    ],
+    "a": 0,
+    "e": "Dendrochronology: dating events by studying tree growth rings. Related root: dendr, dendro, dendri (tree)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 110 of 115",
+    "q": "According to the source, what does “Philodendron” mean?",
+    "bn": "",
+    "o": [
+      "harsh or sharp criticism in a clever way; sour or bitter taste",
+      "feeling that makes someone want to behave in a particular way",
+      "climbing plant that grows on trees",
+      "dating events by studying tree growth rings"
+    ],
+    "a": 2,
+    "e": "Philodendron: climbing plant that grows on trees. Related root: dendr, dendro, dendri (tree)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 111 of 115",
+    "q": "According to the source, what does “Dental” mean?",
+    "bn": "",
+    "o": [
+      "relating to teeth",
+      "love for mankind",
+      "friendly and lovable",
+      "arranging events in time order"
+    ],
+    "a": 0,
+    "e": "Dental: relating to teeth. Related root: dent, dont (tooth)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 112 of 115",
+    "q": "According to the source, what does “Dentist” mean?",
+    "bn": "",
+    "o": [
+      "hatred towards men",
+      "practice of growing crops or raising animals",
+      "burn with a hot instrument",
+      "doctor for teeth"
+    ],
+    "a": 3,
+    "e": "Dentist: doctor for teeth. Related root: dent, dont (tooth)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 113 of 115",
+    "q": "According to the source, what does “Orthodontist” mean?",
+    "bn": "",
+    "o": [
+      "person blamed for wrongdoing or against the law",
+      "orator appealing to passions and prejudices",
+      "discover that one knows",
+      "specialist dentist who straightens teeth"
+    ],
+    "a": 3,
+    "e": "Orthodontist: specialist dentist who straightens teeth. Related root: dent, dont (tooth)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 114 of 115",
+    "q": "According to the source, what does “Dermatitis” mean?",
+    "bn": "",
+    "o": [
+      "person blamed for wrongdoing or against the law",
+      "inflammation of a joint",
+      "living organism",
+      "inflammation of the skin"
+    ],
+    "a": 3,
+    "e": "Dermatitis: inflammation of the skin. Related root: derm, derma (skin)."
+  },
+  {
+    "topic": "Vocabulary examples",
+    "sub": "Example Words · 115 of 115",
+    "q": "According to the source, what does “Dermatologist” mean?",
+    "bn": "",
+    "o": [
+      "inflammation of a joint",
+      "relating to management of land",
+      "doctor for the skin",
+      "distinctive way of pronouncing language"
+    ],
+    "a": 2,
+    "e": "Dermatologist: doctor for the skin. Related root: derm, derma (skin)."
+  }
+];
+const sourceQuestions=questions.map((q,i)=>({...q,_sourceIndex:i}));
+const originalOptionSets=sourceQuestions.map(q=>({o:[...q.o],a:q.a}));
+function shuffleQuestionOrder(){
+ const order=[...sourceQuestions];
+ for(let i=order.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[order[i],order[j]]=[order[j],order[i]];}
+ questions.splice(0,questions.length,...order);
+ originalOptionSets.splice(0,originalOptionSets.length,...questions.map(q=>({o:[...q.o],a:q.a})));
+}
+function restoreQuestionOrder(savedOrder){
+ if(!Array.isArray(savedOrder)||savedOrder.length!==sourceQuestions.length)return;
+ const byId=new Map(sourceQuestions.map(q=>[q._sourceIndex,q]));
+ if(savedOrder.length!==byId.size||new Set(savedOrder).size!==byId.size||savedOrder.some(id=>!byId.has(id)))return;
+ questions.splice(0,questions.length,...savedOrder.map(id=>byId.get(id)));
+ originalOptionSets.splice(0,originalOptionSets.length,...questions.map(q=>({o:[...q.o],a:q.a})));
+}
+function shuffleFreshOptions(){
+ questions.forEach((q,i)=>{
+  const original=originalOptionSets[i];
+  const correctText=original.o[original.a];
+  const shuffled=[...original.o];
+  for(let j=shuffled.length-1;j>0;j--){
+   const k=Math.floor(Math.random()*(j+1));
+   [shuffled[j],shuffled[k]]=[shuffled[k],shuffled[j]];
+  }
+  q.o=shuffled;
+  q.a=shuffled.indexOf(correctText);
+ });
+}
+function restoreOptionOrders(optionOrders){
+ if(!Array.isArray(optionOrders)||optionOrders.length!==questions.length)return;
+ optionOrders.forEach((saved,i)=>{
+  if(saved&&Array.isArray(saved.o)&&saved.o.length===originalOptionSets[i].o.length&&
+     saved.o.every(x=>originalOptionSets[i].o.includes(x))&&
+     Number.isInteger(saved.a)&&saved.a>=0&&saved.a<saved.o.length&&
+     saved.o[saved.a]===originalOptionSets[i].o[originalOptionSets[i].a]){
+   questions[i].o=[...saved.o];
+   questions[i].a=saved.a;
+  }
+ });
+}
+const $=s=>document.querySelector(s),letters=["A","B","C","D"];
+function optionLabel(op){
+ const parts=String(op).split("|||");
+ if(language==="bengali")return parts[1]||parts[0];
+ if(language==="english")return parts[0];
+ return parts.length>1?`${parts[0]} / ${parts[1]}`:parts[0];
+}
+let answers=Array(questions.length).fill(null),burned=Array(questions.length).fill(false),review=Array(questions.length).fill(false),viewed=Array(questions.length).fill(false),times=Array(questions.length).fill(0),expired=Array(questions.length).fill(false),started=false,submitted=false,untimedMode=false,selectedMode="timed",remaining=30,stageSeconds=5,questionRemaining=Array(questions.length).fill(5),lastTick=Date.now(),difficulty="medium",language="english",activeQ=0,currentQuestion=0,observer=null,soundOn=true,audioCtx=null,timerId=null,modalAction=null;
+let notebook=loadNotebook();
+function loadAttempt(){try{return JSON.parse(localStorage.getItem(TEST_KEY+"|attempt")||"null")}catch(e){return null}}
+function saveAttempt(){if(submitted)return;try{localStorage.setItem(TEST_KEY+"|attempt",JSON.stringify({answers,burned,review,viewed,times,expired,remaining:Math.max(0,Number(remaining)||0),stageSeconds,questionRemaining,started,untimedMode,difficulty,language,currentQuestion,questionOrder:questions.map(q=>q._sourceIndex),optionOrders:questions.map(q=>({o:[...q.o],a:q.a})),shuffleCycle}))}catch(e){}}
+function restoreAttempt(){
+ const a=loadAttempt();
+ if(!a||!Array.isArray(a.answers)||a.answers.length!==questions.length)return;
+ shuffleCycle=[0,1,2,3].includes(Number(a.shuffleCycle))?Number(a.shuffleCycle):0;
+ 
+ answers=a.answers;
+ burned=Array.isArray(a.burned)?a.burned:burned;
+ review=Array.isArray(a.review)?a.review:review;
+ viewed=Array.isArray(a.viewed)?a.viewed:viewed;
+ times=Array.isArray(a.times)&&a.times.length===questions.length?a.times:times;
+ expired=Array.isArray(a.expired)&&a.expired.length===questions.length?a.expired:expired;
+ stageSeconds=[5,10,15].includes(Number(a.stageSeconds))?Number(a.stageSeconds):5; questionRemaining=Array.isArray(a.questionRemaining)&&a.questionRemaining.length===questions.length?a.questionRemaining:Array(questions.length).fill(stageSeconds); remaining=Math.max(0,Number(questionRemaining[currentQuestion])||0);
+ difficulty="medium";
+ untimedMode=!!a.untimedMode;
+ selectedMode=untimedMode?"unlimited":(Number(a.stageSeconds)===15?"stage15":(Number(a.stageSeconds)===10?"stage10":"stage5"));
+ language=untimedMode?(a.language||"bilingual"):"english";
+ currentQuestion=Math.max(0,Math.min(questions.length-1,Number(a.currentQuestion)||0));
+ $("#levelSelect").value=difficulty;
+ confirmedLevel=difficulty;
+ $("#languageSelect").value="english";
+ $("#liveLanguageSelect").value="english";
+ updateSetupPreview();
+ started=false;
+ submitted=false;
+ if(a.started&&(untimedMode||remaining>0)){
+  $("#startBtn").textContent="Resume Exam";
+  $("#startPanel p").textContent="A previous attempt was saved on this browser. Tap Resume Exam to continue.";
+ }
+}
+const NOTEBOOK_KEY=TEST_KEY+"|mistakes-only-v2";
+function loadNotebook(){
+ try{
+  const saved=JSON.parse(localStorage.getItem(NOTEBOOK_KEY)||"{}");
+  if(!saved||typeof saved!=="object"||Array.isArray(saved))return{};
+  return Object.fromEntries(Object.entries(saved).filter(([key,item])=>
+   item&&item.question&&Array.isArray(item.question.o)&&
+   Number.isInteger(item.selected)&&Number.isInteger(item.correct)&&
+   item.selected!==item.correct
+  ));
+ }catch(e){return{}}
+}
+function saveNotebook(){
+ try{
+  const mistakes=Object.fromEntries(Object.entries(notebook).filter(([key,item])=>
+   item&&item.question&&Array.isArray(item.question.o)&&
+   Number.isInteger(item.selected)&&Number.isInteger(item.correct)&&
+   item.selected!==item.correct
+  ));
+  notebook=mistakes;
+  localStorage.setItem(NOTEBOOK_KEY,JSON.stringify(mistakes));
+ }catch(e){}
+}
+function applyBurnVisual(card){
+ if(!card)return;
+ card.classList.add("burned-out");
+ const overlay=document.createElement("div");
+ overlay.className="burn-overlay";
+ overlay.setAttribute("aria-hidden","true");
+ const flames=Array.from({length:16},(_,n)=>{
+  const x=(n*37+7)%96,size=20+((n*11)%22),bottom=-4+((n*13)%34);
+  const duration=2.2+((n*7)%15)/10,delay=-((n*9)%22)/10;
+  return `<span class="flame" style="--x:${x}%;--size:${size}px;--bottom:${bottom}px;--duration:${duration}s;--delay:${delay}s">🔥</span>`;
+ }).join("");
+ const embers=Array.from({length:8},(_,n)=>{
+  const x=(n*43+13)%98,bottom=(n*17)%32,duration=2.2+((n*5)%10)/10,delay=-((n*3)%14)/10;
+  return `<i class="ember" style="--x:${x}%;--bottom:${bottom}px;--duration:${duration}s;--delay:${delay}s"></i>`;
+ }).join("");
+ overlay.innerHTML='<div class="heat"></div>'+flames+embers;
+ card.appendChild(overlay);
+ card.querySelectorAll(".option,.qactions button").forEach(el=>{el.disabled=true;});
+ if("IntersectionObserver" in window){
+  const observer=new IntersectionObserver(entries=>entries.forEach(entry=>overlay.classList.toggle("paused",!entry.isIntersecting)),{threshold:0.01});
+  observer.observe(card);
+  card._burnObserver=observer;
+ }
+}
+function render(){
+ $("#questions").innerHTML=questions.map((q,i)=>`<article class="qcard" id="q${i}" data-index="${i}"><div class="qtop"><div class="qmeta"><span class="qnum">QUESTION ${i+1}</span><span class="tag">${q.topic} · ${q.sub}</span><span class="timebadge" id="tb${i}">◷ 0s</span></div><div class="qactions"><button class="mini reviewbtn" data-review="${i}">⚑ Review</button><button class="mini" data-clear="${i}">Clear</button><button class="mini" data-shot="${i}">▧ Screenshot</button><button class="mini solution" data-solution="${i}">View Solution</button></div></div><div class="question">${language==="bengali"?q.bn:q.q}</div>${language==="bilingual"?`<p class="bn">${q.bn}</p>`:""}<div class="options">${q.o.map((op,j)=>{let shown=optionLabel(op);return `<button class="option" data-q="${i}" data-a="${j}"><span class="letter">${letters[j]}</span><span>${shown}</span></button>`}).join("")}</div><div class="solutionbox" id="sol${i}"><strong>Correct answer: ${letters[q.a]}. ${optionLabel(q.o[q.a])}</strong><br>${language==="bengali"?(q.eBn||q.e):language==="bilingual"?q.e+"<br><span class=\"bn\">"+(q.eBn||"")+"</span>":q.e}</div></article>`).join("");
+ $("#questions").insertAdjacentHTML("beforeend",`<div class="question-nav" aria-label="Question navigation"><button type="button" class="prev-question" id="prevQuestion">← Previous</button><button type="button" class="next-question" id="nextQuestion">Next Question →</button></div>`);
+ $("#palette").innerHTML=questions.map((q,i)=>`<button class="pal" data-go="${i}" id="p${i}">${i+1}</button>`).join("");
+ burned.forEach((isBurned,i)=>{if(isBurned)applyBurnVisual($("#q"+i));});
+ viewed.forEach((isViewed,i)=>{if(isViewed){const box=$("#sol"+i);if(box)box.classList.add("show");}});
+ updateUI();setupObserver();
+}
+function updateLiveScore(){
+ let correct=0,wrong=0,score=0;
+ questions.forEach((q,i)=>{if(viewed[i]||answers[i]===null)return;if(answers[i]===q.a){correct++;score+=2}else{wrong++;score-=.5}});
+ const el=$("#liveScore");if(el)el.textContent=`Score: ${score.toFixed(1)}`;
+ return {correct,wrong,score};
+}
+function updateUI(){
+ let n=answers.filter((a,i)=>a!==null&&!viewed[i]&&!expired[i]).length,done=questions.filter((q,i)=>answers[i]!==null||viewed[i]||burned[i]||expired[i]).length;
+ $("#count").textContent=`${n} answered · ${done}/${questions.length} completed`;$("#progress").style.width=(done/questions.length*100)+"%";updateQuestionClock();
+ updateLiveScore();
+ questions.forEach((q,i)=>{let p=$("#p"+i);if(!p)return;p.className="pal"+(expired[i]?" expired":burned[i]?" burned":viewed[i]?" viewed":answers[i]!==null?" answered":"")+(review[i]&&!viewed[i]?" review":"");p.disabled=submitted;let card=$("#q"+i);if(card){card.classList.toggle("active-question",i===currentQuestion);card.querySelectorAll(".option").forEach((b,j)=>{b.classList.toggle("selected",answers[i]===j);b.classList.toggle("feedback-correct",answers[i]!==null&&j===answers[i]&&answers[i]===q.a);b.classList.toggle("feedback-wrong",answers[i]!==null&&j===answers[i]&&answers[i]!==q.a);b.disabled=submitted||viewed[i]||expired[i]||answers[i]!==null;});let rb=card.querySelector(".reviewbtn");if(rb){rb.classList.toggle("active",review[i]);rb.textContent=review[i]?"⚑ Marked":"⚑ Review";}card.querySelectorAll("[data-clear],[data-review],[data-shot],[data-solution]").forEach(b=>b.disabled=submitted||(viewed[i]&&b.hasAttribute("data-clear"))||(answers[i]!==null&&(b.hasAttribute("data-clear")||b.hasAttribute("data-solution"))));}let t=$("#tb"+i);if(t)t.textContent=expired[i]?"⏱ Time expired": "◷ "+formatTime(times[i]);});
+ const prev=$("#prevQuestion"),next=$("#nextQuestion");if(prev)prev.disabled=findNextAvailable(currentQuestion,-1)<0||submitted;if(next){next.disabled=findNextAvailable(currentQuestion,1)<0||submitted;const answered=answers[currentQuestion]!==null||viewed[currentQuestion]||burned[currentQuestion];next.classList.toggle("ready",answered&&!next.disabled);next.textContent="Next Question →";}
+}
+function formatTime(s){return s<60?Math.floor(s)+"s":Math.floor(s/60)+"m "+Math.floor(s%60)+"s"}
+function setupObserver(){
+ if(observer)observer.disconnect();
+ // Keep IntersectionObserver only as a lightweight wake-up signal.
+ if("IntersectionObserver"in window){
+  observer=new IntersectionObserver(()=>{activeQ=findMostVisibleQuestion()},{threshold:[0,.1,.25,.5,.75,1]});
+  document.querySelectorAll(".qcard").forEach(c=>observer.observe(c));
+ }
+ window.addEventListener("scroll",()=>{if(!document.hidden)activeQ=findMostVisibleQuestion()},{passive:true});
+ window.addEventListener("resize",()=>{activeQ=findMostVisibleQuestion()},{passive:true});
+ activeQ=findMostVisibleQuestion();
+}
+function findMostVisibleQuestion(){
+ const cards=document.querySelectorAll(".qcard");
+ const vh=window.innerHeight||document.documentElement.clientHeight;
+ let bestIndex=activeQ,bestArea=0;
+ cards.forEach(card=>{
+  const r=card.getBoundingClientRect();
+  const visibleH=Math.max(0,Math.min(r.bottom,vh)-Math.max(r.top,0));
+  const visibleW=Math.max(0,Math.min(r.right,window.innerWidth)-Math.max(r.left,0));
+  const area=visibleH*visibleW;
+  if(area>bestArea){bestArea=area;bestIndex=Number(card.dataset.index)}
+ });
+ return bestIndex;
+}
+function beep(freq=650,dur=.07,type="sine"){if(!soundOn)return;try{audioCtx=audioCtx||new(window.AudioContext||window.webkitAudioContext)();let o=audioCtx.createOscillator(),g=audioCtx.createGain();o.type=type;o.frequency.value=freq;g.gain.setValueAtTime(.07,audioCtx.currentTime);g.gain.exponentialRampToValueAtTime(.001,audioCtx.currentTime+dur);o.connect(g);g.connect(audioCtx.destination);o.start();o.stop(audioCtx.currentTime+dur)}catch(e){}}
+
+function playButtonSound(el){
+ if(!soundOn||!el)return;
+ let id=el.id||"", key="";
+ if(el.dataset.q!==undefined){return;} // Answer selection has its own correct/incorrect sound.
+ if(el.dataset.go!==undefined){key="palette"}
+ else if(el.id==="prevQuestion"){key="previous"}
+ else if(el.id==="nextQuestion"){key="next"}
+ else if(el.id==="submitBtn"||el.id==="confirmModal"){key="submit"}
+ else if(el.id==="paletteToggle"){key="paletteToggle"}
+ else if(el.id==="darkBtn"){key="theme"}
+ else if(el.id==="soundBtn"){key="sound"}
+ else if(el.id==="fullBtn"){key="fullscreen"}
+ else if(el.id==="startBtn"||el.id==="setupStart"){key="start"}
+ else if(el.id==="startNewBtn"||el.id==="restartBtn"){key="restart"}
+ else if(el.id==="setupCancel"||el.id==="cancelModal"||el.id==="levelRethink"){key="cancel"}
+ else if(el.id==="levelAccept"){key="confirm"}
+ else if(el.dataset.review!==undefined){key="review"}
+ else if(el.dataset.clear!==undefined){key="clear"}
+ else if(el.dataset.shot!==undefined){key="screenshot"}
+ else if(el.dataset.solution!==undefined){key="solution"}
+ else if(el.dataset.burn!==undefined){key="burn"}
+ else if(el.dataset.toggle){key="toggle"}
+ else if(el.id==="retakeBtn"||el.id==="retakeNext"){key="retake"}
+ else if(el.id==="clearNotebook"){key="delete"}
+ else if(el.classList.contains("printbtn")){key="print"}
+ else if(el.classList.contains("primary")){key="primary"}
+ else if(el.classList.contains("secondary")){key="secondary"}
+ else {key="generic:"+id+":"+el.textContent.trim().slice(0,18)}
+ const presets={
+  palette:{f:520,t:"sine",d:.055},previous:{f:390,t:"triangle",d:.07},
+  next:{f:740,t:"sine",d:.075},submit:{f:260,t:"sawtooth",d:.13},
+  paletteToggle:{f:610,t:"triangle",d:.06},theme:{f:470,t:"sine",d:.08},
+  sound:{f:880,t:"sine",d:.05},fullscreen:{f:680,t:"triangle",d:.07},
+  start:{f:660,t:"sine",d:.12},restart:{f:330,t:"sawtooth",d:.1},
+  cancel:{f:300,t:"triangle",d:.07},confirm:{f:790,t:"sine",d:.09},
+  review:{f:570,t:"triangle",d:.07},clear:{f:350,t:"sawtooth",d:.07},
+  screenshot:{f:1000,t:"square",d:.045},solution:{f:550,t:"sine",d:.1},
+  burn:{f:180,t:"sawtooth",d:.16},toggle:{f:620,t:"triangle",d:.06},
+  retake:{f:760,t:"sine",d:.09},delete:{f:220,t:"sawtooth",d:.12},
+  print:{f:920,t:"square",d:.06},primary:{f:700,t:"sine",d:.07},
+  secondary:{f:430,t:"triangle",d:.06}
+ };
+ let cfg=presets[key];
+ if(!cfg){
+  let hash=0;for(let i=0;i<key.length;i++)hash=(hash*31+key.charCodeAt(i))>>>0;
+  cfg={f:420+(hash%520),t:["sine","triangle","square"][hash%3],d:.055};
+ }
+ try{
+  audioCtx=audioCtx||new(window.AudioContext||window.webkitAudioContext)();
+  if(audioCtx.state==="suspended")audioCtx.resume();
+  const o=audioCtx.createOscillator(),g=audioCtx.createGain();
+  o.type=cfg.t;o.frequency.setValueAtTime(cfg.f,audioCtx.currentTime);
+  g.gain.setValueAtTime(.045,audioCtx.currentTime);
+  g.gain.exponentialRampToValueAtTime(.001,audioCtx.currentTime+cfg.d);
+  o.connect(g);g.connect(audioCtx.destination);o.start();o.stop(audioCtx.currentTime+cfg.d);
+ }catch(e){}
+}
+document.addEventListener("click",e=>{
+ const button=e.target.closest("button");
+ if(button&&!button.disabled)playButtonSound(button);
+});
+function updateSetupPreview(){
+ if(selectedMode==="unlimited"){
+  $("#timePreview").textContent="∞";
+  $("#timePerQuestion").textContent="No time limit";
+  $("#levelHint").textContent="Unlimited practice: take as much time as you need. No countdown or automatic advancement.";
+ }else{
+  const sec=selectedMode==="stage15"?15:(selectedMode==="stage10"?10:5);
+  $("#timePreview").textContent=sec+" sec";
+  $("#timePerQuestion").textContent=sec+" seconds per question";
+  $("#levelHint").textContent="Each question gets its own "+sec+"-second countdown. On timeout, the test moves to the next question.";
+ }
+}
+function setPracticeMode(mode){
+ selectedMode=["stage5","stage10","stage15","unlimited"].includes(mode)?mode:"stage5";
+ untimedMode=selectedMode==="unlimited";
+ stageSeconds=selectedMode==="stage15"?15:(selectedMode==="stage10"?10:5);
+ [["timedModeBtn","stage5"],["stage10ModeBtn","stage10"],["stage15ModeBtn","stage15"]].forEach(([id,mode])=>{
+  const el=$("#"+id); if(!el)return;
+  const active=selectedMode===mode;
+  el.classList.toggle("active",active);
+  el.setAttribute("aria-pressed",String(active));
+ });
+ $("#unlimitedModeBtn").classList.toggle("active",untimedMode);
+ $("#unlimitedModeBtn").setAttribute("aria-pressed",String(untimedMode));
+ $("#timepreviewWrap").classList.toggle("hidden",untimedMode);
+ $("#setupLanguageLabel").classList.add("hidden");
+ $("#languageSelect").classList.add("hidden");
+ $("#liveLanguageWrap").classList.add("hidden");
+ language="english";
+ updateSetupPreview();
+}
+function openSetup(){
+ if(started)return;
+ const saved=loadAttempt();
+ const resumable=!!(saved&&saved.started&&Array.isArray(saved.answers)&&saved.answers.length===questions.length&&Array.isArray(saved.questionRemaining));
+ setPracticeMode(resumable?(saved.untimedMode?"unlimited":(Number(saved.stageSeconds)===15?"stage15":(Number(saved.stageSeconds)===10?"stage10":"stage5"))):"stage5");
+ $("#setupModal").classList.add("show");$("#setupModal").setAttribute("aria-hidden","false");updateSetupPreview()
+}
+function start(){
+ if(started)return;
+ language="english";
+ const saved=loadAttempt();
+ const resuming=!!(saved&&saved.started&&Array.isArray(saved.answers)&&saved.answers.length===questions.length&&Array.isArray(saved.questionRemaining));
+ if(!resuming){
+  stageSeconds=selectedMode==="stage15"?15:(selectedMode==="stage10"?10:5);
+  untimedMode=selectedMode==="unlimited";
+  expired=Array(questions.length).fill(false);
+  questionRemaining=Array(questions.length).fill(stageSeconds);
+  remaining=stageSeconds;
+  answers=Array(questions.length).fill(null);
+  burned=Array(questions.length).fill(false);
+  review=Array(questions.length).fill(false);
+  viewed=Array(questions.length).fill(false);
+  times=Array(questions.length).fill(0);
+  currentQuestion=0;
+ }else{
+  stageSeconds=[5,10,15].includes(Number(saved.stageSeconds))?Number(saved.stageSeconds):5;
+  untimedMode=!!saved.untimedMode;
+  selectedMode=untimedMode?"unlimited":(stageSeconds===15?"stage15":(stageSeconds===10?"stage10":"stage5"));
+  expired=Array.isArray(saved.expired)&&saved.expired.length===questions.length?saved.expired:expired;
+  questionRemaining=saved.questionRemaining;
+  answers=saved.answers;
+  burned=Array.isArray(saved.burned)&&saved.burned.length===questions.length?saved.burned:burned;
+  review=Array.isArray(saved.review)&&saved.review.length===questions.length?saved.review:review;
+  viewed=Array.isArray(saved.viewed)&&saved.viewed.length===questions.length?saved.viewed:viewed;
+  times=Array.isArray(saved.times)&&saved.times.length===questions.length?saved.times:times;
+  currentQuestion=Math.max(0,Math.min(questions.length-1,Number(saved.currentQuestion)||0));
+  remaining=Math.max(0,Number(questionRemaining[currentQuestion])||0);
+ }
+ language="english";
+ $("#liveLanguageSelect").value="english";
+ if(remaining<=0){remaining=0;autoAdvanceStage();if(submitted)return;}
+ render();
+ started=true;
+ updateLiveScore();
+ updateQuestionClock();
+ $("#setupModal").classList.remove("show");
+ $("#setupModal").setAttribute("aria-hidden","true");
+ $("#startPanel").classList.add("hidden");
+ $("#examLayout").classList.remove("hidden");
+ $("#submitBtn").classList.remove("hidden");
+ $("#shuffleBtn").disabled=false;
+ $("#submitBtn").disabled=false;
+ $("#startBtn").disabled=true;
+ $("#startBtn").textContent="Stage Mode Started";
+ lastTick=Date.now();
+ activeQ=currentQuestion;
+ clearInterval(timerId);
+ timerId=setInterval(tick,100);
+ beep(520,.12);
+ saveAttempt();
+ window.scrollTo({top:0,behavior:"smooth"});
+}
+function findNextPending(from){
+ for(let k=1;k<=questions.length;k++){
+  const i=(from+k+questions.length)%questions.length;
+  if(!expired[i]&&answers[i]===null&&!viewed[i]&&!burned[i])return i;
+ }
+ return -1;
+}
+function findNextAvailable(from,dir=1){
+ const i=from+dir;
+ return i>=0&&i<questions.length?i:-1;
+}
+function updateQuestionClock(){
+ if(untimedMode){
+  $("#timer").textContent="∞";
+  $("#timer").classList.remove("warn");
+  $("#timerLabel").textContent=`Question ${currentQuestion+1} of ${questions.length} · Unlimited time`;
+  return;
+ }
+ const sec=Math.ceil(remaining);
+ $("#timer").textContent=`00:${String(sec).padStart(2,"0")}`;
+ $("#timer").classList.toggle("warn",remaining<=10);
+ $("#timerLabel").textContent=`Question ${currentQuestion+1} of ${questions.length} · ${stageSeconds}s per question`;
+}
+function accountElapsed(now=Date.now()){
+ const delta=Math.max(0,(now-lastTick)/1000);
+ if(started&&!submitted&&!document.hidden){
+  times[currentQuestion]=(Number(times[currentQuestion])||0)+delta;
+  if(!untimedMode){
+   questionRemaining[currentQuestion]=Math.max(0,(Number(questionRemaining[currentQuestion])||0)-delta);
+   remaining=questionRemaining[currentQuestion];
+  }
+  const badge=$("#tb"+currentQuestion);
+  if(badge)badge.textContent="◷ "+formatTime(times[currentQuestion]);
+ }
+ lastTick=now;
+ return delta;
+}
+function autoAdvanceStage(){
+ if(submitted)return;
+ expired[currentQuestion]=true;
+ questionRemaining[currentQuestion]=0;
+ remaining=0;
+ beep(880,.12,"sine");
+ try{if(navigator.vibrate)navigator.vibrate([70,35,100]);}catch(e){}
+ if(currentQuestion>=questions.length-1){
+  saveAttempt();
+  submit(true);
+  return;
+ }
+ currentQuestion++;
+ activeQ=currentQuestion;
+ remaining=Math.max(0,Number(questionRemaining[currentQuestion])||stageSeconds);
+ if(remaining<=0)remaining=stageSeconds;
+ questionRemaining[currentQuestion]=remaining;
+ lastTick=Date.now();
+ render();
+ updateQuestionClock();
+ saveAttempt();
+ window.scrollTo({top:0,behavior:"smooth"});
+}
+function timeExpired(){
+ if(untimedMode||remaining>0||submitted)return false;
+ autoAdvanceStage();
+ return true;
+}
+function moveToQuestion(i){
+ if(i<0||i>=questions.length||submitted||expired[i])return;
+ if(started){
+  accountElapsed();
+  if(timeExpired())return;
+ }
+ currentQuestion=i;
+ activeQ=i;
+ remaining=untimedMode?0:Math.max(0,Number(questionRemaining[i])||0);
+ if(!untimedMode&&remaining<=0&&!expired[i]){remaining=stageSeconds;questionRemaining[i]=stageSeconds;}
+ lastTick=Date.now();
+ updateUI();
+ updateQuestionClock();
+ saveAttempt();
+ window.scrollTo({top:0,behavior:"smooth"});
+}
+function tick(){
+ if(started&&!submitted&&!document.hidden){
+  accountElapsed();
+  if(timeExpired())return;
+ }
+ updateQuestionClock();
+ saveAttempt();
+}
+
+document.addEventListener("visibilitychange",()=>{
+ // Discard the hidden interval so it is never added to a question's time.
+ lastTick=Date.now();
+ if(!document.hidden)activeQ=findMostVisibleQuestion();
+});
+function showModal(title,msg,yes,cancelLabel="Cancel"){ $("#modalTitle").textContent=title;$("#modalText").textContent=msg;$("#confirmModal").textContent=yes.label||"Confirm";$("#cancelModal").textContent=cancelLabel;modalAction=yes.fn;$("#modal").classList.add("show")}
+$("#cancelModal").onclick=()=>$("#modal").classList.remove("show");
+$("#confirmModal").onclick=()=>{let fn=modalAction;$("#modal").classList.remove("show");if(fn)fn()};
+function submit(auto=false){
+ if(submitted)return;
+ if(!auto){showModal("Submit exam?","Are you sure you want to submit? You will not be able to change your answers.",{label:"Submit exam",fn:()=>finish()});return;}
+ const modal=$("#modal"),cancel=$("#cancelModal"),confirm=$("#confirmModal");
+ $("#modalTitle").textContent="⏰ Time is up!";
+ $("#modalText").textContent="The total test time has ended. Your test is being submitted automatically…";
+ cancel.style.display="none";confirm.style.display="none";
+ modal.classList.add("auto-submit-modal","show");
+ beep(740,.12,"sine");setTimeout(()=>beep(920,.18,"sine"),150);
+ setTimeout(()=>{cancel.style.display="";confirm.style.display="";modal.classList.remove("auto-submit-modal");if(!submitted)finish();},1900);
+}
+function finish(){submitted=true;$("#shuffleBtn").disabled=true;try{localStorage.removeItem(TEST_KEY+"|attempt")}catch(e){}clearInterval(timerId);if(observer)observer.disconnect();beep(420,.16);$("#startPanel").classList.add("hidden");$("#examLayout").classList.add("hidden");$("#results").style.display="block";$("#submitBtn").disabled=true;calculateResult();window.scrollTo({top:0,behavior:"smooth"})}
+function calculateResult(){
+ let correct=0,wrong=0,unanswered=0,score=0,attempted=0;
+ questions.forEach((q,i)=>{if(viewed[i]){unanswered++;return}if(answers[i]===null){unanswered++;return}attempted++;if(answers[i]===q.a){correct++;score+=2}else{wrong++;score-=.5;let old=notebook[i]||{attemptCount:0};notebook[i]={question:q,selected:answers[i],correct:q.a,explanation:q.e,attemptCount:old.attemptCount+1,lastAttempt:new Date().toLocaleString()}}});
+ saveNotebook();let totalTime=times.reduce((a,b)=>a+b,0),avg=totalTime/questions.length,accuracy=attempted?correct/attempted*100:0,attemptRate=attempted/questions.length*100;
+ $("#score").textContent=`${score.toFixed(1)} / ${questions.length*2}`;$("#resultline").textContent=`${correct} correct • ${wrong} incorrect • ${unanswered} unanswered or solution-viewed`;
+ let fastest=Math.min(...times),slowest=Math.max(...times);
+ $("#metrics").innerHTML=[["Correct",correct],["Incorrect",wrong],["Unanswered / timed out",unanswered],["Solution viewed",viewed.filter(Boolean).length],["Accuracy",accuracy.toFixed(1)+"%"],["Attempt rate",attemptRate.toFixed(1)+"%"],["Time taken",formatTime(totalTime)],["Avg / question",formatTime(avg)],["Fastest",formatTime(fastest)],["Slowest",formatTime(slowest)]].map(x=>`<div class="metric"><b>${x[1]}</b><span>${x[0]}</span></div>`).join("");
+ let topics={};questions.forEach((q,i)=>{let t=topics[q.topic]||{attempted:0,correct:0,incorrect:0};if(!viewed[i]&&answers[i]!==null){t.attempted++;if(answers[i]===q.a)t.correct++;else t.incorrect++}topics[q.topic]=t});
+ let entries=Object.entries(topics).map(([name,t])=>({name,...t,accuracy:t.attempted?t.correct/t.attempted*100:0}));let ranked=entries.filter(t=>t.attempted).sort((a,b)=>b.accuracy-a.accuracy);
+ $("#topicStats").innerHTML=`<table><thead><tr><th>Topic</th><th>Attempted</th><th>Correct</th><th>Incorrect</th><th>Accuracy</th></tr></thead><tbody>${entries.map(t=>`<tr><td>${t.name}</td><td>${t.attempted}</td><td>${t.correct}</td><td>${t.incorrect}</td><td>${t.accuracy.toFixed(0)}%</td></tr>`).join("")}</tbody></table><p style="font-size:11px;color:var(--muted)">Strongest: ${ranked[0]?.name||"—"}${ranked.length>1?" • Weakest: "+ranked[ranked.length-1].name:""}</p>`;
+ $("#timeStats").innerHTML=`<table><thead><tr><th>Q</th><th>Time</th><th>Status</th></tr></thead><tbody>${questions.map((q,i)=>({i,t:times[i]})).sort((a,b)=>b.t-a.t).map(x=>`<tr><td>${x.i+1}</td><td>${formatTime(x.t)}</td><td>${status(x.i)}</td></tr>`).join("")}</tbody></table>`;
+ $("#answerReview").innerHTML=questions.map((q,i)=>`<div class="reviewrow"><b>Q${i+1}. ${q.q}</b><div style="color:var(--muted)">${q.bn}</div><div>Selected: ${answers[i]===null?"Not answered":letters[answers[i]]+". "+optionLabel(q.o[answers[i]])} • Correct: ${letters[q.a]}. ${optionLabel(q.o[q.a])}</div><div class="status ${viewed[i]?"viewed":answers[i]===null?"unanswered":answers[i]===q.a?"correct":"incorrect"}">${status(i)}</div><div style="color:var(--muted);margin-top:3px">${q.e}</div></div>`).join("");
+ renderNotebook();
+}
+function status(i){return expired[i]?"Time expired (0 marks)":viewed[i]?"Solution viewed (0 marks)":burned[i]?"Skipped/locked (0 marks)":answers[i]===null?"Unanswered":answers[i]===questions[i].a?"Correct":"Incorrect"}
+function renderNotebook(){
+ const items=Object.entries(notebook).filter(([key,item])=>
+  item&&item.question&&Array.isArray(item.question.o)&&
+  Number.isInteger(item.selected)&&Number.isInteger(item.correct)&&
+  item.selected!==item.correct
+ );
+ $("#notebookList").innerHTML=items.length
+  ?items.map(([i,item])=>`<div class="notebookitem"><b>Q${Number(i)+1} • ${item.question.topic}</b><br>${item.question.q}<br>Selected: ${letters[item.selected]} • Correct: ${letters[item.correct]} • Attempts: ${item.attemptCount||1}<br><span style="color:var(--muted)">Last attempt: ${item.lastAttempt||"—"}</span><br>${item.explanation||""}</div>`).join("")
+  :"<p style='font-size:12px;color:var(--muted)'>No mistakes recorded yet. Only incorrectly answered questions will appear here.</p>";
+}
+function showRetake(){
+ let entries=Object.entries(notebook).filter(([key,item])=>item&&item.question&&Array.isArray(item.question.o)&&Number.isInteger(item.question.a)&&Number.isInteger(item.selected)&&Number.isInteger(item.correct)&&item.selected!==item.correct);
+ let area=$("#retakeArea");
+ if(!entries.length){area.innerHTML="<p>No incorrect questions to retake yet. Complete and submit the test with at least one incorrect answer first.</p>";area.scrollIntoView({behavior:"smooth",block:"nearest"});return}
+ let idx=0;
+ function draw(){
+  if(idx>=entries.length){area.innerHTML="<h4>Retake complete</h4><p>Correctly answered items have been removed from your notebook.</p>";renderNotebook();area.scrollIntoView({behavior:"smooth",block:"nearest"});return}
+  const [key,item]=entries[idx],q=item.question;
+  area.innerHTML=`<div class="section open" style="margin-top:12px"><h3>Retake ${idx+1} of ${entries.length} • ${q.topic||"Review"}</h3><b>${q.q}</b><p class="bn">${q.bn||""}</p><div id="retakeOptions">${q.o.map((op,j)=>`<button type="button" class="retakeopt" data-ra="${j}">${letters[j]}. ${optionLabel(op)}</button>`).join("")}</div><div class="feedback" id="retakeFeedback" aria-live="polite"></div><div id="retakeExplain" style="font-size:12px;color:var(--muted);margin-top:5px"></div><button type="button" class="primary hidden" id="retakeNext">Next question</button></div>`;
+  area.querySelectorAll("[data-ra]").forEach(b=>b.addEventListener("click",()=>{
+   if(b.disabled)return;
+   const answer=Number(b.dataset.ra),correct=answer===q.a;
+   area.querySelectorAll("[data-ra]").forEach(x=>x.disabled=true);
+   const feedback=area.querySelector("#retakeFeedback"),explain=area.querySelector("#retakeExplain"),next=area.querySelector("#retakeNext");
+   feedback.textContent=correct?"Correct! Removed from your mistake notebook.":"Not quite. This question will stay in your mistake notebook.";
+   feedback.style.color=correct?"var(--green)":"var(--red)";
+   explain.textContent=`Correct answer: ${letters[q.a]}. ${optionLabel(q.o[q.a])}. ${q.e||""}`;
+   if(correct){delete notebook[key];saveNotebook();beep(880,.15)}else{item.attemptCount=(item.attemptCount||0)+1;item.lastAttempt=new Date().toLocaleString();saveNotebook();beep(220,.2,"sawtooth")}
+   next.classList.remove("hidden");
+  }));
+  area.querySelector("#retakeNext").addEventListener("click",()=>{idx++;draw()});
+  area.scrollIntoView({behavior:"smooth",block:"nearest"});
+ }
+ draw();
+}
+$("#retakeBtn").addEventListener("click",showRetake);
+$("#clearNotebook").onclick=()=>showModal("Clear mistake notebook?","This permanently clears the notebook saved in this browser/device.",{label:"Clear notebook",fn:()=>{notebook={};saveNotebook();renderNotebook();$("#retakeArea").innerHTML=""}});
+function screenshot(i){let q=questions[i],scale=2,w=900,pad=44,canvas=document.createElement("canvas"),ctx=canvas.getContext("2d"),font='24px Arial';let lines=[];ctx.font=font;function wrap(text,max){let words=text.split(/\s+/),line="";let out=[];for(let word of words){let test=line?line+" "+word:word;if(ctx.measureText(test).width>max&&line){out.push(line);line=word}else line=test}if(line)out.push(line);return out}
+let qlines=wrap(q.q,w-pad*2),bnlines=wrap(q.bn,w-pad*2),olines=q.o.map((o,j)=>wrap(`${letters[j]}. ${optionLabel(o)}`,w-pad*2-30));let height=pad+34+34+qlines.length*34+bnlines.length*30+20+olines.reduce((s,l)=>s+l.length*32+12,0)+pad;
+canvas.width=w*scale;canvas.height=height*scale;ctx.scale(scale,scale);ctx.fillStyle="#ffffff";ctx.fillRect(0,0,w,height);ctx.fillStyle="#14243b";ctx.fillRect(0,0,w,78);ctx.fillStyle="#fff";ctx.font="bold 22px Arial";ctx.fillText("PIPE AND CISTERN • SSC CGL PYQ PRACTICE",pad,34);ctx.font="15px Arial";ctx.fillText(`QUESTION ${i+1} | ${q.topic} • ${q.sub} | Time: ${formatTime(times[i])}`,pad,60);let y=120;ctx.fillStyle="#1c2938";ctx.font="bold 24px Arial";qlines.forEach(l=>{ctx.fillText(l,pad,y);y+=34});ctx.fillStyle="#526273";ctx.font="20px Arial";bnlines.forEach(l=>{ctx.fillText(l,pad,y);y+=30});y+=15;
+q.o.forEach((o,j)=>{let h=olines[j].length*32+12;ctx.strokeStyle=answers[i]===j?"#2878d0":"#d9e1ea";ctx.lineWidth=1.5;ctx.beginPath();ctx.roundRect(pad,y-22,w-pad*2,h,9);ctx.stroke();ctx.fillStyle="#1c2938";ctx.font="19px Arial";olines[j].forEach((l,k)=>ctx.fillText(l,pad+16,y+k*32));if(answers[i]===j){ctx.fillStyle="#2878d0";ctx.font="bold 14px Arial";ctx.fillText("SELECTED",w-pad-105,y+1)}y+=h+12});
+canvas.toBlob(blob=>{if(!blob)return;let url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download=`SSC_CGL_Pipe_Cistern_30Q_Q${i+1}.png`;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)},"image/png")}
+function carryTimeToNext(i){
+ const next=findNextPending(i);
+ if(next<0){submit(true);return;}
+ moveToQuestion(next);
+}
+$("#questions").addEventListener("click",e=>{let b=e.target.closest("button");if(!b)return;if(b.dataset.q!==undefined){
+ let i=+b.dataset.q,a=+b.dataset.a;
+ if(!started||submitted||i!==currentQuestion||viewed[i]||burned[i]||expired[i]||answers[i]!==null)return;
+ accountElapsed();
+ if(timeExpired())return;
+ answers[i]=a;
+ const correct=a===questions[i].a;
+ beep(correct?820:260,.09,correct?"sine":"triangle");
+ try{if(!correct&&navigator.vibrate)navigator.vibrate([45,35,70]);}catch(err){}
+ updateUI();saveAttempt();
+ setTimeout(()=>{if(!submitted&&currentQuestion===i)carryTimeToNext(i)},280)
+}else if(b.dataset.review!==undefined){let i=+b.dataset.review;if(submitted||viewed[i])return;review[i]=!review[i];updateUI()}else if(b.dataset.clear!==undefined){let i=+b.dataset.clear;if(submitted||viewed[i])return;answers[i]=null;updateUI()}else if(b.dataset.shot!==undefined){screenshot(+b.dataset.shot)}else if(b.dataset.solution!==undefined){let i=+b.dataset.solution;if(viewed[i])return;showModal("View solution?","Revealing the solution will lock this question. It will count as unanswered and earn zero marks.",{label:"Reveal solution",fn:()=>{let y=window.scrollY;viewed[i]=true;answers[i]=null;let box=$("#sol"+i);box.classList.add("show");updateUI();saveAttempt();const next=findNextPending(i);if(next>=0)moveToQuestion(next);else submit(true);}})}});
+$("#questions").addEventListener("click",e=>{
+ const b=e.target.closest("#prevQuestion,#nextQuestion");if(!b)return;
+ if(b.id==="prevQuestion"){
+  const prev=findNextAvailable(currentQuestion,-1);if(prev>=0)moveToQuestion(prev);
+ }else{
+  const next=findNextAvailable(currentQuestion,1);if(next>=0)moveToQuestion(next);
+ }
+});
+const paletteBox=$(".palettebox");
+const paletteButton=$("#paletteToggle");
+function setPaletteOpen(open){
+  paletteBox.classList.toggle("palette-open",open);
+  paletteButton.setAttribute("aria-expanded",String(open));
+  paletteButton.setAttribute("aria-label",open?"Close question palette":"Open question palette");
+  paletteButton.title=open?"Close question palette":"Open question palette";
+}
+$("#palette").addEventListener("click",e=>{
+  let b=e.target.closest("[data-go]");
+  if(b){
+    const target=Number(b.dataset.go);if(expired[target])return;moveToQuestion(target);
+    setPaletteOpen(false);
+  }
+});
+
+const shuffleButton=$("#shuffleBtn");
+function shuffleArray(items){
+ const out=[...items];
+ for(let i=out.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[out[i],out[j]]=[out[j],out[i]];}
+ return out;
+}
+
+let shuffleCycle=0; // 0 = chronological, 1–3 = three distinct arrangements
+function makeQuestionArrangement(cycle){
+ const base=sourceQuestions.map(q=>({...q,o:[...q.o]}));
+ if(cycle===1)return shuffleArray(base);
+ if(cycle===2){
+  // Alternate questions from the first and second halves.
+  const mid=Math.ceil(base.length/2),left=base.slice(0,mid),right=base.slice(mid),out=[];
+  for(let i=0;i<Math.max(left.length,right.length);i++){
+   if(i<left.length)out.push(left[i]);
+   if(i<right.length)out.push(right[i]);
+  }
+  return out;
+ }
+ if(cycle===3)return base.reverse();
+ return base;
+}
+function arrangeOptions(q,cycle){
+ const original=sourceQuestions.find(x=>x._sourceIndex===q._sourceIndex);
+ const opts=[...original.o];
+ if(cycle===1)return shuffleArray(opts);
+ if(cycle===2)return opts.slice(1).concat(opts.slice(0,1));
+ if(cycle===3)return opts.reverse();
+ return opts;
+}
+function reshuffleEntireTest(){
+ if(!started||submitted)return;
+ accountElapsed();
+ if(timeExpired())return;
+ const keepQuestionNumber=currentQuestion;
+ const stateBySource=new Map();
+ questions.forEach((q,i)=>{
+  const selectedText=answers[i]===null?null:q.o[answers[i]];
+  stateBySource.set(q._sourceIndex,{
+   selectedText,burned:burned[i],review:review[i],viewed:viewed[i],
+   times:times[i],expired:expired[i],questionRemaining:questionRemaining[i]
+  });
+ });
+ shuffleCycle=(shuffleCycle+1)%4;
+ const arranged=makeQuestionArrangement(shuffleCycle);
+ const nextStates={answers:[],burned:[],review:[],viewed:[],times:[],expired:[],questionRemaining:[]};
+ arranged.forEach(q=>{
+  const state=stateBySource.get(q._sourceIndex)||{};
+  const originalCorrect=sourceQuestions.find(x=>x._sourceIndex===q._sourceIndex).a;
+  const correctText=sourceQuestions.find(x=>x._sourceIndex===q._sourceIndex).o[originalCorrect];
+  q.o=arrangeOptions(q,shuffleCycle);
+  q.a=q.o.indexOf(correctText);
+  nextStates.answers.push(state.selectedText===null||state.selectedText===undefined?null:q.o.indexOf(state.selectedText));
+  ["burned","review","viewed","times","expired","questionRemaining"].forEach(key=>nextStates[key].push(state[key]??(key==="questionRemaining"?stageSeconds:0)));
+ });
+ questions.splice(0,questions.length,...arranged);
+ answers=nextStates.answers;burned=nextStates.burned;review=nextStates.review;
+ viewed=nextStates.viewed;times=nextStates.times;expired=nextStates.expired;
+ questionRemaining=nextStates.questionRemaining;
+ currentQuestion=Math.max(0,Math.min(questions.length-1,keepQuestionNumber));
+ activeQ=currentQuestion;
+ render();
+ updateUI();
+ saveAttempt();
+ // Keep the same question number selected, but show the newly arranged question at that position.
+ window.scrollTo({top:0,behavior:"auto"});
+ const labels=["Chronological order","Shuffle pattern 1: Random","Shuffle pattern 2: Alternating","Shuffle pattern 3: Reverse"];
+ const toast=$("#shuffleToast");
+ if(toast){toast.textContent=shuffleCycle===0?"Restored chronological order":labels[shuffleCycle];toast.classList.add("show");clearTimeout(window._shuffleToastTimer);window._shuffleToastTimer=setTimeout(()=>toast.classList.remove("show"),900);}
+ shuffleButton.textContent=shuffleCycle===0?"⇄":String(shuffleCycle);
+ shuffleButton.dataset.cycle=String(shuffleCycle);
+ shuffleButton.title=shuffleCycle===0?"Reshuffle questions and options":`Current arrangement: pattern ${shuffleCycle}. Click for next pattern.`;
+ shuffleButton.classList.remove("shuffle-spin");void shuffleButton.offsetWidth;shuffleButton.classList.add("shuffle-spin");
+}
+shuffleButton.addEventListener("click",reshuffleEntireTest);
+
+
+paletteButton.setAttribute("aria-expanded","false");
+paletteButton.addEventListener("click",()=>setPaletteOpen(!paletteBox.classList.contains("palette-open")));
+document.addEventListener("keydown",e=>{if(e.key==="Escape")setPaletteOpen(false)});
+document.addEventListener("click",e=>{
+  if(paletteBox.classList.contains("palette-open") &&
+     !paletteBox.contains(e.target) && !paletteButton.contains(e.target)){
+    setPaletteOpen(false);
+  }
+});
+let confirmedLevel=$("#levelSelect").value;
+const LEVEL_TEASERS={
+ noob:{emoji:"🌱",title:"Everyone starts somewhere!",message:"Let's build your momentum. Take your time and enjoy the challenge! 💪"},
+ medium:{emoji:"⚖️",title:"A balanced challenge!",message:"Show us what you've learned. Stay focused and trust your preparation! 🎯"},
+ pro:{emoji:"🔥",title:"Now things get serious!",message:"Bring your A-game. Accuracy and speed both matter! ⚡"},
+ superhuman:{emoji:"🧠",title:"Only your sharpest thinking will survive!",message:"Five minutes. Fifty questions. Are you ready for the ultimate challenge? 😈"}
+};
+function closeLevelConfirm(){ $("#levelConfirmModal").classList.remove("show");$("#levelConfirmModal").setAttribute("aria-hidden","true"); }
+function showLevelConfirm(level){let t=LEVEL_TEASERS[level]||LEVEL_TEASERS.medium;$("#levelConfirmEmoji").textContent=t.emoji;$("#levelConfirmTitle").textContent=t.title;$("#levelConfirmMessage").textContent=t.message;$("#levelConfirmModal").classList.add("show");$("#levelConfirmModal").setAttribute("aria-hidden","false");}
+$("#startBtn").onclick=openSetup;
+$("#timedModeBtn").onclick=()=>setPracticeMode("stage5");
+$("#stage10ModeBtn").onclick=()=>setPracticeMode("stage10");
+$("#stage15ModeBtn").onclick=()=>setPracticeMode("stage15");
+$("#unlimitedModeBtn").onclick=()=>setPracticeMode("unlimited");
+function resetToLanding(){
+ clearInterval(timerId);timerId=null;
+ if(observer){observer.disconnect();observer=null}
+ try{localStorage.removeItem(TEST_KEY+"|attempt")}catch(e){}
+ answers=Array(questions.length).fill(null);
+ burned=Array(questions.length).fill(false);
+ review=Array(questions.length).fill(false);
+ viewed=Array(questions.length).fill(false);
+ times=Array(questions.length).fill(0);expired=Array(questions.length).fill(false);
+ started=false;submitted=false;untimedMode=selectedMode==="unlimited";stageSeconds=selectedMode==="stage15"?15:(selectedMode==="stage10"?10:5);remaining=untimedMode?0:stageSeconds;questionRemaining=Array(questions.length).fill(stageSeconds);
+ activeQ=0;currentQuestion=0;lastTick=Date.now();
+ $("#results").style.display="none";
+ $("#examLayout").classList.add("hidden");
+ $("#submitBtn").classList.add("hidden");
+ $("#startPanel").classList.remove("hidden");
+ $("#startBtn").disabled=false;$("#startBtn").textContent="Start Exam";
+ $("#setupModal").classList.remove("show");$("#setupModal").setAttribute("aria-hidden","true");
+ $("#questions").innerHTML="";
+ updateQuestionClock();
+ window.scrollTo({top:0,behavior:"smooth"});
+}
+$("#startNewBtn").onclick=()=>{resetToLanding();openSetup()};
+$("#setupStart").onclick=start;$("#liveLanguageSelect").value="english";$("#liveLanguageSelect").onchange=()=>{if(!untimedMode){language="english";$("#liveLanguageSelect").value="english";return;}const y=window.scrollY;language=$("#liveLanguageSelect").value;$("#languageSelect").value="english";render();saveAttempt();requestAnimationFrame(()=>window.scrollTo(0,y));};$("#setupCancel").onclick=()=>{$("#setupModal").classList.remove("show");$("#setupModal").setAttribute("aria-hidden","true")};
+$("#levelSelect").onchange=()=>{updateSetupPreview();showLevelConfirm($("#levelSelect").value)};
+$("#levelAccept").onclick=()=>{confirmedLevel=$("#levelSelect").value;closeLevelConfirm();};
+$("#levelRethink").onclick=()=>{$("#levelSelect").value=confirmedLevel;updateSetupPreview();closeLevelConfirm();};
+$("#levelConfirmModal").addEventListener("click",e=>{if(e.target===$("#levelConfirmModal")){$("#levelSelect").value=confirmedLevel;updateSetupPreview();closeLevelConfirm();}});$("#submitBtn").addEventListener("click",e=>{e.preventDefault();if(started&&!submitted)finish();});$("#darkBtn").onclick=()=>{document.body.classList.toggle("dark");$("#darkBtn").textContent=document.body.classList.contains("dark")?"☀":"◐"};
+$("#soundBtn").onclick=()=>{soundOn=!soundOn;$("#soundBtn").textContent=soundOn?"🔊":"🔇";$("#soundBtn").title=soundOn?"Sound on":"Sound off"};
+$("#fullBtn").onclick=async()=>{try{if(!document.fullscreenElement){await document.documentElement.requestFullscreen()}else await document.exitFullscreen()}catch(e){alert("Full screen is not supported by this browser.")}};
+document.addEventListener("fullscreenchange",()=>$("#fullBtn").textContent=document.fullscreenElement?"⤢":"⛶");
+document.querySelectorAll("[data-toggle]").forEach(btn=>btn.addEventListener("click",()=>{
+ const panel=document.getElementById(btn.dataset.toggle);
+ if(!panel)return;
+ const opening=!panel.classList.contains("open");
+ panel.classList.toggle("open",opening);
+ btn.classList.toggle("active",opening);
+ if(opening)panel.scrollIntoView({behavior:"smooth",block:"start"});
+}));
+$("#restartBtn").onclick=()=>{resetToLanding();};
+restoreAttempt();
+if(shuffleButton){shuffleButton.textContent=shuffleCycle===0?"⇄":String(shuffleCycle);shuffleButton.dataset.cycle=String(shuffleCycle);}render();
+
+</script>
+</body>
+</html>
