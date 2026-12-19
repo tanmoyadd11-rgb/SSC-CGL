@@ -1,0 +1,1553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#14243b">
+<title>Physics Numerical Calculations — 50Q Mock Test</title>
+<style>
+:root{--navy:#14243b;--navy2:#1d3554;--blue:#2878d0;--blue2:#e8f2ff;--bg:#edf2f7;--card:#fff;--ink:#1c2938;--muted:#66768a;--line:#d9e1ea;--green:#168653;--greenbg:#e5f5ed;--red:#c43b42;--redbg:#fff0f0;--amber:#a66b0b;--amberbg:#fff4d9;--shadow:0 3px 12px #1b355015}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-size:14px;line-height:1.48}
+body.dark{--bg:#101923;--card:#1a2735;--ink:#e8eef5;--muted:#a7b5c5;--line:#344455;--blue2:#203b57;--greenbg:#173c30;--redbg:#47272b;--amberbg:#46381f;--shadow:0 3px 14px #0005}
+button{font:inherit;cursor:pointer}button:focus-visible,a:focus-visible{outline:3px solid #75b8ff;outline-offset:2px}
+header{position:sticky;top:0;z-index:30;background:linear-gradient(115deg,var(--navy),var(--navy2));color:white;padding:13px max(14px,calc((100% - 1080px)/2)) 12px;box-shadow:0 3px 14px #0b1b2b35}
+.headline{display:flex;align-items:center;justify-content:space-between;gap:10px}.brand{min-width:0}.brand h1{font-size:17px;line-height:1.2;margin:0 0 3px;font-weight:750;letter-spacing:.1px}.brand p{margin:0;color:#c4d2e2;font-size:11px}
+.toolbar{max-width:1080px;margin:11px auto 0;display:flex;align-items:center;gap:8px;flex-wrap:wrap}.timer{background:#fff;color:#14243b;border-radius:8px;padding:6px 10px;font-size:18px;font-weight:800;min-width:78px;text-align:center;font-variant-numeric:tabular-nums}.timer.warn{color:#b4232b;background:#fff0f0}
+.stat{font-size:12px;color:#dce7f3;white-space:nowrap}.progress{height:6px;background:#ffffff35;border-radius:9px;flex:1;min-width:65px;overflow:hidden}.progress span{display:block;height:100%;background:#69b4ff;width:0;transition:width .2s}
+.toolbtn{height:34px;min-width:34px;padding:0 9px;border:1px solid #ffffff45;border-radius:7px;background:#ffffff13;color:white;font-size:12px}.toolbtn.icon{width:34px;padding:0;font-size:16px}.submit{background:#c83d45;border-color:#c83d45;color:white;font-weight:700;padding:0 14px;height:34px;border-radius:7px}
+main{max-width:1080px;margin:14px auto;padding:0 12px 30px}.startpanel{background:var(--card);border:1px solid var(--line);border-radius:11px;padding:18px;box-shadow:var(--shadow);margin-bottom:12px;display:flex;align-items:center;justify-content:space-between;gap:16px}.startpanel h2{margin:0 0 3px;font-size:17px}.startpanel p{margin:0;color:var(--muted);font-size:12px}.primary{background:var(--blue);color:#fff;border:0;border-radius:7px;padding:10px 17px;font-weight:700;white-space:nowrap}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 222px;gap:12px;align-items:start}.questions{min-width:0}.palettebox{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px;box-shadow:var(--shadow);position:sticky;top:125px}.palettebox h3{margin:0 0 9px;font-size:13px}.palette{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}.pal.burned{background:#351308!important;color:#ff8b3d!important;border-color:#ff6a16!important;box-shadow:inset 0 0 0 1px rgba(255,106,22,.35)}.pal{height:31px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);font-size:11px;font-weight:650}.pal.answered{background:var(--greenbg);border-color:#80c8a5;color:var(--green)}.pal.review{background:var(--amberbg);border-color:#e5c477;color:var(--amber)}.pal.expired{background:#e3e7ec;border-color:#9aa5b1;color:#657180;text-decoration:line-through;cursor:not-allowed}.pal.viewed{background:var(--blue2);border-color:#7aaee8;color:var(--blue)}.legend{display:grid;grid-template-columns:1fr 1fr;gap:6px 8px;margin-top:10px;color:var(--muted);font-size:10px}.dot{display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:4px;background:#aab5c1}.dot.g{background:#39a879}.dot.a{background:#d9a43e}.dot.b{background:#428bd5}
+.qcard{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 15px;margin-bottom:11px;box-shadow:var(--shadow);scroll-margin-top:150px}.qtop{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px}.qnum{font-size:12px;font-weight:800;color:var(--blue)}.qmeta{display:flex;gap:6px;align-items:center;flex-wrap:wrap}.tag,.timebadge{font-size:10px;padding:3px 7px;border-radius:20px;background:var(--blue2);color:var(--blue);font-weight:650}.timebadge{background:var(--bg);color:var(--muted);font-variant-numeric:tabular-nums}.qactions{display:flex;gap:5px;flex-wrap:wrap}.mini{font-size:10px;padding:5px 8px;border:1px solid var(--line);background:var(--card);color:var(--muted);border-radius:6px}.mini.reviewbtn.active{background:var(--amberbg);color:var(--amber);border-color:#e5c477}.mini.solution{color:var(--blue);border-color:#9bbfe7}
+.question{font-size:15px;font-weight:730;line-height:1.42;margin:8px 0 4px}.bn{font-family:"Noto Sans Bengali","Nirmala UI","Vrinda",sans-serif;font-weight:500;color:var(--muted);font-size:13px;line-height:1.55;margin:0 0 10px}
+.options{display:grid;gap:7px}.option{display:flex;align-items:flex-start;gap:9px;width:100%;text-align:left;padding:9px 10px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:7px;line-height:1.4;font-size:13px}.option .letter{flex:0 0 22px;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;background:var(--bg);color:var(--muted);font-size:11px;font-weight:750}.option.selected{border-color:var(--blue);background:var(--blue2)}.option.selected .letter{background:var(--blue);color:#fff}.option:disabled{cursor:default;opacity:1}.option.correct{border-color:#3ba779;background:var(--greenbg)}.option.wrong{border-color:#d45b60;background:var(--redbg)}
+.solutionbox{display:none;margin-top:10px;padding:10px 12px;border-radius:7px;background:var(--blue2);border:1px solid #9bbfe7;font-size:12px}.solutionbox.show{display:block}.solutionbox strong{color:var(--blue)}
+.overlay{position:fixed;inset:0;background:#0a1726a8;display:none;align-items:center;justify-content:center;padding:18px;z-index:20}.overlay.show{display:flex}.modal{max-width:390px;width:100%;background:var(--card);color:var(--ink);padding:18px;border-radius:12px;box-shadow:0 15px 55px #0005}
+.auto-submit-modal .modal{animation:autoSubmitPop .55s cubic-bezier(.2,.9,.25,1.25) both;text-align:center;border:2px solid var(--blue)}
+.auto-submit-modal #modalTitle{font-size:22px;animation:autoSubmitPulse .8s ease-in-out infinite alternate}
+.auto-submit-modal #modalText{font-size:14px;margin-top:10px}
+@keyframes autoSubmitPop{0%{opacity:0;transform:translateY(22px) scale(.72)}70%{opacity:1;transform:translateY(-4px) scale(1.04)}100%{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes autoSubmitPulse{from{transform:scale(1)}to{transform:scale(1.045)}}
+.modal h3{margin:0 0 7px}.modal p{font-size:13px;color:var(--muted);margin:0 0 14px}.modalactions{display:flex;justify-content:flex-end;gap:8px}.secondary{background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:7px;padding:8px 13px}
+#results{display:none}#results .section{display:none}#results .section.open{display:block;scroll-margin-top:150px}.resulthead{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:17px;margin-bottom:12px}.score{font-size:34px;font-weight:850;color:var(--blue);line-height:1.15}.metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:13px}.metric{padding:9px;background:var(--bg);border-radius:7px}.metric b{display:block;font-size:16px}.metric span{font-size:10px;color:var(--muted)}
+.section{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;margin-bottom:11px}.section h3{font-size:14px;margin:0 0 10px}.section table{width:100%;border-collapse:collapse;font-size:12px}.section th,.section td{padding:7px 6px;border-bottom:1px solid var(--line);text-align:left}.section th{color:var(--muted);font-weight:650}.reviewrow{padding:10px 0;border-bottom:1px solid var(--line);font-size:12px}.reviewrow:last-child{border:0}.status{font-weight:750}.status.correct{color:var(--green)}.status.incorrect{color:var(--red)}.status.unanswered,.status.viewed{color:var(--amber)}
+footer{text-align:center;color:var(--muted);font-size:11px;padding:18px 10px}footer a{color:var(--blue);text-decoration:none}
+.actionrow{display:flex;gap:7px;flex-wrap:wrap}.hidden{display:none!important}.notebookitem{padding:9px 0;border-bottom:1px solid var(--line);font-size:12px}.retakeopt{display:block;width:100%;text-align:left;margin:6px 0;padding:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:6px}.feedback{margin-top:7px;font-weight:700}
+@media(max-width:700px){.palettebox{display:none;position:fixed;z-index:60;left:10px;right:10px;top:112px;max-height:65vh;overflow:auto;box-shadow:0 12px 35px #0005}.palettebox.palette-open{display:block}.palettebox{order:0}header{padding:11px 12px}.brand h1{font-size:15px}.layout{grid-template-columns:1fr}.palettebox{order:0}.palette{grid-template-columns:repeat(10,minmax(0,1fr));gap:4px}.pal{height:29px;font-size:10px}.legend{grid-template-columns:repeat(4,1fr)}.qcard{padding:12px}.question{font-size:14px}.toolbar{gap:6px}.timer{font-size:16px;min-width:70px}.stat{font-size:11px}.startpanel{align-items:flex-start;flex-direction:column}.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:390px){.toolbtn{height:32px;min-width:32px;padding:0 7px}.toolbtn.icon{width:32px}.submit{height:32px;padding:0 10px}.qactions{gap:4px}.mini{padding:5px 6px;font-size:9px}.palette{grid-template-columns:repeat(10,minmax(0,1fr));gap:3px}.pal{height:27px;font-size:9px}.brand h1{font-size:14px}}
+
+/* Extra clearance in fullscreen so the top header stays below the selfie-camera/notch area. */
+:fullscreen header { padding-top: calc(44px + env(safe-area-inset-top, 0px)); top:0; }
+:fullscreen main { scroll-padding-top: 18px; }
+
+.resultactions{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 12px;position:relative}
+.resultactions button{border:0;border-radius:8px;padding:11px 13px;font-weight:750;font-size:12px;cursor:pointer}
+.printbtn{background:#1769aa;color:#fff;box-shadow:0 2px 5px #1769aa40}
+.resulttoggle{background:var(--blue2);color:var(--blue);border:1px solid #8bb6e5!important}
+.resulttoggle.active{background:var(--blue);color:#fff}
+.restarttop{background:var(--green);color:#fff;margin-left:auto}
+@media(max-width:520px){.resultactions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.resultactions button{width:100%;padding:11px 7px}.restarttop{margin-left:0}}
+@media print{
+  *{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}
+  body{background:#fff!important;color:#172536!important}
+  header,.resultactions,footer,.overlay{display:none!important}
+  #results{display:block!important}
+  #results .section{display:block!important;break-inside:avoid}
+  .resulthead,.section{box-shadow:none!important;border:1px solid #cbd5df!important}
+  .resulthead{background:#eef4fb!important}
+  .metric{background:#edf2f7!important}
+  .score{color:#1769aa!important}
+  .status.correct{color:#168653!important}.status.incorrect{color:#c43b42!important}
+}
+
+
+.setupbackdrop{display:none;position:fixed;inset:0;z-index:100;background:#081525bd;backdrop-filter:blur(5px);padding:18px;align-items:center;justify-content:center}
+.setupbackdrop.show{display:flex}.setupcard{width:min(100%,430px);background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:18px;padding:23px;box-shadow:0 20px 70px #0005;animation:setupPop .18s ease-out}
+@keyframes setupPop{from{opacity:0;transform:translateY(10px) scale(.98)}to{opacity:1;transform:none}}
+.setup-kicker{font-size:10px;font-weight:850;letter-spacing:1.5px;color:var(--blue);margin-bottom:7px}.setupcard h2{font-size:22px;margin:0 0 5px}
+.setup-intro{font-size:13px;color:var(--muted);margin:0 0 19px}.setup-label{display:block;font-size:12px;font-weight:800;margin:14px 0 6px}
+.setup-select{width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:inherit;font-size:14px}
+.mode-options{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:13px 0 17px}.mode-option{min-width:0;text-align:left;padding:13px 12px;border:1.5px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);cursor:pointer;transition:border-color .15s,background .15s,transform .15s}.mode-option strong{display:block;font-size:13px;margin-bottom:5px}.mode-option span{display:block;font-size:11px;line-height:1.45;color:var(--muted)}.mode-option.active{border-color:var(--blue);background:var(--blue2);box-shadow:inset 0 0 0 1px var(--blue)}.mode-option:active{transform:scale(.985)}
+@media(max-width:360px){.mode-options{grid-template-columns:1fr}}
+.levelhint{font-size:11px;color:var(--muted);margin-top:6px;min-height:16px}.timepreview{display:flex;align-items:center;justify-content:space-between;background:var(--blue2);border-radius:11px;padding:12px 14px;margin-top:17px;color:var(--ink)}
+.timepreview span{font-size:12px;font-weight:700}.timepreview strong{font-size:22px;color:var(--blue);font-variant-numeric:tabular-nums}
+.setup-actions{display:flex;gap:9px;margin-top:17px}.setup-actions button{flex:1;border:0;border-radius:10px;padding:12px;font-weight:800}
+.setup-cancel{background:var(--bg);color:var(--ink);border:1px solid var(--line)!important}.setup-start{background:var(--blue);color:white}
+@media(max-width:420px){.setupcard{padding:19px}.setupcard h2{font-size:20px}}
+
+
+.level-confirm-backdrop{position:fixed;inset:0;background:rgba(8,14,30,.72);display:none;align-items:center;justify-content:center;padding:18px;z-index:1200;backdrop-filter:blur(5px)}
+.level-confirm-backdrop.show{display:flex}
+.level-confirm-card{width:min(100%,410px);background:var(--panel,#fff);color:var(--ink,#172033);border:1px solid var(--line,#dce2ed);border-radius:20px;padding:25px 22px 20px;box-shadow:0 24px 80px rgba(0,0,0,.3);text-align:center;animation:levelPop .2s ease-out}
+@keyframes levelPop{from{opacity:0;transform:translateY(10px) scale(.97)}to{opacity:1;transform:translateY(0) scale(1)}}
+.level-confirm-emoji{font-size:35px;margin-bottom:8px}
+.level-confirm-card h3{font-size:22px;line-height:1.25;margin:5px 0 10px}
+.level-confirm-card p{font-size:14px;line-height:1.55;color:var(--muted);margin:0 auto 20px;max-width:330px}
+.level-confirm-actions{display:flex;gap:10px}
+.level-confirm-actions button{flex:1;border:0;border-radius:11px;padding:12px 10px;font-weight:750;font-size:14px;cursor:pointer}
+.level-rethink{background:var(--blue2,#edf3ff);color:var(--ink)}
+.level-accept{background:var(--blue,#315efb);color:white}
+
+/* Lightweight burning-paper effect: fewer animated layers, no expensive filters */
+.burnbtn{color:#d64b12!important;border-color:#ff9a55!important;background:rgba(255,119,35,.09)!important}
+.qcard.burned-out{position:relative!important;isolation:isolate;overflow:hidden!important;border-color:#ef6b21!important;box-shadow:0 0 16px rgba(255,91,0,.22)!important}
+.qcard.burned-out>*:not(.burn-overlay){position:relative;z-index:1}
+.qcard.burned-out .question,.qcard.burned-out .bn{color:var(--ink)}
+.qcard.burned-out .option{opacity:.82}
+.burn-overlay{position:absolute;z-index:8;inset:0;overflow:hidden;pointer-events:none;background:linear-gradient(180deg,rgba(255,70,0,.025),rgba(255,102,0,.055) 55%,rgba(255,48,0,.15))}
+.burn-overlay .flame{position:absolute;bottom:var(--bottom);left:var(--x);font-size:var(--size);line-height:1;opacity:0;animation:paperFlame var(--duration) ease-in-out var(--delay) infinite;will-change:transform,opacity}
+.burn-overlay .ember{position:absolute;width:3px;height:3px;border-radius:50%;background:#ffd16b;box-shadow:0 0 5px 2px #ff6b00;left:var(--x);bottom:var(--bottom);opacity:0;animation:emberDrift var(--duration) linear var(--delay) infinite}
+.burn-overlay .heat{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 100%,rgba(255,111,0,.13),transparent 62%);animation:heatPulse 1.2s ease-in-out infinite alternate}
+.burn-overlay.paused .flame,.burn-overlay.paused .ember,.burn-overlay.paused .heat{animation-play-state:paused}
+@keyframes paperFlame{0%{transform:translate3d(0,20px,0) rotate(-10deg) scale(.7);opacity:0}12%{opacity:.92}45%{transform:translate3d(8px,-25px,0) rotate(7deg) scale(1);opacity:.9}100%{transform:translate3d(-7px,-100px,0) rotate(-8deg) scale(.72);opacity:0}}
+@keyframes emberDrift{0%{transform:translate(0,0);opacity:0}20%{opacity:.8}100%{transform:translate(12px,-110px);opacity:0}}
+@keyframes heatPulse{from{opacity:.25}to{opacity:.75}}
+@media(prefers-reduced-motion:reduce){.burn-overlay .flame,.burn-overlay .ember,.burn-overlay .heat{animation:none}.burn-overlay .flame{opacity:.7}}
+@media print{.burn-overlay{display:none!important}.qcard.burned-out{box-shadow:none!important}}
+.live-language-wrap{display:flex;align-items:center;gap:5px;color:#dce7f3;font-size:11px;white-space:nowrap}
+.live-language-wrap select{height:34px;max-width:112px;padding:0 7px;border:1px solid #ffffff55;border-radius:7px;background:#ffffff16;color:#fff;font-size:12px;font-weight:700}
+.live-language-wrap select option{color:#172033;background:#fff}
+@media(max-width:480px){.live-language-wrap span{display:none}.live-language-wrap select{max-width:94px;font-size:11px;padding:0 4px}}
+
+/* FIX: question palette remains available from the sticky header at every scroll position */
+@media(max-width:700px){
+  #examLayout .palettebox{
+    display:none;
+    position:fixed !important;
+    top:calc(env(safe-area-inset-top, 0px) + 112px) !important;
+    left:10px !important;
+    right:10px !important;
+    bottom:auto !important;
+    z-index:1000 !important;
+    max-height:calc(100dvh - 135px) !important;
+    overflow-y:auto !important;
+    overscroll-behavior:contain;
+    background:var(--card) !important;
+    border:1px solid var(--line);
+    border-radius:12px;
+    box-shadow:0 12px 35px #0007;
+    order:0 !important;
+  }
+  #examLayout .palettebox.palette-open{display:block !important}
+}
+@media(min-width:701px){
+  #examLayout .palettebox.palette-open{
+    position:fixed !important;
+    top:100px !important;
+    right:max(14px,calc((100% - 1080px)/2)) !important;
+    z-index:1000 !important;
+    max-height:calc(100vh - 120px);
+    overflow-y:auto;
+    width:260px;
+  }
+}
+#paletteToggle[aria-expanded="true"]{background:#ffffff35;border-color:#ffffffaa}
+
+
+/* One-question-at-a-time fast exam mode */
+#questions .qcard{display:none;min-height:calc(100dvh - 230px)}
+#questions .qcard.active-question{display:block}
+.question-nav{position:sticky;bottom:0;z-index:25;display:flex;gap:10px;align-items:center;justify-content:space-between;padding:10px 0 calc(10px + env(safe-area-inset-bottom,0px));background:linear-gradient(180deg,transparent,var(--bg) 18%)}
+.question-nav button{min-height:48px;border:0;border-radius:11px;padding:0 18px;font-weight:800;font-size:14px}
+.question-nav .prev-question{background:var(--card);color:var(--ink);border:1px solid var(--line)}
+.question-nav .next-question{flex:1;background:#9aa8b7;color:white;opacity:.55}
+.question-nav .next-question.ready{background:linear-gradient(100deg,#0878df,#25a5ff);opacity:1;box-shadow:0 0 0 2px #58b7ff55,0 0 18px #168cffb8;animation:nextGlow 1.15s ease-in-out infinite alternate}
+.question-nav button:disabled{opacity:.35;box-shadow:none;animation:none}
+@keyframes nextGlow{from{box-shadow:0 0 0 1px #58b7ff55,0 0 8px #168cff80}to{box-shadow:0 0 0 3px #58b7ff66,0 0 22px #168cffdd}}
+.option.feedback-correct{border-color:#168653;background:var(--greenbg);box-shadow:inset 0 0 0 1px #16865355}
+.option.feedback-wrong{border-color:#c43b42;background:var(--redbg);box-shadow:inset 0 0 0 1px #c43b4255}
+#liveScore{font-variant-numeric:tabular-nums;background:#ffffff18;border:1px solid #ffffff35;border-radius:7px;padding:5px 8px}
+@media(max-width:700px){#questions .qcard{min-height:calc(100dvh - 205px);padding-bottom:18px}.question-nav{position:fixed;left:0;right:0;bottom:0;padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));background:var(--card);border-top:1px solid var(--line);box-shadow:0 -5px 18px #14243b18}.question-nav button{min-height:50px}main{padding-bottom:85px}}
+
+</style>
+</head>
+<body>
+<header>
+ <div class="headline"><div class="brand"><h1>PHYSICS • NUMERICAL CALCULATION MOCK TEST</h1><p>Formulas • Motion • Errors • Significant Figures • Circular Motion</p></div></div>
+ <div class="toolbar">
+ <div class="timer" id="timer">00:30</div><span class="stat" id="timerLabel" style="font-weight:700">Total time remaining</span><span class="stat" id="liveScore" style="font-weight:800;white-space:nowrap">Score: 0</span><span class="stat" id="count">0 / 50 answered</span><div class="progress"><span id="progress"></span></div>
+ <label class="live-language-wrap hidden" id="liveLanguageWrap" title="Change question language while solving">
+  <span>Language</span>
+  <select id="liveLanguageSelect" aria-label="Question language">
+   <option value="english">English</option>
+   <option value="bilingual" selected>English + বাংলা (Bilingual)</option>
+   <option value="bengali">বাংলা (Bengali)</option>
+  </select>
+ </label>
+ <button class="toolbtn" id="paletteToggle" title="Open question palette" aria-label="Open question palette">☷</button>
+  <button class="toolbtn" id="darkBtn" aria-label="Toggle dark mode" title="Dark mode">◐</button>
+ <button class="toolbtn icon" id="fullBtn" aria-label="Toggle full screen" title="Full screen">⛶</button>
+ <button class="toolbtn icon" id="soundBtn" aria-label="Toggle sound" title="Sound on">🔊</button>
+ <button class="submit hidden" id="submitBtn" type="button">Submit</button>
+ </div>
+</header>
+<main>
+ <section class="startpanel" id="startPanel"><div><h2>Physics: Numerical Calculations</h2><p>50 calculation-based questions • 100 marks • +2 correct • −0.5 incorrect • 0 unanswered.</p></div><div class="actionrow"><button class="primary" id="startBtn">Start Exam</button><button class="secondary" id="startNewBtn" type="button">Start New Test</button></div></section>
+ <div class="setupbackdrop" id="setupModal" aria-hidden="true">
+  <div class="setupcard" role="dialog" aria-modal="true" aria-labelledby="setupTitle">
+   <div class="setup-kicker">TEST SETUP / পরীক্ষার প্রস্তুতি</div>
+   <h2 id="setupTitle">Choose your practice mode</h2>
+   <p class="setup-intro">Choose a timed stage or practise without a time limit.</p>
+   <div class="mode-options" role="group" aria-label="Choose practice mode">
+    <button type="button" class="mode-option active" id="timedModeBtn" aria-pressed="true">
+     <strong>⏱️ 30 Seconds / Question</strong>
+     <span>Each question has a 30-second countdown and advances automatically.</span>
+    </button>
+    <button type="button" class="mode-option" id="untimedModeBtn" aria-pressed="false">
+     <strong>⏱️ 1 Minute / Question</strong>
+     <span>Each question has a 60-second countdown and advances automatically.</span>
+    </button>
+    <button type="button" class="mode-option" id="unlimitedModeBtn" aria-pressed="false">
+     <strong>♾️ Unlimited Practice Mode</strong>
+     <span>No countdown and no time limit. Solve every question at your own pace.</span>
+    </button>
+   </div>
+   <label class="setup-label" id="setupLanguageLabel" for="languageSelect">Choose your language</label>
+   <label class="setup-label" for="levelSelect" style="display:none">Difficulty level</label>
+   <select id="levelSelect" class="setup-select" style="display:none">
+    <option value="noob">Easy — Beginner</option><option value="medium" selected>Medium — Intermediate</option>
+    <option value="pro">Hard — Expert</option><option value="superhuman">Extreme — Superhuman</option>
+   </select><div class="levelhint" id="levelHint" style="display:none">Balanced challenge with a comfortable time limit.</div>
+   <select id="languageSelect" class="setup-select">
+    <option value="english">English</option>
+    <option value="bilingual" selected>English + বাংলা (Bilingual)</option>
+    <option value="bengali">বাংলা (Bengali)</option>
+   </select>
+   <div class="timepreview" id="timepreviewWrap"><span>Time limit <small id="timePerQuestion" style="display:block;font-weight:500;color:var(--muted)">30 seconds per question</small></span><strong id="timePreview">30 sec</strong></div>
+   <div class="setup-actions"><button class="setup-cancel" id="setupCancel">Cancel</button><button class="setup-start" id="setupStart">Begin Exam</button></div>
+  </div>
+ </div>
+ <div class="level-confirm-backdrop" id="levelConfirmModal" aria-hidden="true">
+  <div class="level-confirm-card" role="dialog" aria-modal="true" aria-labelledby="levelConfirmTitle">
+   <div class="level-confirm-emoji" id="levelConfirmEmoji">😏</div>
+   <h3 id="levelConfirmTitle">Feeling brave?</h3>
+   <p id="levelConfirmMessage"></p>
+   <div class="level-confirm-actions">
+    <button type="button" class="level-rethink" id="levelRethink">Let me reconsider</button>
+    <button type="button" class="level-accept" id="levelAccept">Bring it on!</button>
+   </div>
+  </div>
+ </div>
+ <div class="layout hidden" id="examLayout">
+ <section class="questions" id="questions"></section>
+ <aside class="palettebox"><h3>Question Palette</h3><div class="palette" id="palette"></div><div class="legend"><span><i class="dot g"></i>Answered</span><span><i class="dot a"></i>Review</span><span><i class="dot b"></i>Solution viewed</span><span><i class="dot"></i>Unanswered</span></div></aside>
+ </div>
+ <section id="results">
+ <div class="resultactions" id="resultActions">
+  <button class="printbtn" id="printResultBtn" onclick="window.print()">🖨 Print Result</button>
+  <button class="resulttoggle" data-toggle="topicStatsSection">Topic Analysis</button>
+  <button class="resulttoggle" data-toggle="timeStatsSection">Question Time Analysis</button>
+  <button class="resulttoggle" data-toggle="answerReviewSection">Answer Review</button>
+  <button class="resulttoggle" data-toggle="notebookSection">Mistake Notebook</button>
+  <button class="restarttop" id="restartBtn">Restart Test</button>
+ </div>
+ <div class="resulthead"><div style="font-size:12px;color:var(--muted);font-weight:700">YOUR RESULT</div><div class="score" id="score">0 / 60</div><div id="resultline" style="color:var(--muted);font-size:12px"></div><div class="metrics" id="metrics"></div></div>
+ <div class="section" id="topicStatsSection"><h3>Topic-wise analysis</h3><div id="topicStats"></div></div>
+ <div class="section" id="timeStatsSection"><h3>Question-wise time analysis <small style="font-weight:400;color:var(--muted)">(based on the most visible question)</small></h3><div id="timeStats"></div></div>
+ <div class="section" id="answerReviewSection"><h3>Answer review</h3><div id="answerReview"></div></div>
+ <div class="section" id="notebookSection"><h3>Mistake Notebook</h3><p style="font-size:11px;color:var(--muted)">Incorrectly answered questions are saved on this browser/device only.</p><div class="actionrow"><button class="primary" id="retakeBtn">Retake incorrect questions</button><button class="secondary" id="clearNotebook">Clear notebook</button></div><div id="notebookList"></div><div id="retakeArea"></div></div>
+ </section>
+</main>
+<div class="overlay" id="modal"><div class="modal"><h3 id="modalTitle">Confirm</h3><p id="modalText"></p><div class="modalactions"><button class="secondary" id="cancelModal">Cancel</button><button class="primary" id="confirmModal">Confirm</button></div></div></div>
+<footer><a href="https://t.me/tanmoyadd44" target="_blank" rel="noopener">Give feedback on Telegram: @tanmoyadd44</a></footer>
+<script>
+
+"use strict";
+const TEST_KEY="ssc-cgl|physics-numerical-calculations|50q-v1";
+const questions=[
+  {
+    "topic": "Physics · Calculation Practice",
+    "sub": "Numerical Problems · 1/50 · Density",
+    "q": "A metal block has mass 540 g and volume 60 cm³. Find its density.",
+    "bn": "একটি ধাতব ব্লকের ভর ৫৪০ g ও আয়তন ৬০ cm³। ঘনত্ব নির্ণয় কর।",
+    "o": [
+      "6 g/cm³",
+      "8 g/cm³",
+      "9 g/cm³",
+      "12 g/cm³"
+    ],
+    "a": 2,
+    "e": "ρ = m/V = 540/60 = 9 g/cm³."
+  },
+  {
+    "topic": "Physics · Calculation Practice",
+    "sub": "Numerical Problems · 2/50 · Density",
+    "q": "A substance has density 800 kg/m³ and volume 0.5 m³. Find its mass.",
+    "bn": "একটি পদার্থের ঘনত্ব ৮০০ kg/m³ ও আয়তন ০.৫ m³। ভর কত?",
+    "o": [
+      "200 kg",
+      "400 kg",
+      "800 kg",
+      "1600 kg"
+    ],
+    "a": 1,
+    "e": "m = ρV = 800 × 0.5 = 400 kg."
+  },
+  {
+    "topic": "Physics · Calculation Practice",
+    "sub": "Numerical Problems · 3/50 · Area",
+    "q": "A rectangular field is 18 m long and 7 m wide. Find its area.",
+    "bn": "একটি আয়তাকার মাঠের দৈর্ঘ্য ১৮ m ও প্রস্থ ৭ m। ক্ষেত্রফল কত?",
+    "o": [
+      "126 m²",
+      "50 m²",
+      "25 m²",
+      "252 m²"
+    ],
+    "a": 0,
+    "e": "Area = l × b = 18 × 7 = 126 m²."
+  },
+  {
+    "topic": "Physics · Calculation Practice",
+    "sub": "Numerical Problems · 4/50 · Area",
+    "q": "The side of a square is 12 cm. Find its area.",
+    "bn": "একটি বর্গের বাহু ১২ cm। ক্ষেত্রফল কত?",
+    "o": [
+      "24 cm²",
+      "48 cm²",
+      "144 cm²",
+      "288 cm²"
+    ],
+    "a": 2,
+    "e": "Area = side² = 12² = 144 cm²."
+  },
+  {
+    "topic": "Physics · Calculation Practice",
+    "sub": "Numerical Problems · 5/50 · Area",
+    "q": "A triangle has base 14 cm and height 9 cm. Find its area.",
+    "bn": "একটি ত্রিভুজের ভূমি ১৪ cm ও উচ্চতা ৯ cm। ক্ষেত্রফল কত?",
+    "o": [
+      "126 cm²",
+      "63 cm²",
+      "46 cm²",
+      "23 cm²"
+    ],
+    "a": 1,
+    "e": "Area = ½ × 14 × 9 = 63 cm²."
+  },
+  {
+    "topic": "Physics · Calculation Practice",
+    "sub": "Numerical Problems · 6/50 · Volume",
+    "q": "A cuboid measures 8 cm × 5 cm × 3 cm. Find its volume.",
+    "bn": "একটি ঘনায়তের মাপ ৮ cm × ৫ cm × ৩ cm। আয়তন কত?",
+    "o": [
+      "40 cm³",
+      "80 cm³",
+      "120 cm³",
+      "160 cm³"
+    ],
+    "a": 2,
+    "e": "V = lbh = 8 × 5 × 3 = 120 cm³."
+  },
+  {
+    "topic": "Physics · Calculation Practice",
+    "sub": "Numerical Problems · 7/50 · Force",
+    "q": "A 7 kg body accelerates at 2.5 m/s². Calculate the force.",
+    "bn": "৭ kg ভরের বস্তুর ত্বরণ ২.৫ m/s²। বল নির্ণয় কর।",
+    "o": [
+      "9.5 N",
+      "17.5 N",
+      "21 N",
+      "28 N"
+    ],
+    "a": 1,
+    "e": "F = ma = 7 × 2.5 = 17.5 N."
+  },
+  {
+    "topic": "Physics · Calculation Practice",
+    "sub": "Numerical Problems · 8/50 · Momentum",
+    "q": "Find the momentum of a 4 kg object moving at 12 m/s.",
+    "bn": "৪ kg ভরের বস্তু ১২ m/s বেগে চলছে। ভরবেগ কত?",
+    "o": [
+      "3 kg·m/s",
+      "16 kg·m/s",
+      "48 kg·m/s",
+      "96 kg·m/s"
+    ],
+    "a": 2,
+    "e": "p = mv = 4 × 12 = 48 kg·m/s."
+  },
+  {
+    "topic": "Physics · Calculation Practice",
+    "sub": "Numerical Problems · 9/50 · Acceleration",
+    "q": "A car's velocity rises from 6 m/s to 26 m/s in 5 s. Find acceleration.",
+    "bn": "একটি গাড়ির বেগ ৫ s-এ ৬ m/s থেকে ২৬ m/s হয়। ত্বরণ কত?",
+    "o": [
+      "2 m/s²",
+      "4 m/s²",
+      "5 m/s²",
+      "6 m/s²"
+    ],
+    "a": 1,
+    "e": "a = (v − u)/t = (26 − 6)/5 = 4 m/s²."
+  },
+  {
+    "topic": "Physics · Calculation Practice",
+    "sub": "Numerical Problems · 10/50 · Acceleration",
+    "q": "A train slows from 30 m/s to 12 m/s in 6 s. Find its acceleration.",
+    "bn": "একটি ট্রেনের বেগ ৬ s-এ ৩০ m/s থেকে ১২ m/s হয়। ত্বরণ কত?",
+    "o": [
+      "−2 m/s²",
+      "−3 m/s²",
+      "2 m/s²",
+      "3 m/s²"
+    ],
+    "a": 1,
+    "e": "a = (12 − 30)/6 = −3 m/s²."
+  },
+  {
+    "topic": "Physics · Calculation Practice",
+    "sub": "Numerical Problems · 11/50 · Speed conversion",
+    "q": "Convert 72 km/h into m/s.",
+    "bn": "৭২ km/h-কে m/s-এ রূপান্তর কর।",
+    "o": [
+      "10 m/s",
+      "15 m/s",
+      "20 m/s",
+      "25 m/s"
+    ],
+    "a": 2,
+    "e": "72 × 5/18 = 20 m/s."
+  },
+  {
+    "topic": "Physics · Calculation Practice",
+    "sub": "Numerical Problems · 12/50 · Speed conversion",
+    "q": "Convert 15 m/s into km/h.",
+    "bn": "১৫ m/s-কে km/h-এ রূপান্তর কর।",
+    "o": [
+      "36 km/h",
+      "45 km/h",
+      "54 km/h",
+      "60 km/h"
+    ],
+    "a": 2,
+    "e": "15 × 18/5 = 54 km/h."
+  },
+  {
+    "topic": "Physics · Calculation Practice",
+    "sub": "Numerical Problems · 13/50 · Average speed",
+    "q": "A vehicle travels 120 km in 2 h and 90 km in 1.5 h. Find its average speed for the whole journey.",
+    "bn": "একটি যান ২ h-এ ১২০ km এবং ১.৫ h-এ ৯০ km যায়। সম্পূর্ণ যাত্রার গড় দ্রুতি কত?",
+    "o": [
+      "50 km/h",
+      "60 km/h",
+      "70 km/h",
+      "80 km/h"
+    ],
+    "a": 1,
+    "e": "Total distance = 210 km; total time = 3.5 h; average speed = 60 km/h."
+  },
+  {
+    "topic": "Physics · Calculation Practice",
+    "sub": "Numerical Problems · 14/50 · Equal distances",
+    "q": "A car covers equal distances at 30 km/h and 60 km/h. Find the average speed.",
+    "bn": "একটি গাড়ি সমান দূরত্ব ৩০ ও ৬০ km/h বেগে যায়। গড় দ্রুতি কত?",
+    "o": [
+      "40 km/h",
+      "45 km/h",
+      "50 km/h",
+      "55 km/h"
+    ],
+    "a": 0,
+    "e": "For equal distances, average speed = 2v₁v₂/(v₁+v₂) = 3600/90 = 40 km/h."
+  },
+  {
+    "topic": "Physics · Calculation Practice",
+    "sub": "Numerical Problems · 15/50 · Average velocity",
+    "q": "A runner's displacement is 180 m east in 30 s. Find average velocity.",
+    "bn": "একজন দৌড়বিদ ৩০ s-এ ১৮০ m পূর্বদিকে সরণ করে। গড় বেগ কত?",
+    "o": [
+      "3 m/s east",
+      "6 m/s east",
+      "9 m/s east",
+      "12 m/s east"
+    ],
+    "a": 1,
+    "e": "Average velocity = displacement/time = 180/30 = 6 m/s east."
+  },
+  {
+    "topic": "Physics · Calculation Practice",
+    "sub": "Numerical Problems · 16/50 · Return journey",
+    "q": "A person walks 40 m north and 30 m south in 10 s. Find average velocity.",
+    "bn": "একজন ৪০ m উত্তরে ও ৩০ m দক্ষিণে ১০ s-এ হাঁটে। গড় বেগ কত?",
+    "o": [
+      "1 m/s north",
+      "3 m/s north",
+      "7 m/s north",
+      "7 m/s south"
+    ],
+    "a": 0,
+    "e": "Net displacement = 10 m north; average velocity = 10/10 = 1 m/s north."
+  },
+  {
+    "topic": "Physics · Calculation Practice",
+    "sub": "Numerical Problems · 17/50 · Relative speed",
+    "q": "Two cars move in the same direction at 85 km/h and 55 km/h. Find relative speed.",
+    "bn": "দুটি গাড়ি একই দিকে ৮৫ ও ৫৫ km/h বেগে চলে। আপেক্ষিক দ্রুতি কত?",
+    "o": [
+      "20 km/h",
+      "30 km/h",
+      "55 km/h",
+      "140 km/h"
+    ],
+    "a": 1,
+    "e": "Same direction: relative speed = 85 − 55 = 30 km/h."
+  },
+  {
+    "topic": "Physics · Calculation Practice",
+    "sub": "Numerical Problems · 18/50 · Relative speed",
+    "q": "Two trains move in opposite directions at 54 km/h and 72 km/h. Find relative speed.",
+    "bn": "দুটি ট্রেন বিপরীত দিকে ৫৪ ও ৭২ km/h বেগে চলে। আপেক্ষিক দ্রুতি কত?",
+    "o": [
+      "18 km/h",
+      "72 km/h",
+      "108 km/h",
+      "126 km/h"
+    ],
+    "a": 3,
+    "e": "Opposite directions: 54 + 72 = 126 km/h."
+  },
+  {
+    "topic": "Physics · Calculation Practice",
+    "sub": "Numerical Problems · 19/50 · First equation",
+    "q": "A body starts with u = 5 m/s and accelerates at 3 m/s² for 4 s. Find final velocity.",
+    "bn": "একটি বস্তুর প্রাথমিক বেগ ৫ m/s, ত্বরণ ৩ m/s² এবং সময় ৪ s। শেষ বেগ কত?",
+    "o": [
+      "12 m/s",
+      "15 m/s",
+      "17 m/s",
+      "20 m/s"
+    ],
+    "a": 2,
+    "e": "v = u + at = 5 + 3×4 = 17 m/s."
+  },
+  {
+    "topic": "Physics · Calculation Practice",
+    "sub": "Numerical Problems · 20/50 · Second equation",
+    "q": "A body starts from rest and accelerates at 4 m/s² for 5 s. Find displacement.",
+    "bn": "একটি বস্তু স্থির অবস্থা থেকে ৪ m/s² ত্বরণে ৫ s চলে। সরণ কত?",
+    "o": [
+      "20 m",
+      "40 m",
+      "50 m",
+      "100 m"
+    ],
+    "a": 2,
+    "e": "s = ut + ½at² = 0 + 0.5×4×25 = 50 m."
+  },
+  {
+    "topic": "Physics · Calculation Practice",
+    "sub": "Numerical Problems · 21/50 · Second equation",
+    "q": "A body has initial velocity 6 m/s and acceleration 2 m/s² for 7 s. Find displacement.",
+    "bn": "একটি বস্তুর প্রাথমিক বেগ ৬ m/s, ত্বরণ ২ m/s² এবং সময় ৭ s। সরণ কত?",
+    "o": [
+      "70 m",
+      "84 m",
+      "91 m",
+      "98 m"
+    ],
+    "a": 2,
+    "e": "s = 6×7 + ½×2×49 = 42 + 49 = 91 m."
+  },
+  {
+    "topic": "Physics · Calculation Practice",
+    "sub": "Numerical Problems · 22/50 · Third equation",
+    "q": "A car moving at 10 m/s accelerates at 2 m/s² over 75 m. Find final speed.",
+    "bn": "একটি গাড়ি ১০ m/s বেগে ২ m/s² ত্বরণে ৭৫ m চলে। শেষ দ্রুতি কত?",
+    "o": [
+      "15 m/s",
+      "20 m/s",
+      "25 m/s",
+      "30 m/s"
+    ],
+    "a": 1,
+    "e": "v² = u² + 2as = 100 + 300 = 400; v = 20 m/s."
+  },
+  {
+    "topic": "Physics · Calculation Practice",
+    "sub": "Numerical Problems · 23/50 · Stopping distance",
+    "q": "A car moving at 20 m/s brakes with acceleration −4 m/s². Find stopping distance.",
+    "bn": "একটি গাড়ি ২০ m/s বেগে চলছে এবং −৪ m/s² ত্বরণে ব্রেক করে। থামার দূরত্ব কত?",
+    "o": [
+      "25 m",
+      "40 m",
+      "50 m",
+      "100 m"
+    ],
+    "a": 2,
+    "e": "0 = 20² + 2(−4)s; s = 400/8 = 50 m."
+  },
+  {
+    "topic": "Physics · Calculation Practice",
+    "sub": "Numerical Problems · 24/50 · Average velocity",
+    "q": "A body changes velocity uniformly from 8 m/s to 20 m/s in 6 s. Find displacement.",
+    "bn": "একটি বস্তুর বেগ ৬ s-এ সমভাবে ৮ m/s থেকে ২০ m/s হয়। সরণ কত?",
+    "o": [
+      "56 m",
+      "72 m",
+      "84 m",
+      "96 m"
+    ],
+    "a": 2,
+    "e": "Average velocity = (u+v)/2 = 14 m/s; displacement = 14×6 = 84 m. Correct option C."
+  },
+  {
+    "topic": "Physics · Calculation Practice",
+    "sub": "Numerical Problems · 25/50 · nth second",
+    "q": "A body starts from rest and accelerates at 3 m/s². Find distance covered during the 4th second.",
+    "bn": "একটি বস্তু স্থির অবস্থা থেকে ৩ m/s² ত্বরণে চলে। চতুর্থ সেকেন্ডে অতিক্রান্ত দূরত্ব কত?",
+    "o": [
+      "7.5 m",
+      "9 m",
+      "10.5 m",
+      "12 m"
+    ],
+    "a": 2,
+    "e": "sₙ = u + ½a(2n−1) = 0 + 1.5×7 = 10.5 m."
+  },
+  {
+    "topic": "Physics · Calculation Practice",
+    "sub": "Numerical Problems · 26/50 · nth second",
+    "q": "A body has u = 4 m/s and a = 2 m/s². Find distance covered during the 5th second.",
+    "bn": "একটি বস্তুর u = ৪ m/s ও a = ২ m/s²। পঞ্চম সেকেন্ডে দূরত্ব কত?",
+    "o": [
+      "11 m",
+      "12 m",
+      "13 m",
+      "14 m"
+    ],
+    "a": 2,
+    "e": "sₙ = u + ½a(2n−1) = 4 + 1×9 = 13 m."
+  },
+  {
+    "topic": "Physics · Calculation Practice",
+    "sub": "Numerical Problems · 27/50 · Free fall",
+    "q": "An object is dropped from rest. How far does it fall in 3 s? Take g = 10 m/s².",
+    "bn": "একটি বস্তু স্থির অবস্থা থেকে পড়ে। ৩ s-এ কত দূরত্ব পড়বে? g = ১০ m/s² ধর।",
+    "o": [
+      "15 m",
+      "30 m",
+      "45 m",
+      "90 m"
+    ],
+    "a": 2,
+    "e": "h = ½gt² = 0.5×10×9 = 45 m."
+  },
+  {
+    "topic": "Physics · Calculation Practice",
+    "sub": "Numerical Problems · 28/50 · Free fall",
+    "q": "A stone is dropped from rest. Find its speed after 4 s. Take g = 9.8 m/s².",
+    "bn": "একটি পাথর স্থির অবস্থা থেকে পড়ে। ৪ s পরে দ্রুতি কত? g = ৯.৮ m/s² ধর।",
+    "o": [
+      "19.6 m/s",
+      "29.4 m/s",
+      "39.2 m/s",
+      "49 m/s"
+    ],
+    "a": 2,
+    "e": "v = gt = 9.8×4 = 39.2 m/s."
+  },
+  {
+    "topic": "Physics · Calculation Practice",
+    "sub": "Numerical Problems · 29/50 · Vertical throw",
+    "q": "A ball is thrown vertically upward at 30 m/s. Find maximum height using g = 10 m/s².",
+    "bn": "একটি বল ৩০ m/s বেগে উল্লম্বভাবে উপরে নিক্ষিপ্ত। g = ১০ m/s² হলে সর্বোচ্চ উচ্চতা কত?",
+    "o": [
+      "30 m",
+      "45 m",
+      "60 m",
+      "90 m"
+    ],
+    "a": 1,
+    "e": "At the top v=0; h = u²/(2g) = 900/20 = 45 m."
+  },
+  {
+    "topic": "Physics · Calculation Practice",
+    "sub": "Numerical Problems · 30/50 · Graph area",
+    "q": "A velocity–time graph is a rectangle with velocity 12 m/s and duration 8 s. Find displacement.",
+    "bn": "বেগ-সময় লেখচিত্রে ১২ m/s বেগে ৮ s-এর আয়তক্ষেত্র। সরণ কত?",
+    "o": [
+      "20 m",
+      "48 m",
+      "96 m",
+      "120 m"
+    ],
+    "a": 2,
+    "e": "Area = v×t = 12×8 = 96 m."
+  },
+  {
+    "topic": "Physics · Calculation Practice",
+    "sub": "Numerical Problems · 31/50 · Graph slope",
+    "q": "Velocity increases from 4 m/s to 22 m/s in 6 s. Find the slope of the v–t graph.",
+    "bn": "বেগ ৬ s-এ ৪ m/s থেকে ২২ m/s হয়। বেগ-সময় লেখচিত্রের ঢাল কত?",
+    "o": [
+      "2 m/s²",
+      "3 m/s²",
+      "4 m/s²",
+      "6 m/s²"
+    ],
+    "a": 1,
+    "e": "Slope = Δv/Δt = (22−4)/6 = 3 m/s²."
+  },
+  {
+    "topic": "Physics · Calculation Practice",
+    "sub": "Numerical Problems · 32/50 · Pendulum error",
+    "q": "Five readings are 2.0 s, 2.2 s, 1.9 s, 2.1 s and 2.3 s. Find their mean.",
+    "bn": "পাঁচটি পাঠ ২.০, ২.২, ১.৯, ২.১ ও ২.৩ s। গড় মান কত?",
+    "o": [
+      "2.0 s",
+      "2.1 s",
+      "2.2 s",
+      "2.3 s"
+    ],
+    "a": 1,
+    "e": "Mean = (2.0+2.2+1.9+2.1+2.3)/5 = 10.5/5 = 2.1 s."
+  },
+  {
+    "topic": "Physics · Calculation Practice",
+    "sub": "Numerical Problems · 33/50 · Mean absolute error",
+    "q": "Absolute errors are 0.2, 0.4, 0.1 and 0.3 cm. Find mean absolute error.",
+    "bn": "পরম ত্রুটিগুলি ০.২, ০.৪, ০.১ ও ০.৩ cm। গড় পরম ত্রুটি কত?",
+    "o": [
+      "0.20 cm",
+      "0.25 cm",
+      "0.30 cm",
+      "1.00 cm"
+    ],
+    "a": 1,
+    "e": "Mean absolute error = (0.2+0.4+0.1+0.3)/4 = 0.25 cm."
+  },
+  {
+    "topic": "Physics · Calculation Practice",
+    "sub": "Numerical Problems · 34/50 · Relative error",
+    "q": "Mean absolute error is 0.15 cm and mean value is 5 cm. Find relative error.",
+    "bn": "গড় পরম ত্রুটি ০.১৫ cm ও গড় মান ৫ cm। আপেক্ষিক ত্রুটি কত?",
+    "o": [
+      "0.003",
+      "0.03",
+      "0.3",
+      "3"
+    ],
+    "a": 1,
+    "e": "Relative error = 0.15/5 = 0.03."
+  },
+  {
+    "topic": "Physics · Calculation Practice",
+    "sub": "Numerical Problems · 35/50 · Percentage error",
+    "q": "Mean absolute error is 0.08 m and mean value is 4 m. Find percentage error.",
+    "bn": "গড় পরম ত্রুটি ০.০৮ m ও গড় মান ৪ m। শতকরা ত্রুটি কত?",
+    "o": [
+      "0.2%",
+      "2%",
+      "4%",
+      "20%"
+    ],
+    "a": 1,
+    "e": "Percentage error = (0.08/4)×100 = 2%."
+  },
+  {
+    "topic": "Physics · Calculation Practice",
+    "sub": "Numerical Problems · 36/50 · Significant figures",
+    "q": "Calculate 14.26 + 3.1 + 0.456 with the correct decimal-place rule.",
+    "bn": "সঠিক দশমিক স্থানের নিয়মে ১৪.২৬ + ৩.১ + ০.৪৫৬ নির্ণয় কর।",
+    "o": [
+      "17.816",
+      "17.82",
+      "17.8",
+      "18"
+    ],
+    "a": 2,
+    "e": "Sum = 17.816; least decimal places is 1, so report 17.8."
+  },
+  {
+    "topic": "Physics · Calculation Practice",
+    "sub": "Numerical Problems · 37/50 · Significant figures",
+    "q": "Calculate 6.2 × 3.45 and round correctly to significant figures.",
+    "bn": "সঠিক সার্থক অঙ্কে ৬.২ × ৩.৪৫ নির্ণয় কর।",
+    "o": [
+      "21.39",
+      "21.4",
+      "21",
+      "20"
+    ],
+    "a": 2,
+    "e": "Product = 21.39; least significant figures is 2, so 21."
+  },
+  {
+    "topic": "Physics · Calculation Practice",
+    "sub": "Numerical Problems · 38/50 · Significant figures",
+    "q": "Calculate 18.6 ÷ 3.0 and report the correct significant figures.",
+    "bn": "সঠিক সার্থক অঙ্কে ১৮.৬ ÷ ৩.০ নির্ণয় কর।",
+    "o": [
+      "6.2",
+      "6.20",
+      "6.200",
+      "6"
+    ],
+    "a": 0,
+    "e": "18.6/3.0 = 6.2; least significant figures is 2."
+  },
+  {
+    "topic": "Physics · Calculation Practice",
+    "sub": "Numerical Problems · 39/50 · Unit conversion",
+    "q": "Convert 2.5 m² into cm².",
+    "bn": "২.৫ m²-কে cm²-এ রূপান্তর কর।",
+    "o": [
+      "250 cm²",
+      "2500 cm²",
+      "25000 cm²",
+      "250000 cm²"
+    ],
+    "a": 2,
+    "e": "1 m² = 10,000 cm²; 2.5 m² = 25,000 cm²."
+  },
+  {
+    "topic": "Physics · Calculation Practice",
+    "sub": "Numerical Problems · 40/50 · Unit conversion",
+    "q": "Convert 3.2 litres into cm³. (1 L = 1000 cm³)",
+    "bn": "৩.২ litre-কে cm³-এ রূপান্তর কর। (১ L = ১০০০ cm³)",
+    "o": [
+      "320 cm³",
+      "3200 cm³",
+      "32000 cm³",
+      "32 cm³"
+    ],
+    "a": 1,
+    "e": "3.2 × 1000 = 3200 cm³."
+  },
+  {
+    "topic": "Physics · Calculation Practice",
+    "sub": "Numerical Problems · 41/50 · Circular motion",
+    "q": "A wheel completes 20 revolutions in 10 s. Find frequency.",
+    "bn": "একটি চাকা ১০ s-এ ২০ বার ঘোরে। কম্পাঙ্ক কত?",
+    "o": [
+      "0.5 Hz",
+      "2 Hz",
+      "10 Hz",
+      "200 Hz"
+    ],
+    "a": 1,
+    "e": "f = revolutions/time = 20/10 = 2 Hz."
+  },
+  {
+    "topic": "Physics · Calculation Practice",
+    "sub": "Numerical Problems · 42/50 · Circular motion",
+    "q": "The time period of a rotating object is 0.25 s. Find its frequency.",
+    "bn": "একটি ঘূর্ণায়মান বস্তুর পর্যায়কাল ০.২৫ s। কম্পাঙ্ক কত?",
+    "o": [
+      "0.25 Hz",
+      "2 Hz",
+      "4 Hz",
+      "8 Hz"
+    ],
+    "a": 2,
+    "e": "f = 1/T = 1/0.25 = 4 Hz."
+  },
+  {
+    "topic": "Physics · Calculation Practice",
+    "sub": "Numerical Problems · 43/50 · Angular displacement",
+    "q": "A point travels an arc length of 6 m on a circle of radius 2 m. Find angular displacement.",
+    "bn": "২ m ব্যাসার্ধের বৃত্তে একটি বিন্দু ৬ m চাপ অতিক্রম করে। কৌণিক সরণ কত?",
+    "o": [
+      "2 rad",
+      "3 rad",
+      "4 rad",
+      "12 rad"
+    ],
+    "a": 1,
+    "e": "θ = s/r = 6/2 = 3 rad."
+  },
+  {
+    "topic": "Physics · Calculation Practice",
+    "sub": "Numerical Problems · 44/50 · Angular velocity",
+    "q": "An object completes one revolution in 4 s. Find average angular velocity.",
+    "bn": "একটি বস্তু ৪ s-এ একবার পূর্ণ ঘূর্ণন করে। গড় কৌণিক বেগ কত?",
+    "o": [
+      "π/4 rad/s",
+      "π/2 rad/s",
+      "π rad/s",
+      "2π rad/s"
+    ],
+    "a": 1,
+    "e": "ω = 2π/T = 2π/4 = π/2 rad/s."
+  },
+  {
+    "topic": "Physics · Calculation Practice",
+    "sub": "Numerical Problems · 45/50 · Angular acceleration",
+    "q": "Angular velocity increases from 3 rad/s to 15 rad/s in 4 s. Find angular acceleration.",
+    "bn": "কৌণিক বেগ ৪ s-এ ৩ থেকে ১৫ rad/s হয়। কৌণিক ত্বরণ কত?",
+    "o": [
+      "2 rad/s²",
+      "3 rad/s²",
+      "4 rad/s²",
+      "6 rad/s²"
+    ],
+    "a": 1,
+    "e": "α = (15−3)/4 = 3 rad/s²."
+  },
+  {
+    "topic": "Physics · Calculation Practice",
+    "sub": "Numerical Problems · 46/50 · Linear velocity",
+    "q": "A point on a wheel of radius 0.4 m rotates at 5 rad/s. Find linear speed.",
+    "bn": "০.৪ m ব্যাসার্ধের চাকার একটি বিন্দু ৫ rad/s কৌণিক বেগে ঘোরে। রৈখিক দ্রুতি কত?",
+    "o": [
+      "0.8 m/s",
+      "2 m/s",
+      "5.4 m/s",
+      "12.5 m/s"
+    ],
+    "a": 1,
+    "e": "v = rω = 0.4×5 = 2 m/s."
+  },
+  {
+    "topic": "Physics · Calculation Practice",
+    "sub": "Numerical Problems · 47/50 · Tangential acceleration",
+    "q": "A wheel has radius 0.5 m and angular acceleration 6 rad/s². Find tangential acceleration.",
+    "bn": "চাকার ব্যাসার্ধ ০.৫ m ও কৌণিক ত্বরণ ৬ rad/s²। স্পর্শকীয় ত্বরণ কত?",
+    "o": [
+      "2 m/s²",
+      "3 m/s²",
+      "6 m/s²",
+      "12 m/s²"
+    ],
+    "a": 1,
+    "e": "a = rα = 0.5×6 = 3 m/s²."
+  },
+  {
+    "topic": "Physics · Calculation Practice",
+    "sub": "Numerical Problems · 48/50 · Centripetal acceleration",
+    "q": "A car moves at 10 m/s around a curve of radius 20 m. Find centripetal acceleration.",
+    "bn": "একটি গাড়ি ২০ m ব্যাসার্ধের বাঁকে ১০ m/s বেগে চলে। কেন্দ্রমুখী ত্বরণ কত?",
+    "o": [
+      "2 m/s²",
+      "5 m/s²",
+      "10 m/s²",
+      "20 m/s²"
+    ],
+    "a": 1,
+    "e": "a_c = v²/r = 100/20 = 5 m/s²."
+  },
+  {
+    "topic": "Physics · Calculation Practice",
+    "sub": "Numerical Problems · 49/50 · Centripetal force",
+    "q": "A 2 kg object moves at 6 m/s in a circle of radius 3 m. Find centripetal force.",
+    "bn": "২ kg বস্তু ৩ m ব্যাসার্ধের বৃত্তে ৬ m/s বেগে চলে। কেন্দ্রমুখী বল কত?",
+    "o": [
+      "12 N",
+      "18 N",
+      "24 N",
+      "36 N"
+    ],
+    "a": 2,
+    "e": "F_c = mv²/r = 2×36/3 = 24 N."
+  },
+  {
+    "topic": "Physics · Calculation Practice",
+    "sub": "Numerical Problems · 50/50 · Circular speed",
+    "q": "An athlete runs one complete round of a circular track of radius 35 m in 22 s. Find average speed. Use π = 22/7.",
+    "bn": "একজন অ্যাথলিট ৩৫ m ব্যাসার্ধের বৃত্তাকার ট্র্যাক একবার ২২ s-এ ঘোরে। গড় দ্রুতি কত? π = ২২/৭।",
+    "o": [
+      "5 m/s",
+      "10 m/s",
+      "15 m/s",
+      "20 m/s"
+    ],
+    "a": 1,
+    "e": "Distance = 2πr = 220 m; speed = 220/22 = 10 m/s."
+  }
+];
+const sourceQuestions=questions.map((q,i)=>({...q,_sourceIndex:i}));
+const originalOptionSets=sourceQuestions.map(q=>({o:[...q.o],a:q.a}));
+function shuffleQuestionOrder(){
+ const order=[...sourceQuestions];
+ for(let i=order.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[order[i],order[j]]=[order[j],order[i]];}
+ questions.splice(0,questions.length,...order);
+ originalOptionSets.splice(0,originalOptionSets.length,...questions.map(q=>({o:[...q.o],a:q.a})));
+}
+function restoreQuestionOrder(savedOrder){
+ if(!Array.isArray(savedOrder)||savedOrder.length!==sourceQuestions.length)return;
+ const byId=new Map(sourceQuestions.map(q=>[q._sourceIndex,q]));
+ if(savedOrder.length!==byId.size||new Set(savedOrder).size!==byId.size||savedOrder.some(id=>!byId.has(id)))return;
+ questions.splice(0,questions.length,...savedOrder.map(id=>byId.get(id)));
+ originalOptionSets.splice(0,originalOptionSets.length,...questions.map(q=>({o:[...q.o],a:q.a})));
+}
+function shuffleFreshOptions(){
+ questions.forEach((q,i)=>{
+  const original=originalOptionSets[i];
+  const correctText=original.o[original.a];
+  const shuffled=[...original.o];
+  for(let j=shuffled.length-1;j>0;j--){
+   const k=Math.floor(Math.random()*(j+1));
+   [shuffled[j],shuffled[k]]=[shuffled[k],shuffled[j]];
+  }
+  q.o=shuffled;
+  q.a=shuffled.indexOf(correctText);
+ });
+}
+function restoreOptionOrders(optionOrders){
+ if(!Array.isArray(optionOrders)||optionOrders.length!==questions.length)return;
+ optionOrders.forEach((saved,i)=>{
+  if(saved&&Array.isArray(saved.o)&&saved.o.length===originalOptionSets[i].o.length&&
+     saved.o.every(x=>originalOptionSets[i].o.includes(x))&&
+     Number.isInteger(saved.a)&&saved.a>=0&&saved.a<saved.o.length&&
+     saved.o[saved.a]===originalOptionSets[i].o[originalOptionSets[i].a]){
+   questions[i].o=[...saved.o];
+   questions[i].a=saved.a;
+  }
+ });
+}
+const $=s=>document.querySelector(s),letters=["A","B","C","D"];
+function optionLabel(op){
+ const raw=String(op);
+ // Options in this question bank use either the explicit ||| separator or
+ // a slash immediately before Bengali text. Keep ordinary English slashes intact.
+ let parts=raw.includes("|||")?raw.split("|||"):(raw.match(/^(.*?)\s*\/\s*(?=[\s\S]*[\u0980-\u09FF])([\s\S]*)$/u)||[null,raw,""]).slice(1);
+ const english=(parts[0]||raw).trim();
+ const bengali=(parts[1]||"").trim();
+ if(language==="bengali")return bengali||english;
+ if(language==="english")return english;
+ return bengali?`${english} / ${bengali}`:english;
+}
+let answers=Array(questions.length).fill(null),burned=Array(questions.length).fill(false),review=Array(questions.length).fill(false),viewed=Array(questions.length).fill(false),times=Array(questions.length).fill(0),expired=Array(questions.length).fill(false),started=false,submitted=false,untimedMode=false,selectedMode="timed",remaining=30,stageSeconds=30,questionRemaining=Array(questions.length).fill(30),lastTick=Date.now(),difficulty="medium",language="bilingual",activeQ=0,currentQuestion=0,observer=null,soundOn=true,audioCtx=null,timerId=null,modalAction=null;
+let notebook=loadNotebook();
+function loadAttempt(){try{return JSON.parse(localStorage.getItem(TEST_KEY+"|attempt")||"null")}catch(e){return null}}
+function saveAttempt(){if(submitted)return;try{localStorage.setItem(TEST_KEY+"|attempt",JSON.stringify({answers,burned,review,viewed,times,expired,remaining:Math.max(0,Number(remaining)||0),stageSeconds,questionRemaining,started,untimedMode,difficulty,language,currentQuestion,questionOrder:questions.map(q=>q._sourceIndex),optionOrders:questions.map(q=>({o:[...q.o],a:q.a}))}))}catch(e){}}
+function restoreAttempt(){
+ const a=loadAttempt();
+ if(!a||!Array.isArray(a.answers)||a.answers.length!==questions.length)return;
+ 
+ answers=a.answers;
+ burned=Array.isArray(a.burned)?a.burned:burned;
+ review=Array.isArray(a.review)?a.review:review;
+ viewed=Array.isArray(a.viewed)?a.viewed:viewed;
+ times=Array.isArray(a.times)&&a.times.length===questions.length?a.times:times;
+ expired=Array.isArray(a.expired)&&a.expired.length===questions.length?a.expired:expired;
+ stageSeconds=[30,60].includes(Number(a.stageSeconds))?Number(a.stageSeconds):30; questionRemaining=Array.isArray(a.questionRemaining)&&a.questionRemaining.length===questions.length?a.questionRemaining:Array(questions.length).fill(stageSeconds); remaining=Math.max(0,Number(questionRemaining[currentQuestion])||0);
+ difficulty="medium";
+ untimedMode=!!a.untimedMode;
+ selectedMode=untimedMode?"unlimited":(Number(a.stageSeconds)===60?"stage60":"stage30");
+ language=["english","bilingual","bengali"].includes(a.language)?a.language:"bilingual";
+ currentQuestion=Math.max(0,Math.min(questions.length-1,Number(a.currentQuestion)||0));
+ $("#levelSelect").value=difficulty;
+ confirmedLevel=difficulty;
+ $("#languageSelect").value=language;
+ $("#liveLanguageSelect").value=language;
+ updateSetupPreview();
+ started=false;
+ submitted=false;
+ // A normal Start Exam action must always begin from Question 1.
+ // Saved progress is not resumed implicitly, preventing stale attempts reopening mid-test.
+ $("#startBtn").textContent="Start Exam";
+ $("#startPanel p").textContent="50 calculation-based questions • 100 marks • +2 correct • −0.5 incorrect • 0 unanswered.";
+}
+const NOTEBOOK_KEY=TEST_KEY+"|mistakes-only-v2";
+function loadNotebook(){
+ try{
+  const saved=JSON.parse(localStorage.getItem(NOTEBOOK_KEY)||"{}");
+  if(!saved||typeof saved!=="object"||Array.isArray(saved))return{};
+  return Object.fromEntries(Object.entries(saved).filter(([key,item])=>
+   item&&item.question&&Array.isArray(item.question.o)&&
+   Number.isInteger(item.selected)&&Number.isInteger(item.correct)&&
+   item.selected!==item.correct
+  ));
+ }catch(e){return{}}
+}
+function saveNotebook(){
+ try{
+  const mistakes=Object.fromEntries(Object.entries(notebook).filter(([key,item])=>
+   item&&item.question&&Array.isArray(item.question.o)&&
+   Number.isInteger(item.selected)&&Number.isInteger(item.correct)&&
+   item.selected!==item.correct
+  ));
+  notebook=mistakes;
+  localStorage.setItem(NOTEBOOK_KEY,JSON.stringify(mistakes));
+ }catch(e){}
+}
+function applyBurnVisual(card){
+ if(!card)return;
+ card.classList.add("burned-out");
+ const overlay=document.createElement("div");
+ overlay.className="burn-overlay";
+ overlay.setAttribute("aria-hidden","true");
+ const flames=Array.from({length:16},(_,n)=>{
+  const x=(n*37+7)%96,size=20+((n*11)%22),bottom=-4+((n*13)%34);
+  const duration=2.2+((n*7)%15)/10,delay=-((n*9)%22)/10;
+  return `<span class="flame" style="--x:${x}%;--size:${size}px;--bottom:${bottom}px;--duration:${duration}s;--delay:${delay}s">🔥</span>`;
+ }).join("");
+ const embers=Array.from({length:8},(_,n)=>{
+  const x=(n*43+13)%98,bottom=(n*17)%32,duration=2.2+((n*5)%10)/10,delay=-((n*3)%14)/10;
+  return `<i class="ember" style="--x:${x}%;--bottom:${bottom}px;--duration:${duration}s;--delay:${delay}s"></i>`;
+ }).join("");
+ overlay.innerHTML='<div class="heat"></div>'+flames+embers;
+ card.appendChild(overlay);
+ card.querySelectorAll(".option,.qactions button").forEach(el=>{el.disabled=true;});
+ if("IntersectionObserver" in window){
+  const observer=new IntersectionObserver(entries=>entries.forEach(entry=>overlay.classList.toggle("paused",!entry.isIntersecting)),{threshold:0.01});
+  observer.observe(card);
+  card._burnObserver=observer;
+ }
+}
+function render(){
+ $("#questions").innerHTML=questions.map((q,i)=>`<article class="qcard" id="q${i}" data-index="${i}"><div class="qtop"><div class="qmeta"><span class="qnum">QUESTION ${i+1}</span><span class="tag">${q.topic} · ${q.sub}</span><span class="timebadge" id="tb${i}">◷ 0s</span></div><div class="qactions"><button class="mini reviewbtn" data-review="${i}">⚑ Review</button><button class="mini" data-clear="${i}">Clear</button><button class="mini" data-shot="${i}">▧ Screenshot</button><button class="mini solution" data-solution="${i}">View Solution</button></div></div><div class="question">${language==="bengali"?q.bn:q.q}</div>${language==="bilingual"?`<p class="bn">${q.bn}</p>`:""}<div class="options">${q.o.map((op,j)=>{let shown=optionLabel(op);return `<button class="option" data-q="${i}" data-a="${j}"><span class="letter">${letters[j]}</span><span>${shown}</span></button>`}).join("")}</div><div class="solutionbox" id="sol${i}"><strong>Correct answer: ${letters[q.a]}. ${optionLabel(q.o[q.a])}</strong><br>${language==="bengali"?(q.eBn||q.e):language==="bilingual"?q.e+"<br><span class=\"bn\">"+(q.eBn||"")+"</span>":q.e}</div></article>`).join("");
+ $("#questions").insertAdjacentHTML("beforeend",`<div class="question-nav" aria-label="Question navigation"><button type="button" class="prev-question" id="prevQuestion">← Previous</button><button type="button" class="next-question" id="nextQuestion">Next Question →</button></div>`);
+ $("#palette").innerHTML=questions.map((q,i)=>`<button class="pal" data-go="${i}" id="p${i}">${i+1}</button>`).join("");
+ burned.forEach((isBurned,i)=>{if(isBurned)applyBurnVisual($("#q"+i));});
+ viewed.forEach((isViewed,i)=>{if(isViewed){const box=$("#sol"+i);if(box)box.classList.add("show");}});
+ updateUI();setupObserver();
+}
+function updateLiveScore(){
+ let correct=0,wrong=0,score=0;
+ questions.forEach((q,i)=>{if(viewed[i]||answers[i]===null)return;if(answers[i]===q.a){correct++;score+=2}else{wrong++;score-=.5}});
+ const el=$("#liveScore");if(el)el.textContent=`Score: ${score.toFixed(1)}`;
+ return {correct,wrong,score};
+}
+function updateUI(){
+ let n=answers.filter((a,i)=>a!==null&&!viewed[i]&&!expired[i]).length,done=questions.filter((q,i)=>answers[i]!==null||viewed[i]||burned[i]||expired[i]).length;
+ $("#count").textContent=`${n} answered · ${done}/${questions.length} completed`;$("#progress").style.width=(done/questions.length*100)+"%";updateQuestionClock();
+ updateLiveScore();
+ questions.forEach((q,i)=>{let p=$("#p"+i);if(!p)return;p.className="pal"+(expired[i]?" expired":burned[i]?" burned":viewed[i]?" viewed":answers[i]!==null?" answered":"")+(review[i]&&!viewed[i]?" review":"");p.disabled=submitted;let card=$("#q"+i);if(card){card.classList.toggle("active-question",i===currentQuestion);card.querySelectorAll(".option").forEach((b,j)=>{b.classList.toggle("selected",answers[i]===j);b.classList.toggle("feedback-correct",answers[i]!==null&&j===answers[i]&&answers[i]===q.a);b.classList.toggle("feedback-wrong",answers[i]!==null&&j===answers[i]&&answers[i]!==q.a);b.disabled=submitted||viewed[i]||expired[i]||answers[i]!==null;});let rb=card.querySelector(".reviewbtn");if(rb){rb.classList.toggle("active",review[i]);rb.textContent=review[i]?"⚑ Marked":"⚑ Review";}card.querySelectorAll("[data-clear],[data-review],[data-shot],[data-solution]").forEach(b=>b.disabled=submitted||(viewed[i]&&b.hasAttribute("data-clear"))||(answers[i]!==null&&(b.hasAttribute("data-clear")||b.hasAttribute("data-solution"))));}let t=$("#tb"+i);if(t)t.textContent=expired[i]?"⏱ Time expired": "◷ "+formatTime(times[i]);});
+ const prev=$("#prevQuestion"),next=$("#nextQuestion");if(prev)prev.disabled=findNextAvailable(currentQuestion,-1)<0||submitted;if(next){next.disabled=findNextAvailable(currentQuestion,1)<0||submitted;const answered=answers[currentQuestion]!==null||viewed[currentQuestion]||burned[currentQuestion];next.classList.toggle("ready",answered&&!next.disabled);next.textContent="Next Question →";}
+}
+function formatTime(s){return s<60?Math.floor(s)+"s":Math.floor(s/60)+"m "+Math.floor(s%60)+"s"}
+function setupObserver(){
+ if(observer)observer.disconnect();
+ // Keep IntersectionObserver only as a lightweight wake-up signal.
+ if("IntersectionObserver"in window){
+  observer=new IntersectionObserver(()=>{activeQ=findMostVisibleQuestion()},{threshold:[0,.1,.25,.5,.75,1]});
+  document.querySelectorAll(".qcard").forEach(c=>observer.observe(c));
+ }
+ window.addEventListener("scroll",()=>{if(!document.hidden)activeQ=findMostVisibleQuestion()},{passive:true});
+ window.addEventListener("resize",()=>{activeQ=findMostVisibleQuestion()},{passive:true});
+ activeQ=findMostVisibleQuestion();
+}
+function findMostVisibleQuestion(){
+ const cards=document.querySelectorAll(".qcard");
+ const vh=window.innerHeight||document.documentElement.clientHeight;
+ let bestIndex=activeQ,bestArea=0;
+ cards.forEach(card=>{
+  const r=card.getBoundingClientRect();
+  const visibleH=Math.max(0,Math.min(r.bottom,vh)-Math.max(r.top,0));
+  const visibleW=Math.max(0,Math.min(r.right,window.innerWidth)-Math.max(r.left,0));
+  const area=visibleH*visibleW;
+  if(area>bestArea){bestArea=area;bestIndex=Number(card.dataset.index)}
+ });
+ return bestIndex;
+}
+function beep(freq=650,dur=.07,type="sine"){if(!soundOn)return;try{audioCtx=audioCtx||new(window.AudioContext||window.webkitAudioContext)();let o=audioCtx.createOscillator(),g=audioCtx.createGain();o.type=type;o.frequency.value=freq;g.gain.setValueAtTime(.07,audioCtx.currentTime);g.gain.exponentialRampToValueAtTime(.001,audioCtx.currentTime+dur);o.connect(g);g.connect(audioCtx.destination);o.start();o.stop(audioCtx.currentTime+dur)}catch(e){}}
+
+function playButtonSound(el){
+ if(!soundOn||!el)return;
+ let id=el.id||"", key="";
+ if(el.dataset.q!==undefined){return;} // Answer selection has its own correct/incorrect sound.
+ if(el.dataset.go!==undefined){key="palette"}
+ else if(el.id==="prevQuestion"){key="previous"}
+ else if(el.id==="nextQuestion"){key="next"}
+ else if(el.id==="submitBtn"||el.id==="confirmModal"){key="submit"}
+ else if(el.id==="paletteToggle"){key="paletteToggle"}
+ else if(el.id==="darkBtn"){key="theme"}
+ else if(el.id==="soundBtn"){key="sound"}
+ else if(el.id==="fullBtn"){key="fullscreen"}
+ else if(el.id==="startBtn"||el.id==="setupStart"){key="start"}
+ else if(el.id==="startNewBtn"||el.id==="restartBtn"){key="restart"}
+ else if(el.id==="setupCancel"||el.id==="cancelModal"||el.id==="levelRethink"){key="cancel"}
+ else if(el.id==="levelAccept"){key="confirm"}
+ else if(el.dataset.review!==undefined){key="review"}
+ else if(el.dataset.clear!==undefined){key="clear"}
+ else if(el.dataset.shot!==undefined){key="screenshot"}
+ else if(el.dataset.solution!==undefined){key="solution"}
+ else if(el.dataset.burn!==undefined){key="burn"}
+ else if(el.dataset.toggle){key="toggle"}
+ else if(el.id==="retakeBtn"||el.id==="retakeNext"){key="retake"}
+ else if(el.id==="clearNotebook"){key="delete"}
+ else if(el.classList.contains("printbtn")){key="print"}
+ else if(el.classList.contains("primary")){key="primary"}
+ else if(el.classList.contains("secondary")){key="secondary"}
+ else {key="generic:"+id+":"+el.textContent.trim().slice(0,18)}
+ const presets={
+  palette:{f:520,t:"sine",d:.055},previous:{f:390,t:"triangle",d:.07},
+  next:{f:740,t:"sine",d:.075},submit:{f:260,t:"sawtooth",d:.13},
+  paletteToggle:{f:610,t:"triangle",d:.06},theme:{f:470,t:"sine",d:.08},
+  sound:{f:880,t:"sine",d:.05},fullscreen:{f:680,t:"triangle",d:.07},
+  start:{f:660,t:"sine",d:.12},restart:{f:330,t:"sawtooth",d:.1},
+  cancel:{f:300,t:"triangle",d:.07},confirm:{f:790,t:"sine",d:.09},
+  review:{f:570,t:"triangle",d:.07},clear:{f:350,t:"sawtooth",d:.07},
+  screenshot:{f:1000,t:"square",d:.045},solution:{f:550,t:"sine",d:.1},
+  burn:{f:180,t:"sawtooth",d:.16},toggle:{f:620,t:"triangle",d:.06},
+  retake:{f:760,t:"sine",d:.09},delete:{f:220,t:"sawtooth",d:.12},
+  print:{f:920,t:"square",d:.06},primary:{f:700,t:"sine",d:.07},
+  secondary:{f:430,t:"triangle",d:.06}
+ };
+ let cfg=presets[key];
+ if(!cfg){
+  let hash=0;for(let i=0;i<key.length;i++)hash=(hash*31+key.charCodeAt(i))>>>0;
+  cfg={f:420+(hash%520),t:["sine","triangle","square"][hash%3],d:.055};
+ }
+ try{
+  audioCtx=audioCtx||new(window.AudioContext||window.webkitAudioContext)();
+  if(audioCtx.state==="suspended")audioCtx.resume();
+  const o=audioCtx.createOscillator(),g=audioCtx.createGain();
+  o.type=cfg.t;o.frequency.setValueAtTime(cfg.f,audioCtx.currentTime);
+  g.gain.setValueAtTime(.045,audioCtx.currentTime);
+  g.gain.exponentialRampToValueAtTime(.001,audioCtx.currentTime+cfg.d);
+  o.connect(g);g.connect(audioCtx.destination);o.start();o.stop(audioCtx.currentTime+cfg.d);
+ }catch(e){}
+}
+document.addEventListener("click",e=>{
+ const button=e.target.closest("button");
+ if(button&&!button.disabled)playButtonSound(button);
+});
+function updateSetupPreview(){
+ if(selectedMode==="unlimited"){
+  $("#timePreview").textContent="∞";
+  $("#timePerQuestion").textContent="No time limit";
+  $("#levelHint").textContent="Unlimited practice: take as much time as you need. No countdown or automatic advancement.";
+ }else{
+  const sec=selectedMode==="stage60"?60:30;
+  $("#timePreview").textContent=sec+" sec";
+  $("#timePerQuestion").textContent=sec+" seconds per question";
+  $("#levelHint").textContent="Each question gets its own "+sec+"-second countdown. On timeout, the test moves to the next question.";
+ }
+}
+function setPracticeMode(mode){
+ selectedMode=["stage30","stage60","unlimited"].includes(mode)?mode:"stage30";
+ untimedMode=selectedMode==="unlimited";
+ stageSeconds=selectedMode==="stage60"?60:30;
+ $("#timedModeBtn").classList.toggle("active",selectedMode==="stage30");
+ $("#untimedModeBtn").classList.toggle("active",selectedMode==="stage60");
+ $("#unlimitedModeBtn").classList.toggle("active",untimedMode);
+ $("#timedModeBtn").setAttribute("aria-pressed",String(selectedMode==="stage30"));
+ $("#untimedModeBtn").setAttribute("aria-pressed",String(selectedMode==="stage60"));
+ $("#unlimitedModeBtn").setAttribute("aria-pressed",String(untimedMode));
+ $("#timepreviewWrap").classList.toggle("hidden",untimedMode);
+ $("#setupLanguageLabel").classList.remove("hidden");
+ $("#languageSelect").classList.remove("hidden");
+ updateSetupPreview();
+}
+function openSetup(){
+ if(started)return;
+ // Starting from the main Start Exam button always means a clean attempt.
+ try{localStorage.removeItem(TEST_KEY+"|attempt")}catch(e){}
+ currentQuestion=0;
+ activeQ=0;
+ setPracticeMode("stage30");
+ $("#setupModal").classList.add("show");$("#setupModal").setAttribute("aria-hidden","false");updateSetupPreview()
+}
+function start(){
+ if(started)return;
+
+ // Always begin a brand-new attempt at Question 1.
+ // Do not read or restore any saved attempt from localStorage.
+ try{localStorage.removeItem(TEST_KEY+"|attempt")}catch(e){}
+ stageSeconds=selectedMode==="stage60"?60:30;
+ untimedMode=selectedMode==="unlimited";
+ expired=Array(questions.length).fill(false);
+ questionRemaining=Array(questions.length).fill(stageSeconds);
+ remaining=untimedMode?0:stageSeconds;
+ answers=Array(questions.length).fill(null);
+ burned=Array(questions.length).fill(false);
+ review=Array(questions.length).fill(false);
+ viewed=Array(questions.length).fill(false);
+ times=Array(questions.length).fill(0);
+ currentQuestion=0;
+ activeQ=0;
+
+ language=$("#languageSelect").value;
+ $("#liveLanguageSelect").value=language;
+ render();
+ started=true;
+ updateLiveScore();
+ updateQuestionClock();
+ $("#setupModal").classList.remove("show");
+ $("#setupModal").setAttribute("aria-hidden","true");
+ $("#startPanel").classList.add("hidden");
+ $("#examLayout").classList.remove("hidden");
+ $("#submitBtn").classList.remove("hidden");
+ $("#liveLanguageWrap").classList.remove("hidden");
+ $("#submitBtn").disabled=false;
+ $("#startBtn").disabled=true;
+ $("#startBtn").textContent="Stage Mode Started";
+ lastTick=Date.now();
+ activeQ=0;
+ clearInterval(timerId);
+ timerId=setInterval(tick,100);
+ beep(520,.12);
+ saveAttempt();
+ window.scrollTo({top:0,behavior:"instant"});
+ requestAnimationFrame(()=>{
+  const first=$("#q0");
+  if(first)first.scrollIntoView({block:"start",behavior:"instant"});
+  activeQ=0;
+ });
+}
+function findNextPending(from){
+ for(let k=1;k<=questions.length;k++){
+  const i=(from+k+questions.length)%questions.length;
+  if(!expired[i]&&answers[i]===null&&!viewed[i]&&!burned[i])return i;
+ }
+ return -1;
+}
+function findNextAvailable(from,dir=1){
+ const i=from+dir;
+ return i>=0&&i<questions.length?i:-1;
+}
+function updateQuestionClock(){
+ if(untimedMode){
+  $("#timer").textContent="∞";
+  $("#timer").classList.remove("warn");
+  $("#timerLabel").textContent=`Question ${currentQuestion+1} of ${questions.length} · Unlimited time`;
+  return;
+ }
+ const sec=Math.ceil(remaining);
+ $("#timer").textContent=`00:${String(sec).padStart(2,"0")}`;
+ $("#timer").classList.toggle("warn",remaining<=10);
+ $("#timerLabel").textContent=`Question ${currentQuestion+1} of ${questions.length} · ${stageSeconds}s per question`;
+}
+function accountElapsed(now=Date.now()){
+ const delta=Math.max(0,(now-lastTick)/1000);
+ if(started&&!submitted&&!document.hidden){
+  times[currentQuestion]=(Number(times[currentQuestion])||0)+delta;
+  if(!untimedMode){
+   questionRemaining[currentQuestion]=Math.max(0,(Number(questionRemaining[currentQuestion])||0)-delta);
+   remaining=questionRemaining[currentQuestion];
+  }
+  const badge=$("#tb"+currentQuestion);
+  if(badge)badge.textContent="◷ "+formatTime(times[currentQuestion]);
+ }
+ lastTick=now;
+ return delta;
+}
+function autoAdvanceStage(){
+ if(submitted)return;
+ expired[currentQuestion]=true;
+ questionRemaining[currentQuestion]=0;
+ remaining=0;
+ beep(880,.12,"sine");
+ try{if(navigator.vibrate)navigator.vibrate([70,35,100]);}catch(e){}
+ if(currentQuestion>=questions.length-1){
+  saveAttempt();
+  submit(true);
+  return;
+ }
+ currentQuestion++;
+ activeQ=currentQuestion;
+ remaining=Math.max(0,Number(questionRemaining[currentQuestion])||stageSeconds);
+ if(remaining<=0)remaining=stageSeconds;
+ questionRemaining[currentQuestion]=remaining;
+ lastTick=Date.now();
+ render();
+ updateQuestionClock();
+ saveAttempt();
+ window.scrollTo({top:0,behavior:"smooth"});
+}
+function timeExpired(){
+ if(untimedMode||remaining>0||submitted)return false;
+ autoAdvanceStage();
+ return true;
+}
+function moveToQuestion(i){
+ if(i<0||i>=questions.length||submitted||expired[i])return;
+ if(started){
+  accountElapsed();
+  if(timeExpired())return;
+ }
+ currentQuestion=i;
+ activeQ=i;
+ remaining=untimedMode?0:Math.max(0,Number(questionRemaining[i])||0);
+ if(!untimedMode&&remaining<=0&&!expired[i]){remaining=stageSeconds;questionRemaining[i]=stageSeconds;}
+ lastTick=Date.now();
+ updateUI();
+ updateQuestionClock();
+ saveAttempt();
+ window.scrollTo({top:0,behavior:"smooth"});
+}
+function tick(){
+ if(started&&!submitted&&!document.hidden){
+  accountElapsed();
+  if(timeExpired())return;
+ }
+ updateQuestionClock();
+ saveAttempt();
+}
+
+document.addEventListener("visibilitychange",()=>{
+ // Discard the hidden interval so it is never added to a question's time.
+ lastTick=Date.now();
+ if(!document.hidden)activeQ=findMostVisibleQuestion();
+});
+function showModal(title,msg,yes,cancelLabel="Cancel"){ $("#modalTitle").textContent=title;$("#modalText").textContent=msg;$("#confirmModal").textContent=yes.label||"Confirm";$("#cancelModal").textContent=cancelLabel;modalAction=yes.fn;$("#modal").classList.add("show")}
+$("#cancelModal").onclick=()=>$("#modal").classList.remove("show");
+$("#confirmModal").onclick=()=>{let fn=modalAction;$("#modal").classList.remove("show");if(fn)fn()};
+function submit(auto=false){
+ if(submitted)return;
+ if(!auto){showModal("Submit exam?","Are you sure you want to submit? You will not be able to change your answers.",{label:"Submit exam",fn:()=>finish()});return;}
+ const modal=$("#modal"),cancel=$("#cancelModal"),confirm=$("#confirmModal");
+ $("#modalTitle").textContent="⏰ Time is up!";
+ $("#modalText").textContent="The total test time has ended. Your test is being submitted automatically…";
+ cancel.style.display="none";confirm.style.display="none";
+ modal.classList.add("auto-submit-modal","show");
+ beep(740,.12,"sine");setTimeout(()=>beep(920,.18,"sine"),150);
+ setTimeout(()=>{cancel.style.display="";confirm.style.display="";modal.classList.remove("auto-submit-modal");if(!submitted)finish();},1900);
+}
+function finish(){submitted=true;try{localStorage.removeItem(TEST_KEY+"|attempt")}catch(e){}clearInterval(timerId);if(observer)observer.disconnect();beep(420,.16);$("#startPanel").classList.add("hidden");$("#examLayout").classList.add("hidden");$("#results").style.display="block";$("#submitBtn").disabled=true;calculateResult();window.scrollTo({top:0,behavior:"smooth"})}
+function calculateResult(){
+ let correct=0,wrong=0,unanswered=0,score=0,attempted=0;
+ questions.forEach((q,i)=>{if(viewed[i]){unanswered++;return}if(answers[i]===null){unanswered++;return}attempted++;if(answers[i]===q.a){correct++;score+=2}else{wrong++;score-=.5;let old=notebook[i]||{attemptCount:0};notebook[i]={question:q,selected:answers[i],correct:q.a,explanation:q.e,attemptCount:old.attemptCount+1,lastAttempt:new Date().toLocaleString()}}});
+ saveNotebook();let totalTime=times.reduce((a,b)=>a+b,0),avg=totalTime/questions.length,accuracy=attempted?correct/attempted*100:0,attemptRate=attempted/questions.length*100;
+ $("#score").textContent=`${score.toFixed(1)} / ${questions.length*2}`;$("#resultline").textContent=`${correct} correct • ${wrong} incorrect • ${unanswered} unanswered or solution-viewed`;
+ let fastest=Math.min(...times),slowest=Math.max(...times);
+ $("#metrics").innerHTML=[["Correct",correct],["Incorrect",wrong],["Unanswered / timed out",unanswered],["Solution viewed",viewed.filter(Boolean).length],["Accuracy",accuracy.toFixed(1)+"%"],["Attempt rate",attemptRate.toFixed(1)+"%"],["Time taken",formatTime(totalTime)],["Avg / question",formatTime(avg)],["Fastest",formatTime(fastest)],["Slowest",formatTime(slowest)]].map(x=>`<div class="metric"><b>${x[1]}</b><span>${x[0]}</span></div>`).join("");
+ let topics={};questions.forEach((q,i)=>{let t=topics[q.topic]||{attempted:0,correct:0,incorrect:0};if(!viewed[i]&&answers[i]!==null){t.attempted++;if(answers[i]===q.a)t.correct++;else t.incorrect++}topics[q.topic]=t});
+ let entries=Object.entries(topics).map(([name,t])=>({name,...t,accuracy:t.attempted?t.correct/t.attempted*100:0}));let ranked=entries.filter(t=>t.attempted).sort((a,b)=>b.accuracy-a.accuracy);
+ $("#topicStats").innerHTML=`<table><thead><tr><th>Topic</th><th>Attempted</th><th>Correct</th><th>Incorrect</th><th>Accuracy</th></tr></thead><tbody>${entries.map(t=>`<tr><td>${t.name}</td><td>${t.attempted}</td><td>${t.correct}</td><td>${t.incorrect}</td><td>${t.accuracy.toFixed(0)}%</td></tr>`).join("")}</tbody></table><p style="font-size:11px;color:var(--muted)">Strongest: ${ranked[0]?.name||"—"}${ranked.length>1?" • Weakest: "+ranked[ranked.length-1].name:""}</p>`;
+ $("#timeStats").innerHTML=`<table><thead><tr><th>Q</th><th>Time</th><th>Status</th></tr></thead><tbody>${questions.map((q,i)=>({i,t:times[i]})).sort((a,b)=>b.t-a.t).map(x=>`<tr><td>${x.i+1}</td><td>${formatTime(x.t)}</td><td>${status(x.i)}</td></tr>`).join("")}</tbody></table>`;
+ $("#answerReview").innerHTML=questions.map((q,i)=>`<div class="reviewrow"><b>Q${i+1}. ${q.q}</b><div style="color:var(--muted)">${q.bn}</div><div>Selected: ${answers[i]===null?"Not answered":letters[answers[i]]+". "+optionLabel(q.o[answers[i]])} • Correct: ${letters[q.a]}. ${optionLabel(q.o[q.a])}</div><div class="status ${viewed[i]?"viewed":answers[i]===null?"unanswered":answers[i]===q.a?"correct":"incorrect"}">${status(i)}</div><div style="color:var(--muted);margin-top:3px">${q.e}</div></div>`).join("");
+ renderNotebook();
+}
+function status(i){return expired[i]?"Time expired (0 marks)":viewed[i]?"Solution viewed (0 marks)":burned[i]?"Skipped/locked (0 marks)":answers[i]===null?"Unanswered":answers[i]===questions[i].a?"Correct":"Incorrect"}
+function renderNotebook(){
+ const items=Object.entries(notebook).filter(([key,item])=>
+  item&&item.question&&Array.isArray(item.question.o)&&
+  Number.isInteger(item.selected)&&Number.isInteger(item.correct)&&
+  item.selected!==item.correct
+ );
+ $("#notebookList").innerHTML=items.length
+  ?items.map(([i,item])=>`<div class="notebookitem"><b>Q${Number(i)+1} • ${item.question.topic}</b><br>${item.question.q}<br>Selected: ${letters[item.selected]} • Correct: ${letters[item.correct]} • Attempts: ${item.attemptCount||1}<br><span style="color:var(--muted)">Last attempt: ${item.lastAttempt||"—"}</span><br>${item.explanation||""}</div>`).join("")
+  :"<p style='font-size:12px;color:var(--muted)'>No mistakes recorded yet. Only incorrectly answered questions will appear here.</p>";
+}
+function showRetake(){
+ let entries=Object.entries(notebook).filter(([key,item])=>item&&item.question&&Array.isArray(item.question.o)&&Number.isInteger(item.question.a)&&Number.isInteger(item.selected)&&Number.isInteger(item.correct)&&item.selected!==item.correct);
+ let area=$("#retakeArea");
+ if(!entries.length){area.innerHTML="<p>No incorrect questions to retake yet. Complete and submit the test with at least one incorrect answer first.</p>";area.scrollIntoView({behavior:"smooth",block:"nearest"});return}
+ let idx=0;
+ function draw(){
+  if(idx>=entries.length){area.innerHTML="<h4>Retake complete</h4><p>Correctly answered items have been removed from your notebook.</p>";renderNotebook();area.scrollIntoView({behavior:"smooth",block:"nearest"});return}
+  const [key,item]=entries[idx],q=item.question;
+  area.innerHTML=`<div class="section open" style="margin-top:12px"><h3>Retake ${idx+1} of ${entries.length} • ${q.topic||"Review"}</h3><b>${q.q}</b><p class="bn">${q.bn||""}</p><div id="retakeOptions">${q.o.map((op,j)=>`<button type="button" class="retakeopt" data-ra="${j}">${letters[j]}. ${optionLabel(op)}</button>`).join("")}</div><div class="feedback" id="retakeFeedback" aria-live="polite"></div><div id="retakeExplain" style="font-size:12px;color:var(--muted);margin-top:5px"></div><button type="button" class="primary hidden" id="retakeNext">Next question</button></div>`;
+  area.querySelectorAll("[data-ra]").forEach(b=>b.addEventListener("click",()=>{
+   if(b.disabled)return;
+   const answer=Number(b.dataset.ra),correct=answer===q.a;
+   area.querySelectorAll("[data-ra]").forEach(x=>x.disabled=true);
+   const feedback=area.querySelector("#retakeFeedback"),explain=area.querySelector("#retakeExplain"),next=area.querySelector("#retakeNext");
+   feedback.textContent=correct?"Correct! Removed from your mistake notebook.":"Not quite. This question will stay in your mistake notebook.";
+   feedback.style.color=correct?"var(--green)":"var(--red)";
+   explain.textContent=`Correct answer: ${letters[q.a]}. ${optionLabel(q.o[q.a])}. ${q.e||""}`;
+   if(correct){delete notebook[key];saveNotebook();beep(880,.15)}else{item.attemptCount=(item.attemptCount||0)+1;item.lastAttempt=new Date().toLocaleString();saveNotebook();beep(220,.2,"sawtooth")}
+   next.classList.remove("hidden");
+  }));
+  area.querySelector("#retakeNext").addEventListener("click",()=>{idx++;draw()});
+  area.scrollIntoView({behavior:"smooth",block:"nearest"});
+ }
+ draw();
+}
+$("#retakeBtn").addEventListener("click",showRetake);
+$("#clearNotebook").onclick=()=>showModal("Clear mistake notebook?","This permanently clears the notebook saved in this browser/device.",{label:"Clear notebook",fn:()=>{notebook={};saveNotebook();renderNotebook();$("#retakeArea").innerHTML=""}});
+function screenshot(i){let q=questions[i],scale=2,w=900,pad=44,canvas=document.createElement("canvas"),ctx=canvas.getContext("2d"),font='24px Arial';let lines=[];ctx.font=font;function wrap(text,max){let words=text.split(/\s+/),line="";let out=[];for(let word of words){let test=line?line+" "+word:word;if(ctx.measureText(test).width>max&&line){out.push(line);line=word}else line=test}if(line)out.push(line);return out}
+let qlines=wrap(q.q,w-pad*2),bnlines=wrap(q.bn,w-pad*2),olines=q.o.map((o,j)=>wrap(`${letters[j]}. ${optionLabel(o)}`,w-pad*2-30));let height=pad+34+34+qlines.length*34+bnlines.length*30+20+olines.reduce((s,l)=>s+l.length*32+12,0)+pad;
+canvas.width=w*scale;canvas.height=height*scale;ctx.scale(scale,scale);ctx.fillStyle="#ffffff";ctx.fillRect(0,0,w,height);ctx.fillStyle="#14243b";ctx.fillRect(0,0,w,78);ctx.fillStyle="#fff";ctx.font="bold 22px Arial";ctx.fillText("PIPE AND CISTERN • SSC CGL PYQ PRACTICE",pad,34);ctx.font="15px Arial";ctx.fillText(`QUESTION ${i+1} | ${q.topic} • ${q.sub} | Time: ${formatTime(times[i])}`,pad,60);let y=120;ctx.fillStyle="#1c2938";ctx.font="bold 24px Arial";qlines.forEach(l=>{ctx.fillText(l,pad,y);y+=34});ctx.fillStyle="#526273";ctx.font="20px Arial";bnlines.forEach(l=>{ctx.fillText(l,pad,y);y+=30});y+=15;
+q.o.forEach((o,j)=>{let h=olines[j].length*32+12;ctx.strokeStyle=answers[i]===j?"#2878d0":"#d9e1ea";ctx.lineWidth=1.5;ctx.beginPath();ctx.roundRect(pad,y-22,w-pad*2,h,9);ctx.stroke();ctx.fillStyle="#1c2938";ctx.font="19px Arial";olines[j].forEach((l,k)=>ctx.fillText(l,pad+16,y+k*32));if(answers[i]===j){ctx.fillStyle="#2878d0";ctx.font="bold 14px Arial";ctx.fillText("SELECTED",w-pad-105,y+1)}y+=h+12});
+canvas.toBlob(blob=>{if(!blob)return;let url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download=`SSC_CGL_Pipe_Cistern_30Q_Q${i+1}.png`;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)},"image/png")}
+function carryTimeToNext(i){
+ const next=findNextPending(i);
+ if(next<0){submit(true);return;}
+ moveToQuestion(next);
+}
+$("#questions").addEventListener("click",e=>{let b=e.target.closest("button");if(!b)return;if(b.dataset.q!==undefined){
+ let i=+b.dataset.q,a=+b.dataset.a;
+ if(!started||submitted||i!==currentQuestion||viewed[i]||burned[i]||expired[i]||answers[i]!==null)return;
+ accountElapsed();
+ if(timeExpired())return;
+ answers[i]=a;
+ const correct=a===questions[i].a;
+ beep(correct?820:260,.09,correct?"sine":"triangle");
+ try{if(!correct&&navigator.vibrate)navigator.vibrate([45,35,70]);}catch(err){}
+ updateUI();saveAttempt();
+ setTimeout(()=>{if(!submitted&&currentQuestion===i)carryTimeToNext(i)},280)
+}else if(b.dataset.review!==undefined){let i=+b.dataset.review;if(submitted||viewed[i])return;review[i]=!review[i];updateUI()}else if(b.dataset.clear!==undefined){let i=+b.dataset.clear;if(submitted||viewed[i])return;answers[i]=null;updateUI()}else if(b.dataset.shot!==undefined){screenshot(+b.dataset.shot)}else if(b.dataset.solution!==undefined){let i=+b.dataset.solution;if(viewed[i])return;showModal("View solution?","Revealing the solution will lock this question. It will count as unanswered and earn zero marks.",{label:"Reveal solution",fn:()=>{let y=window.scrollY;viewed[i]=true;answers[i]=null;let box=$("#sol"+i);box.classList.add("show");updateUI();saveAttempt();const next=findNextPending(i);if(next>=0)moveToQuestion(next);else submit(true);}})}});
+$("#questions").addEventListener("click",e=>{
+ const b=e.target.closest("#prevQuestion,#nextQuestion");if(!b)return;
+ if(b.id==="prevQuestion"){
+  const prev=findNextAvailable(currentQuestion,-1);if(prev>=0)moveToQuestion(prev);
+ }else{
+  const next=findNextAvailable(currentQuestion,1);if(next>=0)moveToQuestion(next);
+ }
+});
+const paletteBox=$(".palettebox");
+const paletteButton=$("#paletteToggle");
+function setPaletteOpen(open){
+  paletteBox.classList.toggle("palette-open",open);
+  paletteButton.setAttribute("aria-expanded",String(open));
+  paletteButton.setAttribute("aria-label",open?"Close question palette":"Open question palette");
+  paletteButton.title=open?"Close question palette":"Open question palette";
+}
+$("#palette").addEventListener("click",e=>{
+  let b=e.target.closest("[data-go]");
+  if(b){
+    const target=Number(b.dataset.go);if(expired[target])return;moveToQuestion(target);
+    setPaletteOpen(false);
+  }
+});
+paletteButton.setAttribute("aria-expanded","false");
+paletteButton.addEventListener("click",()=>setPaletteOpen(!paletteBox.classList.contains("palette-open")));
+document.addEventListener("keydown",e=>{if(e.key==="Escape")setPaletteOpen(false)});
+document.addEventListener("click",e=>{
+  if(paletteBox.classList.contains("palette-open") &&
+     !paletteBox.contains(e.target) && !paletteButton.contains(e.target)){
+    setPaletteOpen(false);
+  }
+});
+let confirmedLevel=$("#levelSelect").value;
+const LEVEL_TEASERS={
+ noob:{emoji:"🌱",title:"Everyone starts somewhere!",message:"Let's build your momentum. Take your time and enjoy the challenge! 💪"},
+ medium:{emoji:"⚖️",title:"A balanced challenge!",message:"Show us what you've learned. Stay focused and trust your preparation! 🎯"},
+ pro:{emoji:"🔥",title:"Now things get serious!",message:"Bring your A-game. Accuracy and speed both matter! ⚡"},
+ superhuman:{emoji:"🧠",title:"Only your sharpest thinking will survive!",message:"Five minutes. Fifty questions. Are you ready for the ultimate challenge? 😈"}
+};
+function closeLevelConfirm(){ $("#levelConfirmModal").classList.remove("show");$("#levelConfirmModal").setAttribute("aria-hidden","true"); }
+function showLevelConfirm(level){let t=LEVEL_TEASERS[level]||LEVEL_TEASERS.medium;$("#levelConfirmEmoji").textContent=t.emoji;$("#levelConfirmTitle").textContent=t.title;$("#levelConfirmMessage").textContent=t.message;$("#levelConfirmModal").classList.add("show");$("#levelConfirmModal").setAttribute("aria-hidden","false");}
+$("#startBtn").onclick=openSetup;
+$("#timedModeBtn").onclick=()=>setPracticeMode("stage30");
+$("#untimedModeBtn").onclick=()=>setPracticeMode("stage60");
+$("#unlimitedModeBtn").onclick=()=>setPracticeMode("unlimited");
+function resetToLanding(){
+ clearInterval(timerId);timerId=null;
+ if(observer){observer.disconnect();observer=null}
+ try{localStorage.removeItem(TEST_KEY+"|attempt")}catch(e){}
+ answers=Array(questions.length).fill(null);
+ burned=Array(questions.length).fill(false);
+ review=Array(questions.length).fill(false);
+ viewed=Array(questions.length).fill(false);
+ times=Array(questions.length).fill(0);expired=Array(questions.length).fill(false);
+ started=false;submitted=false;untimedMode=selectedMode==="unlimited";stageSeconds=selectedMode==="stage60"?60:30;remaining=untimedMode?0:stageSeconds;questionRemaining=Array(questions.length).fill(stageSeconds);
+ activeQ=0;currentQuestion=0;lastTick=Date.now();
+ $("#results").style.display="none";
+ $("#examLayout").classList.add("hidden");
+ $("#submitBtn").classList.add("hidden");
+ $("#startPanel").classList.remove("hidden");
+ $("#startBtn").disabled=false;$("#startBtn").textContent="Start Exam";
+ $("#setupModal").classList.remove("show");$("#setupModal").setAttribute("aria-hidden","true");
+ $("#questions").innerHTML="";
+ updateQuestionClock();
+ window.scrollTo({top:0,behavior:"smooth"});
+}
+$("#startNewBtn").onclick=()=>{resetToLanding();openSetup()};
+$("#setupStart").onclick=start;$("#liveLanguageSelect").value=language;$("#languageSelect").onchange=()=>{language=$("#languageSelect").value;};$("#liveLanguageSelect").onchange=()=>{const y=window.scrollY;language=$("#liveLanguageSelect").value;$("#languageSelect").value=language;render();saveAttempt();requestAnimationFrame(()=>window.scrollTo(0,y));};$("#setupCancel").onclick=()=>{$("#setupModal").classList.remove("show");$("#setupModal").setAttribute("aria-hidden","true")};
+$("#levelSelect").onchange=()=>{updateSetupPreview();showLevelConfirm($("#levelSelect").value)};
+$("#levelAccept").onclick=()=>{confirmedLevel=$("#levelSelect").value;closeLevelConfirm();};
+$("#levelRethink").onclick=()=>{$("#levelSelect").value=confirmedLevel;updateSetupPreview();closeLevelConfirm();};
+$("#levelConfirmModal").addEventListener("click",e=>{if(e.target===$("#levelConfirmModal")){$("#levelSelect").value=confirmedLevel;updateSetupPreview();closeLevelConfirm();}});$("#submitBtn").addEventListener("click",e=>{e.preventDefault();if(started&&!submitted)finish();});$("#darkBtn").onclick=()=>{document.body.classList.toggle("dark");$("#darkBtn").textContent=document.body.classList.contains("dark")?"☀":"◐"};
+$("#soundBtn").onclick=()=>{soundOn=!soundOn;$("#soundBtn").textContent=soundOn?"🔊":"🔇";$("#soundBtn").title=soundOn?"Sound on":"Sound off"};
+$("#fullBtn").onclick=async()=>{try{if(!document.fullscreenElement){await document.documentElement.requestFullscreen()}else await document.exitFullscreen()}catch(e){alert("Full screen is not supported by this browser.")}};
+document.addEventListener("fullscreenchange",()=>$("#fullBtn").textContent=document.fullscreenElement?"⤢":"⛶");
+document.querySelectorAll("[data-toggle]").forEach(btn=>btn.addEventListener("click",()=>{
+ const panel=document.getElementById(btn.dataset.toggle);
+ if(!panel)return;
+ const opening=!panel.classList.contains("open");
+ panel.classList.toggle("open",opening);
+ btn.classList.toggle("active",opening);
+ if(opening)panel.scrollIntoView({behavior:"smooth",block:"start"});
+}));
+$("#restartBtn").onclick=()=>{resetToLanding();};
+restoreAttempt();render();
+
+</script>
+</body>
+</html>
