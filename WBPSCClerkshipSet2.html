@@ -1,0 +1,2353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#14243b">
+<title>WBPSC Clerkship — Set 2 · 100 Bilingual Questions</title>
+<style>
+:root{--navy:#14243b;--navy2:#1d3554;--blue:#2878d0;--blue2:#e8f2ff;--bg:#edf2f7;--card:#fff;--ink:#1c2938;--muted:#66768a;--line:#d9e1ea;--green:#168653;--greenbg:#e5f5ed;--red:#c43b42;--redbg:#fff0f0;--amber:#a66b0b;--amberbg:#fff4d9;--shadow:0 3px 12px #1b355015}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-size:14px;line-height:1.48}
+body.dark{--bg:#101923;--card:#1a2735;--ink:#e8eef5;--muted:#a7b5c5;--line:#344455;--blue2:#203b57;--greenbg:#173c30;--redbg:#47272b;--amberbg:#46381f;--shadow:0 3px 14px #0005}
+button{font:inherit;cursor:pointer}button:focus-visible,a:focus-visible{outline:3px solid #75b8ff;outline-offset:2px}
+header{position:sticky;top:0;z-index:30;background:linear-gradient(115deg,var(--navy),var(--navy2));color:white;padding:13px max(14px,calc((100% - 1080px)/2)) 12px;box-shadow:0 3px 14px #0b1b2b35}
+.headline{display:flex;align-items:center;justify-content:space-between;gap:10px}.brand{min-width:0}.brand h1{font-size:17px;line-height:1.2;margin:0 0 3px;font-weight:750;letter-spacing:.1px}.brand p{margin:0;color:#c4d2e2;font-size:11px}
+.toolbar{max-width:1080px;margin:11px auto 0;display:flex;align-items:center;gap:8px;flex-wrap:wrap}.timer{background:#fff;color:#14243b;border-radius:8px;padding:6px 10px;font-size:18px;font-weight:800;min-width:78px;text-align:center;font-variant-numeric:tabular-nums}.timer.warn{color:#b4232b;background:#fff0f0}
+.stat{font-size:12px;color:#dce7f3;white-space:nowrap}.progress{height:6px;background:#ffffff35;border-radius:9px;flex:1;min-width:65px;overflow:hidden}.progress span{display:block;height:100%;background:#69b4ff;width:0;transition:width .2s}
+.toolbtn{height:34px;min-width:34px;padding:0 9px;border:1px solid #ffffff45;border-radius:7px;background:#ffffff13;color:white;font-size:12px}.toolbtn.icon{width:34px;padding:0;font-size:16px}.submit{background:#c83d45;border-color:#c83d45;color:white;font-weight:700;padding:0 14px;height:34px;border-radius:7px}
+main{max-width:1080px;margin:14px auto;padding:0 12px 30px}.startpanel{background:var(--card);border:1px solid var(--line);border-radius:11px;padding:18px;box-shadow:var(--shadow);margin-bottom:12px;display:flex;align-items:center;justify-content:space-between;gap:16px}.startpanel h2{margin:0 0 3px;font-size:17px}.startpanel p{margin:0;color:var(--muted);font-size:12px}.primary{background:var(--blue);color:#fff;border:0;border-radius:7px;padding:10px 17px;font-weight:700;white-space:nowrap}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 222px;gap:12px;align-items:start}.questions{min-width:0}.palettebox{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px;box-shadow:var(--shadow);position:sticky;top:125px}.palettebox h3{margin:0 0 9px;font-size:13px}.palette{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}.pal.burned{background:#351308!important;color:#ff8b3d!important;border-color:#ff6a16!important;box-shadow:inset 0 0 0 1px rgba(255,106,22,.35)}.pal{height:31px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);font-size:11px;font-weight:650}.pal.answered{background:var(--greenbg);border-color:#80c8a5;color:var(--green)}.pal.review{background:var(--amberbg);border-color:#e5c477;color:var(--amber)}.pal.expired{background:#e3e7ec;border-color:#9aa5b1;color:#657180;text-decoration:line-through;cursor:not-allowed}.pal.viewed{background:var(--blue2);border-color:#7aaee8;color:var(--blue)}.legend{display:grid;grid-template-columns:1fr 1fr;gap:6px 8px;margin-top:10px;color:var(--muted);font-size:10px}.dot{display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:4px;background:#aab5c1}.dot.g{background:#39a879}.dot.a{background:#d9a43e}.dot.b{background:#428bd5}
+.qcard{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 15px;margin-bottom:11px;box-shadow:var(--shadow);scroll-margin-top:150px}.qtop{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px}.qnum{font-size:12px;font-weight:800;color:var(--blue)}.qmeta{display:flex;gap:6px;align-items:center;flex-wrap:wrap}.tag,.timebadge{font-size:10px;padding:3px 7px;border-radius:20px;background:var(--blue2);color:var(--blue);font-weight:650}.timebadge{background:var(--bg);color:var(--muted);font-variant-numeric:tabular-nums}.qactions{display:flex;gap:5px;flex-wrap:wrap}.mini{font-size:10px;padding:5px 8px;border:1px solid var(--line);background:var(--card);color:var(--muted);border-radius:6px}.mini.reviewbtn.active{background:var(--amberbg);color:var(--amber);border-color:#e5c477}.mini.solution{color:var(--blue);border-color:#9bbfe7}
+.question{font-size:15px;font-weight:730;line-height:1.42;margin:8px 0 4px}.bn{font-family:"Noto Sans Bengali","Nirmala UI","Vrinda",sans-serif;font-weight:500;color:var(--muted);font-size:13px;line-height:1.55;margin:0 0 10px}
+.options{display:grid;gap:7px}.option{display:flex;align-items:flex-start;gap:9px;width:100%;text-align:left;padding:9px 10px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:7px;line-height:1.4;font-size:13px}.option .letter{flex:0 0 22px;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;background:var(--bg);color:var(--muted);font-size:11px;font-weight:750}.option.selected{border-color:var(--blue);background:var(--blue2)}.option.selected .letter{background:var(--blue);color:#fff}.option:disabled{cursor:default;opacity:1}.option.correct{border-color:#3ba779;background:var(--greenbg)}.option.wrong{border-color:#d45b60;background:var(--redbg)}
+.solutionbox{display:none;margin-top:10px;padding:10px 12px;border-radius:7px;background:var(--blue2);border:1px solid #9bbfe7;font-size:12px}.solutionbox.show{display:block}.solutionbox strong{color:var(--blue)}
+.overlay{position:fixed;inset:0;background:#0a1726a8;display:none;align-items:center;justify-content:center;padding:18px;z-index:20}.overlay.show{display:flex}.modal{max-width:390px;width:100%;background:var(--card);color:var(--ink);padding:18px;border-radius:12px;box-shadow:0 15px 55px #0005}
+.auto-submit-modal .modal{animation:autoSubmitPop .55s cubic-bezier(.2,.9,.25,1.25) both;text-align:center;border:2px solid var(--blue)}
+.auto-submit-modal #modalTitle{font-size:22px;animation:autoSubmitPulse .8s ease-in-out infinite alternate}
+.auto-submit-modal #modalText{font-size:14px;margin-top:10px}
+@keyframes autoSubmitPop{0%{opacity:0;transform:translateY(22px) scale(.72)}70%{opacity:1;transform:translateY(-4px) scale(1.04)}100%{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes autoSubmitPulse{from{transform:scale(1)}to{transform:scale(1.045)}}
+.modal h3{margin:0 0 7px}.modal p{font-size:13px;color:var(--muted);margin:0 0 14px}.modalactions{display:flex;justify-content:flex-end;gap:8px}.secondary{background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:7px;padding:8px 13px}
+#results{display:none}#results .section{display:none}#results .section.open{display:block;scroll-margin-top:150px}.resulthead{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:17px;margin-bottom:12px}.score{font-size:34px;font-weight:850;color:var(--blue);line-height:1.15}.metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:13px}.metric{padding:9px;background:var(--bg);border-radius:7px}.metric b{display:block;font-size:16px}.metric span{font-size:10px;color:var(--muted)}
+.section{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;margin-bottom:11px}.section h3{font-size:14px;margin:0 0 10px}.section table{width:100%;border-collapse:collapse;font-size:12px}.section th,.section td{padding:7px 6px;border-bottom:1px solid var(--line);text-align:left}.section th{color:var(--muted);font-weight:650}.reviewrow{padding:10px 0;border-bottom:1px solid var(--line);font-size:12px}.reviewrow:last-child{border:0}.status{font-weight:750}.status.correct{color:var(--green)}.status.incorrect{color:var(--red)}.status.unanswered,.status.viewed{color:var(--amber)}
+footer{text-align:center;color:var(--muted);font-size:11px;padding:18px 10px}footer a{color:var(--blue);text-decoration:none}
+.actionrow{display:flex;gap:7px;flex-wrap:wrap}.hidden{display:none!important}.notebookitem{padding:9px 0;border-bottom:1px solid var(--line);font-size:12px}.retakeopt{display:block;width:100%;text-align:left;margin:6px 0;padding:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:6px}.feedback{margin-top:7px;font-weight:700}
+@media(max-width:700px){.palettebox{display:none;position:fixed;z-index:60;left:10px;right:10px;top:112px;max-height:65vh;overflow:auto;box-shadow:0 12px 35px #0005}.palettebox.palette-open{display:block}.palettebox{order:0}header{padding:11px 12px}.brand h1{font-size:15px}.layout{grid-template-columns:1fr}.palettebox{order:0}.palette{grid-template-columns:repeat(10,minmax(0,1fr));gap:4px}.pal{height:29px;font-size:10px}.legend{grid-template-columns:repeat(4,1fr)}.qcard{padding:12px}.question{font-size:14px}.toolbar{gap:6px}.timer{font-size:16px;min-width:70px}.stat{font-size:11px}.startpanel{align-items:flex-start;flex-direction:column}.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:390px){.toolbtn{height:32px;min-width:32px;padding:0 7px}.toolbtn.icon{width:32px}.submit{height:32px;padding:0 10px}.qactions{gap:4px}.mini{padding:5px 6px;font-size:9px}.palette{grid-template-columns:repeat(10,minmax(0,1fr));gap:3px}.pal{height:27px;font-size:9px}.brand h1{font-size:14px}}
+
+/* Extra clearance in fullscreen so the top header stays below the selfie-camera/notch area. */
+:fullscreen header { padding-top: calc(44px + env(safe-area-inset-top, 0px)); top:0; }
+:fullscreen main { scroll-padding-top: 18px; }
+
+.resultactions{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 12px;position:relative}
+.resultactions button{border:0;border-radius:8px;padding:11px 13px;font-weight:750;font-size:12px;cursor:pointer}
+.printbtn{background:#1769aa;color:#fff;box-shadow:0 2px 5px #1769aa40}
+.resulttoggle{background:var(--blue2);color:var(--blue);border:1px solid #8bb6e5!important}
+.resulttoggle.active{background:var(--blue);color:#fff}
+.restarttop{background:var(--green);color:#fff;margin-left:auto}
+@media(max-width:520px){.resultactions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.resultactions button{width:100%;padding:11px 7px}.restarttop{margin-left:0}}
+@media print{
+  *{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}
+  body{background:#fff!important;color:#172536!important}
+  header,.resultactions,footer,.overlay{display:none!important}
+  #results{display:block!important}
+  #results .section{display:block!important;break-inside:avoid}
+  .resulthead,.section{box-shadow:none!important;border:1px solid #cbd5df!important}
+  .resulthead{background:#eef4fb!important}
+  .metric{background:#edf2f7!important}
+  .score{color:#1769aa!important}
+  .status.correct{color:#168653!important}.status.incorrect{color:#c43b42!important}
+}
+
+
+.setupbackdrop{display:none;position:fixed;inset:0;z-index:100;background:#081525bd;backdrop-filter:blur(5px);padding:18px;align-items:center;justify-content:center}
+.setupbackdrop.show{display:flex}.setupcard{width:min(100%,430px);background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:18px;padding:23px;box-shadow:0 20px 70px #0005;animation:setupPop .18s ease-out}
+@keyframes setupPop{from{opacity:0;transform:translateY(10px) scale(.98)}to{opacity:1;transform:none}}
+.setup-kicker{font-size:10px;font-weight:850;letter-spacing:1.5px;color:var(--blue);margin-bottom:7px}.setupcard h2{font-size:22px;margin:0 0 5px}
+.setup-intro{font-size:13px;color:var(--muted);margin:0 0 19px}.setup-label{display:block;font-size:12px;font-weight:800;margin:14px 0 6px}
+.setup-select{width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:inherit;font-size:14px}
+.mode-options{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:13px 0 17px}.mode-option{min-width:0;text-align:left;padding:13px 12px;border:1.5px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);cursor:pointer;transition:border-color .15s,background .15s,transform .15s}.mode-option strong{display:block;font-size:13px;margin-bottom:5px}.mode-option span{display:block;font-size:11px;line-height:1.45;color:var(--muted)}.mode-option.active{border-color:var(--blue);background:var(--blue2);box-shadow:inset 0 0 0 1px var(--blue)}.mode-option:active{transform:scale(.985)}
+@media(max-width:360px){.mode-options{grid-template-columns:1fr}}
+.levelhint{font-size:11px;color:var(--muted);margin-top:6px;min-height:16px}.timepreview{display:flex;align-items:center;justify-content:space-between;background:var(--blue2);border-radius:11px;padding:12px 14px;margin-top:17px;color:var(--ink)}
+.timepreview span{font-size:12px;font-weight:700}.timepreview strong{font-size:22px;color:var(--blue);font-variant-numeric:tabular-nums}
+.setup-actions{display:flex;gap:9px;margin-top:17px}.setup-actions button{flex:1;border:0;border-radius:10px;padding:12px;font-weight:800}
+.setup-cancel{background:var(--bg);color:var(--ink);border:1px solid var(--line)!important}.setup-start{background:var(--blue);color:white}
+@media(max-width:420px){.setupcard{padding:19px}.setupcard h2{font-size:20px}}
+
+
+.level-confirm-backdrop{position:fixed;inset:0;background:rgba(8,14,30,.72);display:none;align-items:center;justify-content:center;padding:18px;z-index:1200;backdrop-filter:blur(5px)}
+.level-confirm-backdrop.show{display:flex}
+.level-confirm-card{width:min(100%,410px);background:var(--panel,#fff);color:var(--ink,#172033);border:1px solid var(--line,#dce2ed);border-radius:20px;padding:25px 22px 20px;box-shadow:0 24px 80px rgba(0,0,0,.3);text-align:center;animation:levelPop .2s ease-out}
+@keyframes levelPop{from{opacity:0;transform:translateY(10px) scale(.97)}to{opacity:1;transform:translateY(0) scale(1)}}
+.level-confirm-emoji{font-size:35px;margin-bottom:8px}
+.level-confirm-card h3{font-size:22px;line-height:1.25;margin:5px 0 10px}
+.level-confirm-card p{font-size:14px;line-height:1.55;color:var(--muted);margin:0 auto 20px;max-width:330px}
+.level-confirm-actions{display:flex;gap:10px}
+.level-confirm-actions button{flex:1;border:0;border-radius:11px;padding:12px 10px;font-weight:750;font-size:14px;cursor:pointer}
+.level-rethink{background:var(--blue2,#edf3ff);color:var(--ink)}
+.level-accept{background:var(--blue,#315efb);color:white}
+
+/* Lightweight burning-paper effect: fewer animated layers, no expensive filters */
+.burnbtn{color:#d64b12!important;border-color:#ff9a55!important;background:rgba(255,119,35,.09)!important}
+.qcard.burned-out{position:relative!important;isolation:isolate;overflow:hidden!important;border-color:#ef6b21!important;box-shadow:0 0 16px rgba(255,91,0,.22)!important}
+.qcard.burned-out>*:not(.burn-overlay){position:relative;z-index:1}
+.qcard.burned-out .question,.qcard.burned-out .bn{color:var(--ink)}
+.qcard.burned-out .option{opacity:.82}
+.burn-overlay{position:absolute;z-index:8;inset:0;overflow:hidden;pointer-events:none;background:linear-gradient(180deg,rgba(255,70,0,.025),rgba(255,102,0,.055) 55%,rgba(255,48,0,.15))}
+.burn-overlay .flame{position:absolute;bottom:var(--bottom);left:var(--x);font-size:var(--size);line-height:1;opacity:0;animation:paperFlame var(--duration) ease-in-out var(--delay) infinite;will-change:transform,opacity}
+.burn-overlay .ember{position:absolute;width:3px;height:3px;border-radius:50%;background:#ffd16b;box-shadow:0 0 5px 2px #ff6b00;left:var(--x);bottom:var(--bottom);opacity:0;animation:emberDrift var(--duration) linear var(--delay) infinite}
+.burn-overlay .heat{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 100%,rgba(255,111,0,.13),transparent 62%);animation:heatPulse 1.2s ease-in-out infinite alternate}
+.burn-overlay.paused .flame,.burn-overlay.paused .ember,.burn-overlay.paused .heat{animation-play-state:paused}
+@keyframes paperFlame{0%{transform:translate3d(0,20px,0) rotate(-10deg) scale(.7);opacity:0}12%{opacity:.92}45%{transform:translate3d(8px,-25px,0) rotate(7deg) scale(1);opacity:.9}100%{transform:translate3d(-7px,-100px,0) rotate(-8deg) scale(.72);opacity:0}}
+@keyframes emberDrift{0%{transform:translate(0,0);opacity:0}20%{opacity:.8}100%{transform:translate(12px,-110px);opacity:0}}
+@keyframes heatPulse{from{opacity:.25}to{opacity:.75}}
+@media(prefers-reduced-motion:reduce){.burn-overlay .flame,.burn-overlay .ember,.burn-overlay .heat{animation:none}.burn-overlay .flame{opacity:.7}}
+@media print{.burn-overlay{display:none!important}.qcard.burned-out{box-shadow:none!important}}
+.live-language-wrap{display:flex;align-items:center;gap:5px;color:#dce7f3;font-size:11px;white-space:nowrap}
+.live-language-wrap select{height:34px;max-width:112px;padding:0 7px;border:1px solid #ffffff55;border-radius:7px;background:#ffffff16;color:#fff;font-size:12px;font-weight:700}
+.live-language-wrap select option{color:#172033;background:#fff}
+@media(max-width:480px){.live-language-wrap span{display:none}.live-language-wrap select{max-width:94px;font-size:11px;padding:0 4px}}
+
+/* FIX: question palette remains available from the sticky header at every scroll position */
+@media(max-width:700px){
+  #examLayout .palettebox{
+    display:none;
+    position:fixed !important;
+    top:calc(env(safe-area-inset-top, 0px) + 112px) !important;
+    left:10px !important;
+    right:10px !important;
+    bottom:auto !important;
+    z-index:1000 !important;
+    max-height:calc(100dvh - 135px) !important;
+    overflow-y:auto !important;
+    overscroll-behavior:contain;
+    background:var(--card) !important;
+    border:1px solid var(--line);
+    border-radius:12px;
+    box-shadow:0 12px 35px #0007;
+    order:0 !important;
+  }
+  #examLayout .palettebox.palette-open{display:block !important}
+}
+@media(min-width:701px){
+  #examLayout .palettebox.palette-open{
+    position:fixed !important;
+    top:100px !important;
+    right:max(14px,calc((100% - 1080px)/2)) !important;
+    z-index:1000 !important;
+    max-height:calc(100vh - 120px);
+    overflow-y:auto;
+    width:260px;
+  }
+}
+#paletteToggle[aria-expanded="true"]{background:#ffffff35;border-color:#ffffffaa}
+
+
+/* One-question-at-a-time fast exam mode */
+#questions .qcard{display:none;min-height:calc(100dvh - 230px)}
+#questions .qcard.active-question{display:block}
+.question-nav{position:sticky;bottom:0;z-index:25;display:flex;gap:10px;align-items:center;justify-content:space-between;padding:10px 0 calc(10px + env(safe-area-inset-bottom,0px));background:linear-gradient(180deg,transparent,var(--bg) 18%)}
+.question-nav button{min-height:48px;border:0;border-radius:11px;padding:0 18px;font-weight:800;font-size:14px}
+.question-nav .prev-question{background:var(--card);color:var(--ink);border:1px solid var(--line)}
+.question-nav .next-question{flex:1;background:#9aa8b7;color:white;opacity:.55}
+.question-nav .next-question.ready{background:linear-gradient(100deg,#0878df,#25a5ff);opacity:1;box-shadow:0 0 0 2px #58b7ff55,0 0 18px #168cffb8;animation:nextGlow 1.15s ease-in-out infinite alternate}
+.question-nav button:disabled{opacity:.35;box-shadow:none;animation:none}
+@keyframes nextGlow{from{box-shadow:0 0 0 1px #58b7ff55,0 0 8px #168cff80}to{box-shadow:0 0 0 3px #58b7ff66,0 0 22px #168cffdd}}
+.option.feedback-correct{border-color:#168653;background:var(--greenbg);box-shadow:inset 0 0 0 1px #16865355}
+.option.feedback-wrong{border-color:#c43b42;background:var(--redbg);box-shadow:inset 0 0 0 1px #c43b4255}
+#liveScore{font-variant-numeric:tabular-nums;background:#ffffff18;border:1px solid #ffffff35;border-radius:7px;padding:5px 8px}
+@media(max-width:700px){#questions .qcard{min-height:calc(100dvh - 205px);padding-bottom:18px}.question-nav{position:fixed;left:0;right:0;bottom:0;padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));background:var(--card);border-top:1px solid var(--line);box-shadow:0 -5px 18px #14243b18}.question-nav button{min-height:50px}main{padding-bottom:85px}}
+
+</style>
+</head>
+<body>
+<header>
+ <div class="headline"><div class="brand"><h1>WBPSC CLERKSHIP – 200 IMPORTANT QUESTIONS</h1><p>General Studies • Arithmetic • English • 100 Questions</p></div></div>
+ <div class="toolbar">
+ <div class="timer" id="timer">00:30</div><span class="stat" id="timerLabel" style="font-weight:700">Total time remaining</span><span class="stat" id="liveScore" style="font-weight:800;white-space:nowrap">Score: 0</span><span class="stat" id="count">0 / 10 answered</span><div class="progress"><span id="progress"></span></div>
+ <label class="live-language-wrap hidden" id="liveLanguageWrap" title="Change question language while solving">
+  <span>Language</span>
+  <select id="liveLanguageSelect" aria-label="Question language">
+   <option value="english">English</option>
+   <option value="bilingual" selected>English + বাংলা (Bilingual)</option>
+   <option value="bengali">বাংলা (Bengali)</option>
+  </select>
+ </label>
+ <button class="toolbtn" id="paletteToggle" title="Open question palette" aria-label="Open question palette">☷</button>
+  <button class="toolbtn" id="darkBtn" aria-label="Toggle dark mode" title="Dark mode">◐</button>
+ <button class="toolbtn icon" id="fullBtn" aria-label="Toggle full screen" title="Full screen">⛶</button>
+ <button class="toolbtn icon" id="soundBtn" aria-label="Toggle sound" title="Sound on">🔊</button>
+ <button class="submit hidden" id="submitBtn" type="button">Submit</button>
+ </div>
+</header>
+<main>
+ <section class="startpanel" id="startPanel"><div><h2>WBPSC Clerkship Practice Test</h2><p>200 questions • +1 correct • −0.25 incorrect • 0 unanswered.</p></div><div class="actionrow"><button class="primary" id="startBtn">Start Exam</button><button class="secondary" id="startNewBtn" type="button">Start New Test</button></div></section>
+ <div class="setupbackdrop" id="setupModal" aria-hidden="true">
+  <div class="setupcard" role="dialog" aria-modal="true" aria-labelledby="setupTitle">
+   <div class="setup-kicker">TEST SETUP / পরীক্ষার প্রস্তুতি</div>
+   <h2 id="setupTitle">Choose your practice mode</h2>
+   <p class="setup-intro">Choose a timed stage or practise without a time limit.</p>
+   <div class="mode-options" role="group" aria-label="Choose practice mode">
+    <button type="button" class="mode-option active" id="timedModeBtn" aria-pressed="true">
+     <strong>⏱️ 30 Seconds / Question</strong>
+     <span>Each question has a 30-second countdown and advances automatically.</span>
+    </button>
+    <button type="button" class="mode-option" id="untimedModeBtn" aria-pressed="false">
+     <strong>⏱️ 1 Minute / Question</strong>
+     <span>Each question has a 60-second countdown and advances automatically.</span>
+    </button>
+    <button type="button" class="mode-option" id="unlimitedModeBtn" aria-pressed="false">
+     <strong>♾️ Unlimited Practice Mode</strong>
+     <span>No countdown and no time limit. Solve every question at your own pace.</span>
+    </button>
+   </div>
+   <label class="setup-label" id="setupLanguageLabel" for="languageSelect">Choose your language</label>
+   <label class="setup-label" for="levelSelect" style="display:none">Difficulty level</label>
+   <select id="levelSelect" class="setup-select" style="display:none">
+    <option value="noob">Easy — Beginner</option><option value="medium" selected>Medium — Intermediate</option>
+    <option value="pro">Hard — Expert</option><option value="superhuman">Extreme — Superhuman</option>
+   </select><div class="levelhint" id="levelHint" style="display:none">Balanced challenge with a comfortable time limit.</div>
+   <select id="languageSelect" class="setup-select">
+    <option value="english">English</option>
+   <option value="bengali">বাংলা (Bengali)</option>
+   <option value="bilingual" selected>English + বাংলা (Bilingual)</option>
+   </select>
+   <div class="timepreview" id="timepreviewWrap"><span>Time limit <small id="timePerQuestion" style="display:block;font-weight:500;color:var(--muted)">30 seconds per question</small></span><strong id="timePreview">30 sec</strong></div>
+   <div class="setup-actions"><button class="setup-cancel" id="setupCancel">Cancel</button><button class="setup-start" id="setupStart">Begin Exam</button></div>
+  </div>
+ </div>
+ <div class="level-confirm-backdrop" id="levelConfirmModal" aria-hidden="true">
+  <div class="level-confirm-card" role="dialog" aria-modal="true" aria-labelledby="levelConfirmTitle">
+   <div class="level-confirm-emoji" id="levelConfirmEmoji">😏</div>
+   <h3 id="levelConfirmTitle">Feeling brave?</h3>
+   <p id="levelConfirmMessage"></p>
+   <div class="level-confirm-actions">
+    <button type="button" class="level-rethink" id="levelRethink">Let me reconsider</button>
+    <button type="button" class="level-accept" id="levelAccept">Bring it on!</button>
+   </div>
+  </div>
+ </div>
+ <div class="layout hidden" id="examLayout">
+ <section class="questions" id="questions"></section>
+ <aside class="palettebox"><h3>Question Palette</h3><div class="palette" id="palette"></div><div class="legend"><span><i class="dot g"></i>Answered</span><span><i class="dot a"></i>Review</span><span><i class="dot b"></i>Solution viewed</span><span><i class="dot"></i>Unanswered</span></div></aside>
+ </div>
+ <section id="results">
+ <div class="resultactions" id="resultActions">
+  <button class="printbtn" id="printResultBtn" onclick="window.print()">🖨 Print Result</button>
+  <button class="resulttoggle" data-toggle="topicStatsSection">Topic Analysis</button>
+  <button class="resulttoggle" data-toggle="timeStatsSection">Question Time Analysis</button>
+  <button class="resulttoggle" data-toggle="answerReviewSection">Answer Review</button>
+  <button class="resulttoggle" data-toggle="notebookSection">Mistake Notebook</button>
+  <button class="restarttop" id="restartBtn">Restart Test</button>
+ </div>
+ <div class="resulthead"><div style="font-size:12px;color:var(--muted);font-weight:700">YOUR RESULT</div><div class="score" id="score">0 / 60</div><div id="resultline" style="color:var(--muted);font-size:12px"></div><div class="metrics" id="metrics"></div></div>
+ <div class="section" id="topicStatsSection"><h3>Topic-wise analysis</h3><div id="topicStats"></div></div>
+ <div class="section" id="timeStatsSection"><h3>Question-wise time analysis <small style="font-weight:400;color:var(--muted)">(based on the most visible question)</small></h3><div id="timeStats"></div></div>
+ <div class="section" id="answerReviewSection"><h3>Answer review</h3><div id="answerReview"></div></div>
+ <div class="section" id="notebookSection"><h3>Mistake Notebook</h3><p style="font-size:11px;color:var(--muted)">Incorrectly answered questions are saved on this browser/device only.</p><div class="actionrow"><button class="primary" id="retakeBtn">Retake incorrect questions</button><button class="secondary" id="clearNotebook">Clear notebook</button></div><div id="notebookList"></div><div id="retakeArea"></div></div>
+ </section>
+</main>
+<div class="overlay" id="modal"><div class="modal"><h3 id="modalTitle">Confirm</h3><p id="modalText"></p><div class="modalactions"><button class="secondary" id="cancelModal">Cancel</button><button class="primary" id="confirmModal">Confirm</button></div></div></div>
+<footer><a href="https://t.me/tanmoyadd44" target="_blank" rel="noopener">Give feedback on Telegram: @tanmoyadd44</a></footer>
+<script>
+
+"use strict";
+const TEST_KEY="wbpsc-clerkship|set2-100q-stage-30-60-v1";
+const questions=[
+  {
+    "topic": "History",
+    "sub": "Ancient India",
+    "q": "Who founded the Mauryan Empire?",
+    "bn": "মৌর্য সাম্রাজ্যের প্রতিষ্ঠাতা কে ছিলেন?",
+    "o": [
+      "Ashoka|||অশোক",
+      "Bindusara|||বিন্দুসার",
+      "Chandragupta Maurya|||চন্দ্রগুপ্ত মৌর্য",
+      "Pushyamitra Shunga|||পুষ্যমিত্র শুঙ্গ"
+    ],
+    "a": 2,
+    "e": "Chandragupta Maurya founded the Mauryan Empire around 322 BCE.",
+    "eBn": "চন্দ্রগুপ্ত মৌর্য আনুমানিক ৩২২ খ্রিস্টপূর্বাব্দে মৌর্য সাম্রাজ্য প্রতিষ্ঠা করেন।"
+  },
+  {
+    "topic": "History",
+    "sub": "Ancient India",
+    "q": "Who was the author of the Arthashastra?",
+    "bn": "অর্থশাস্ত্রের রচয়িতা কে?",
+    "o": [
+      "Kalidasa|||কালিদাস",
+      "Kautilya|||কৌটিল্য",
+      "Banabhatta|||বাণভট্ট",
+      "Panini|||পাণিনি"
+    ],
+    "a": 1,
+    "e": "The Arthashastra is traditionally attributed to Kautilya (Chanakya).",
+    "eBn": "অর্থশাস্ত্র ঐতিহ্যগতভাবে কৌটিল্য বা চাণক্যের রচনা বলে বিবেচিত।"
+  },
+  {
+    "topic": "History",
+    "sub": "Ancient India",
+    "q": "Which Mauryan ruler expressed remorse over the suffering caused by the Kalinga War in his inscriptions?",
+    "bn": "কলিঙ্গ যুদ্ধের ফলে সৃষ্ট দুর্দশার জন্য কোন মৌর্য শাসক তাঁর শিলালিপিতে অনুশোচনা প্রকাশ করেছিলেন?",
+    "o": [
+      "Chandragupta I|||প্রথম চন্দ্রগুপ্ত",
+      "Ashoka|||অশোক",
+      "Harsha|||হর্ষ",
+      "Kanishka|||কনিষ্ক"
+    ],
+    "a": 1,
+    "e": "Major Rock Edict XIII records Ashoka’s remorse over the suffering caused by the conquest of Kalinga and his turn towards Dhamma. The exact chronology of his personal conversion to Buddhism is debated.",
+    "eBn": "প্রধান শিলালিপি XIII-তে কলিঙ্গ বিজয়ের ফলে সৃষ্ট দুর্দশার জন্য অশোকের অনুশোচনা এবং ধম্মের প্রতি তাঁর ঝোঁকের কথা রয়েছে। তাঁর ব্যক্তিগতভাবে বৌদ্ধধর্ম গ্রহণের সঠিক সময় নিয়ে ঐতিহাসিকদের মধ্যে মতভেদ রয়েছে।"
+  },
+  {
+    "topic": "History",
+    "sub": "Ancient India",
+    "q": "The Fourth Buddhist Council is traditionally associated with which ruler?",
+    "bn": "চতুর্থ বৌদ্ধ সম্মেলন ঐতিহ্যগতভাবে কোন শাসকের সঙ্গে যুক্ত?",
+    "o": [
+      "Ashoka|||অশোক",
+      "Ajatashatru|||অজাতশত্রু",
+      "Kanishka|||কনিষ্ক",
+      "Bimbisara|||বিম্বিসার"
+    ],
+    "a": 2,
+    "e": "The Fourth Buddhist Council is traditionally linked with Kushan ruler Kanishka.",
+    "eBn": "চতুর্থ বৌদ্ধ সম্মেলন ঐতিহ্যগতভাবে কুষাণ শাসক কনিষ্কের সঙ্গে যুক্ত।"
+  },
+  {
+    "topic": "History",
+    "sub": "Ancient India",
+    "q": "Who composed the Allahabad Pillar inscription of Samudragupta?",
+    "bn": "সমুদ্রগুপ্তের এলাহাবাদ স্তম্ভলিপি কে রচনা করেন?",
+    "o": [
+      "Harishena|||হরিষেণ",
+      "Kalidasa|||কালিদাস",
+      "Banabhatta|||বাণভট্ট",
+      "Ravikirti|||রবিকীর্তি"
+    ],
+    "a": 0,
+    "e": "The court poet Harishena composed the Prayaga Prashasti.",
+    "eBn": "রাজকবি হরিষেণ প্রয়াগ প্রশস্তি রচনা করেন।"
+  },
+  {
+    "topic": "History",
+    "sub": "Ancient India",
+    "q": "Which Gupta ruler is known as the “Napoleon of India”?",
+    "bn": "কোন গুপ্ত শাসক “ভারতের নেপোলিয়ন” নামে পরিচিত?",
+    "o": [
+      "Chandragupta I|||প্রথম চন্দ্রগুপ্ত",
+      "Samudragupta|||সমুদ্রগুপ্ত",
+      "Skandagupta|||স্কন্দগুপ্ত",
+      "Kumaragupta|||কুমারগুপ্ত"
+    ],
+    "a": 1,
+    "e": "Historian V. A. Smith used this title for Samudragupta.",
+    "eBn": "ঐতিহাসিক ভি. এ. স্মিথ সমুদ্রগুপ্তের জন্য এই উপাধি ব্যবহার করেন।"
+  },
+  {
+    "topic": "History",
+    "sub": "Ancient India",
+    "q": "Which ruler built the Sanchi Stupa in its original form?",
+    "bn": "সাঁচি স্তূপের মূল কাঠামো কোন শাসক নির্মাণ করান?",
+    "o": [
+      "Ashoka|||অশোক",
+      "Chandragupta Maurya|||চন্দ্রগুপ্ত মৌর্য",
+      "Harsha|||হর্ষ",
+      "Kanishka|||কনিষ্ক"
+    ],
+    "a": 0,
+    "e": "Emperor Ashoka commissioned the original stupa at Sanchi.",
+    "eBn": "সম্রাট অশোক সাঁচিতে মূল স্তূপটি নির্মাণ করান।"
+  },
+  {
+    "topic": "History",
+    "sub": "Modern India",
+    "q": "Who led the Bardoli Satyagraha of 1928?",
+    "bn": "১৯২৮ সালের বারদোলি সত্যাগ্রহের নেতৃত্ব কে দেন?",
+    "o": [
+      "Mahatma Gandhi|||মহাত্মা গান্ধী",
+      "Vallabhbhai Patel|||বল্লভভাই প্যাটেল",
+      "Rajendra Prasad|||রাজেন্দ্র প্রসাদ",
+      "C. R. Das|||চিত্তরঞ্জন দাশ"
+    ],
+    "a": 1,
+    "e": "Vallabhbhai Patel led the Bardoli Satyagraha.",
+    "eBn": "বল্লভভাই প্যাটেল বারদোলি সত্যাগ্রহের নেতৃত্ব দেন।"
+  },
+  {
+    "topic": "History",
+    "sub": "Medieval India",
+    "q": "Who built the city of Fatehpur Sikri?",
+    "bn": "ফতেপুর সিক্রি নগরী কে নির্মাণ করেন?",
+    "o": [
+      "Babur|||বাবর",
+      "Humayun|||হুমায়ুন",
+      "Akbar|||আকবর",
+      "Shah Jahan|||শাহজাহান"
+    ],
+    "a": 2,
+    "e": "Akbar developed Fatehpur Sikri as an imperial capital.",
+    "eBn": "আকবর ফতেপুর সিক্রিকে সাম্রাজ্যের রাজধানী হিসেবে গড়ে তোলেন।"
+  },
+  {
+    "topic": "History",
+    "sub": "Modern India",
+    "q": "The Permanent Settlement was introduced in 1793 by whom?",
+    "bn": "১৭৯৩ সালে চিরস্থায়ী বন্দোবস্ত কে প্রবর্তন করেন?",
+    "o": [
+      "Warren Hastings|||ওয়ারেন হেস্টিংস",
+      "Lord Cornwallis|||লর্ড কর্নওয়ালিস",
+      "Lord Wellesley|||লর্ড ওয়েলেসলি",
+      "Lord Dalhousie|||লর্ড ডালহৌসি"
+    ],
+    "a": 1,
+    "e": "Lord Cornwallis introduced the Permanent Settlement in Bengal in 1793.",
+    "eBn": "লর্ড কর্নওয়ালিস ১৭৯৩ সালে বাংলায় চিরস্থায়ী বন্দোবস্ত চালু করেন।"
+  },
+  {
+    "topic": "History",
+    "sub": "Modern India",
+    "q": "Who founded the Indian National Congress in 1885 with other leaders?",
+    "bn": "অন্যান্য নেতার সঙ্গে ১৮৮৫ সালে ভারতীয় জাতীয় কংগ্রেস প্রতিষ্ঠায় কে উদ্যোগী হন?",
+    "o": [
+      "A. O. Hume|||এ. ও. হিউম",
+      "Dadabhai Naoroji|||দাদাভাই নওরোজি",
+      "Bal Gangadhar Tilak|||বাল গঙ্গাধর তিলক",
+      "Gopal Krishna Gokhale|||গোপালকৃষ্ণ গোখলে"
+    ],
+    "a": 0,
+    "e": "A. O. Hume played a leading role in founding the Congress in 1885.",
+    "eBn": "১৮৮৫ সালে কংগ্রেস প্রতিষ্ঠায় এ. ও. হিউম গুরুত্বপূর্ণ ভূমিকা নেন।"
+  },
+  {
+    "topic": "History",
+    "sub": "Modern India",
+    "q": "The Swadeshi Movement began in response to which event?",
+    "bn": "কোন ঘটনার প্রতিবাদে স্বদেশি আন্দোলন শুরু হয়?",
+    "o": [
+      "Rowlatt Act|||রাওলাট আইন",
+      "Partition of Bengal, 1905|||১৯০৫ সালের বঙ্গভঙ্গ",
+      "Jallianwala Bagh massacre|||জালিয়ানওয়ালাবাগ হত্যাকাণ্ড",
+      "Simon Commission|||সাইমন কমিশন"
+    ],
+    "a": 1,
+    "e": "The Swadeshi Movement arose in opposition to the 1905 Partition of Bengal.",
+    "eBn": "১৯০৫ সালের বঙ্গভঙ্গের প্রতিবাদে স্বদেশি আন্দোলন গড়ে ওঠে।"
+  },
+  {
+    "topic": "Geography",
+    "sub": "Indian Geography",
+    "q": "Which is the longest river flowing entirely within India?",
+    "bn": "সম্পূর্ণভাবে ভারতের মধ্যে প্রবাহিত দীর্ঘতম নদী কোনটি?",
+    "o": [
+      "Ganga|||গঙ্গা",
+      "Godavari|||গোদাবরী",
+      "Narmada|||নর্মদা",
+      "Krishna|||কৃষ্ণা"
+    ],
+    "a": 1,
+    "e": "The Godavari is the longest river flowing entirely within India.",
+    "eBn": "গোদাবরী সম্পূর্ণভাবে ভারতের মধ্যে প্রবাহিত দীর্ঘতম নদী।"
+  },
+  {
+    "topic": "Geography",
+    "sub": "Indian Geography",
+    "q": "Which lake is the largest brackish-water lagoon in India?",
+    "bn": "ভারতের বৃহত্তম লবণাক্ত-মিঠা জলের উপহ্রদ কোনটি?",
+    "o": [
+      "Wular Lake|||উলার হ্রদ",
+      "Chilika Lake|||চিলিকা হ্রদ",
+      "Sambhar Lake|||সম্বর হ্রদ",
+      "Loktak Lake|||লোকটাক হ্রদ"
+    ],
+    "a": 1,
+    "e": "Chilika Lake in Odisha is India’s largest brackish-water lagoon.",
+    "eBn": "ওড়িশার চিলিকা হ্রদ ভারতের বৃহত্তম লবণাক্ত-মিঠা জলের উপহ্রদ।"
+  },
+  {
+    "topic": "Geography",
+    "sub": "Indian Geography",
+    "q": "The Western Ghats and Eastern Ghats meet at which hills?",
+    "bn": "পশ্চিমঘাট ও পূর্বঘাট কোন পাহাড়ে মিলিত হয়েছে?",
+    "o": [
+      "Aravalli Hills|||আরাবল্লী পাহাড়",
+      "Nilgiri Hills|||নীলগিরি পাহাড়",
+      "Satpura Hills|||সাতপুরা পাহাড়",
+      "Vindhya Range|||বিন্ধ্য পর্বতমালা"
+    ],
+    "a": 1,
+    "e": "The two ranges meet in the Nilgiri Hills.",
+    "eBn": "দুই পর্বতশ্রেণি নীলগিরি পাহাড়ে মিলিত হয়েছে।"
+  },
+  {
+    "topic": "Geography",
+    "sub": "Indian Geography",
+    "q": "Which Indian state has the largest area?",
+    "bn": "আয়তনে ভারতের বৃহত্তম রাজ্য কোনটি?",
+    "o": [
+      "Madhya Pradesh|||মধ্যপ্রদেশ",
+      "Maharashtra|||মহারাষ্ট্র",
+      "Rajasthan|||রাজস্থান",
+      "Uttar Pradesh|||উত্তরপ্রদেশ"
+    ],
+    "a": 2,
+    "e": "Rajasthan is the largest Indian state by area.",
+    "eBn": "আয়তনের বিচারে রাজস্থান ভারতের বৃহত্তম রাজ্য।"
+  },
+  {
+    "topic": "Geography",
+    "sub": "Indian Geography",
+    "q": "Which river is known as the “Sorrow of Bihar”?",
+    "bn": "কোন নদী “বিহারের দুঃখ” নামে পরিচিত?",
+    "o": [
+      "Gandak|||গণ্ডক",
+      "Kosi|||কোসি",
+      "Son|||সোন",
+      "Damodar|||দামোদর"
+    ],
+    "a": 1,
+    "e": "The Kosi is called the Sorrow of Bihar because of frequent floods.",
+    "eBn": "বারবার বন্যার কারণে কোসি নদীকে বিহারের দুঃখ বলা হয়।"
+  },
+  {
+    "topic": "Geography",
+    "sub": "Indian Geography",
+    "q": "Which state is the leading producer of tea in India?",
+    "bn": "ভারতে চা উৎপাদনে কোন রাজ্য শীর্ষস্থানীয়?",
+    "o": [
+      "Kerala|||কেরল",
+      "Assam|||অসম",
+      "Punjab|||পাঞ্জাব",
+      "Gujarat|||গুজরাট"
+    ],
+    "a": 1,
+    "e": "Assam is India’s leading tea-producing state.",
+    "eBn": "অসম ভারতের প্রধান চা উৎপাদনকারী রাজ্য।"
+  },
+  {
+    "topic": "Geography",
+    "sub": "World Geography",
+    "q": "Which is the largest hot desert in the world?",
+    "bn": "বিশ্বের বৃহত্তম উষ্ণ মরুভূমি কোনটি?",
+    "o": [
+      "Gobi|||গোবি",
+      "Sahara|||সাহারা",
+      "Kalahari|||কালাহারি",
+      "Thar|||থর"
+    ],
+    "a": 1,
+    "e": "The Sahara is the world’s largest hot desert.",
+    "eBn": "সাহারা বিশ্বের বৃহত্তম উষ্ণ মরুভূমি।"
+  },
+  {
+    "topic": "Geography",
+    "sub": "World Geography",
+    "q": "The Prime Meridian passes through which place?",
+    "bn": "মূল মধ্যরেখা কোন স্থানের মধ্য দিয়ে গেছে?",
+    "o": [
+      "Paris|||প্যারিস",
+      "Greenwich|||গ্রিনিচ",
+      "Rome|||রোম",
+      "New York|||নিউ ইয়র্ক"
+    ],
+    "a": 1,
+    "e": "The Prime Meridian passes through Greenwich, London.",
+    "eBn": "মূল মধ্যরেখা লন্ডনের গ্রিনিচের মধ্য দিয়ে গেছে।"
+  },
+  {
+    "topic": "Geography",
+    "sub": "West Bengal GK",
+    "q": "Which river forms a major part of the western boundary of Kolkata?",
+    "bn": "কলকাতার পশ্চিম সীমানার বড় অংশ দিয়ে কোন নদী প্রবাহিত?",
+    "o": [
+      "Damodar|||দামোদর",
+      "Hooghly|||হুগলি",
+      "Teesta|||তিস্তা",
+      "Mayurakshi|||ময়ূরাক্ষী"
+    ],
+    "a": 1,
+    "e": "The Hooghly River flows along the western side of Kolkata.",
+    "eBn": "হুগলি নদী কলকাতার পশ্চিম দিক দিয়ে প্রবাহিত হয়েছে।"
+  },
+  {
+    "topic": "Geography",
+    "sub": "West Bengal GK",
+    "q": "The Farakka Barrage is built across which river?",
+    "bn": "ফারাক্কা ব্যারাজ কোন নদীর উপর নির্মিত?",
+    "o": [
+      "Teesta|||তিস্তা",
+      "Ganga|||গঙ্গা",
+      "Damodar|||দামোদর",
+      "Mahananda|||মহানন্দা"
+    ],
+    "a": 1,
+    "e": "The Farakka Barrage is built across the Ganga in Murshidabad district.",
+    "eBn": "মুর্শিদাবাদ জেলায় গঙ্গার উপর ফারাক্কা ব্যারাজ নির্মিত হয়েছে।"
+  },
+  {
+    "topic": "Geography",
+    "sub": "West Bengal GK",
+    "q": "Which district is famous for the terracotta temples of Bishnupur?",
+    "bn": "বিষ্ণুপুরের টেরাকোটা মন্দিরের জন্য কোন জেলা বিখ্যাত?",
+    "o": [
+      "Purulia|||পুরুলিয়া",
+      "Bankura|||বাঁকুড়া",
+      "Birbhum|||বীরভূম",
+      "Paschim Medinipur|||পশ্চিম মেদিনীপুর"
+    ],
+    "a": 1,
+    "e": "Bishnupur is in Bankura district.",
+    "eBn": "বিষ্ণুপুর বাঁকুড়া জেলায় অবস্থিত।"
+  },
+  {
+    "topic": "Geography",
+    "sub": "West Bengal GK",
+    "q": "Which river flows through Sikkim and North Bengal?",
+    "bn": "সিকিম ও উত্তরবঙ্গের মধ্য দিয়ে কোন নদী প্রবাহিত হয়েছে?",
+    "o": [
+      "Teesta|||তিস্তা",
+      "Hooghly|||হুগলি",
+      "Rupnarayan|||রূপনারায়ণ",
+      "Ajay|||অজয়"
+    ],
+    "a": 0,
+    "e": "The Teesta flows through Sikkim and then enters West Bengal, where it is an important river of North Bengal.",
+    "eBn": "তিস্তা সিকিমের মধ্য দিয়ে প্রবাহিত হয়ে পশ্চিমবঙ্গে প্রবেশ করেছে এবং উত্তরবঙ্গের একটি গুরুত্বপূর্ণ নদী।"
+  },
+  {
+    "topic": "Polity",
+    "sub": "Constitution",
+    "q": "Which part of the Indian Constitution contains the Directive Principles of State Policy?",
+    "bn": "ভারতীয় সংবিধানের কোন অংশে রাষ্ট্র পরিচালনার নির্দেশমূলক নীতিগুলি রয়েছে?",
+    "o": [
+      "Part II|||দ্বিতীয় ভাগ",
+      "Part III|||তৃতীয় ভাগ",
+      "Part IV|||চতুর্থ ভাগ",
+      "Part IVA|||চতুর্থ-ক ভাগ"
+    ],
+    "a": 2,
+    "e": "The Directive Principles are contained in Part IV of the Constitution.",
+    "eBn": "সংবিধানের চতুর্থ ভাগে রাষ্ট্র পরিচালনার নির্দেশমূলক নীতিগুলি রয়েছে।"
+  },
+  {
+    "topic": "Polity",
+    "sub": "Constitution",
+    "q": "Who was the chairman of the Drafting Committee of the Constituent Assembly?",
+    "bn": "গণপরিষদের খসড়া কমিটির সভাপতি কে ছিলেন?",
+    "o": [
+      "Rajendra Prasad|||রাজেন্দ্র প্রসাদ",
+      "B. R. Ambedkar|||বি. আর. আম্বেদকর",
+      "Jawaharlal Nehru|||জওহরলাল নেহরু",
+      "Sardar Patel|||সর্দার প্যাটেল"
+    ],
+    "a": 1,
+    "e": "Dr. B. R. Ambedkar chaired the Drafting Committee.",
+    "eBn": "ড. বি. আর. আম্বেদকর খসড়া কমিটির সভাপতিত্ব করেন।"
+  },
+  {
+    "topic": "Polity",
+    "sub": "Constitution",
+    "q": "Which Article guarantees equality before the law?",
+    "bn": "কোন অনুচ্ছেদ আইনের দৃষ্টিতে সমতার নিশ্চয়তা দেয়?",
+    "o": [
+      "Article 14|||অনুচ্ছেদ ১৪",
+      "Article 19|||অনুচ্ছেদ ১৯",
+      "Article 21|||অনুচ্ছেদ ২১",
+      "Article 32|||অনুচ্ছেদ ৩২"
+    ],
+    "a": 0,
+    "e": "Article 14 provides equality before law and equal protection of laws.",
+    "eBn": "অনুচ্ছেদ ১৪ আইনের দৃষ্টিতে সমতা ও আইনের সমান সুরক্ষা দেয়।"
+  },
+  {
+    "topic": "Polity",
+    "sub": "Constitution",
+    "q": "Fundamental Duties were added by which amendment?",
+    "bn": "কোন সংশোধনীর মাধ্যমে মৌলিক কর্তব্য যুক্ত হয়?",
+    "o": [
+      "42nd Amendment|||৪২তম সংশোধনী",
+      "44th Amendment|||৪৪তম সংশোধনী",
+      "52nd Amendment|||৫২তম সংশোধনী",
+      "61st Amendment|||৬১তম সংশোধনী"
+    ],
+    "a": 0,
+    "e": "The 42nd Constitutional Amendment Act, 1976 added Fundamental Duties.",
+    "eBn": "১৯৭৬ সালের ৪২তম সংবিধান সংশোধনী আইনে মৌলিক কর্তব্য যুক্ত হয়।"
+  },
+  {
+    "topic": "Polity",
+    "sub": "Parliament",
+    "q": "A Money Bill can be introduced only in which House?",
+    "bn": "অর্থ বিল কেবল কোন কক্ষে উত্থাপন করা যায়?",
+    "o": [
+      "Rajya Sabha|||রাজ্যসভা",
+      "Lok Sabha|||লোকসভা",
+      "Either House|||যেকোনো কক্ষ",
+      "Joint sitting|||যৌথ অধিবেশন"
+    ],
+    "a": 1,
+    "e": "A Money Bill can be introduced only in the Lok Sabha.",
+    "eBn": "অর্থ বিল কেবল লোকসভায় উত্থাপন করা যায়।"
+  },
+  {
+    "topic": "Polity",
+    "sub": "Parliament",
+    "q": "Who presides over a joint sitting of Parliament?",
+    "bn": "সংসদের যৌথ অধিবেশনে কে সভাপতিত্ব করেন?",
+    "o": [
+      "President|||রাষ্ট্রপতি",
+      "Vice-President|||উপরাষ্ট্রপতি",
+      "Speaker of Lok Sabha|||লোকসভার স্পিকার",
+      "Chief Justice|||প্রধান বিচারপতি"
+    ],
+    "a": 2,
+    "e": "The Speaker of the Lok Sabha normally presides over a joint sitting.",
+    "eBn": "সাধারণত লোকসভার স্পিকার যৌথ অধিবেশনে সভাপতিত্ব করেন।"
+  },
+  {
+    "topic": "Polity",
+    "sub": "Constitution",
+    "q": "Which body conducts elections to Parliament and State Legislatures?",
+    "bn": "সংসদ ও রাজ্য বিধানসভার নির্বাচন কোন সংস্থা পরিচালনা করে?",
+    "o": [
+      "UPSC|||ইউপিএসসি",
+      "Election Commission of India|||ভারতের নির্বাচন কমিশন",
+      "Finance Commission|||অর্থ কমিশন",
+      "NITI Aayog|||নীতি আয়োগ"
+    ],
+    "a": 1,
+    "e": "The Election Commission of India conducts these elections.",
+    "eBn": "ভারতের নির্বাচন কমিশন এই নির্বাচনগুলি পরিচালনা করে।"
+  },
+  {
+    "topic": "Polity",
+    "sub": "Constitution",
+    "q": "What is the minimum age to become a member of the Lok Sabha?",
+    "bn": "লোকসভার সদস্য হওয়ার ন্যূনতম বয়স কত?",
+    "o": [
+      "21 years|||২১ বছর",
+      "25 years|||২৫ বছর",
+      "30 years|||৩০ বছর",
+      "35 years|||৩৫ বছর"
+    ],
+    "a": 1,
+    "e": "A Lok Sabha candidate must be at least 25 years old.",
+    "eBn": "লোকসভার প্রার্থীকে কমপক্ষে ২৫ বছর বয়সী হতে হয়।"
+  },
+  {
+    "topic": "Polity",
+    "sub": "Local Government",
+    "q": "The 73rd Constitutional Amendment is related to what?",
+    "bn": "৭৩তম সংবিধান সংশোধনী কোন বিষয়ের সঙ্গে সম্পর্কিত?",
+    "o": [
+      "Municipalities|||পৌরসভা",
+      "Panchayati Raj|||পঞ্চায়েতি রাজ",
+      "Anti-defection|||দলত্যাগ বিরোধী আইন",
+      "GST|||জিএসটি"
+    ],
+    "a": 1,
+    "e": "The 73rd Amendment gave constitutional status to Panchayati Raj institutions.",
+    "eBn": "৭৩তম সংশোধনী পঞ্চায়েতি রাজ প্রতিষ্ঠানগুলিকে সাংবিধানিক মর্যাদা দেয়।"
+  },
+  {
+    "topic": "Polity",
+    "sub": "Local Government",
+    "q": "The 74th Constitutional Amendment deals with which institutions?",
+    "bn": "৭৪তম সংবিধান সংশোধনী কোন প্রতিষ্ঠানগুলির সঙ্গে সম্পর্কিত?",
+    "o": [
+      "Panchayats|||পঞ্চায়েত",
+      "Municipalities|||পৌরসভা",
+      "Co-operative societies|||সমবায় সমিতি",
+      "High Courts|||হাইকোর্ট"
+    ],
+    "a": 1,
+    "e": "The 74th Amendment concerns urban local bodies or municipalities.",
+    "eBn": "৭৪তম সংশোধনী শহুরে স্থানীয় স্বশাসন সংস্থা বা পৌরসভা সম্পর্কিত।"
+  },
+  {
+    "topic": "Polity",
+    "sub": "Constitution",
+    "q": "Which writ protects a person against unlawful detention?",
+    "bn": "অবৈধ আটক থেকে ব্যক্তিকে রক্ষা করে কোন রিট?",
+    "o": [
+      "Mandamus|||ম্যান্ডামাস",
+      "Certiorari|||সার্টিওরারি",
+      "Habeas Corpus|||হেবিয়াস কর্পাস",
+      "Quo Warranto|||কো ওয়ারান্টো"
+    ],
+    "a": 2,
+    "e": "Habeas Corpus requires the detained person to be brought before the court.",
+    "eBn": "হেবিয়াস কর্পাসের মাধ্যমে আটক ব্যক্তিকে আদালতে হাজির করার নির্দেশ দেওয়া হয়।"
+  },
+  {
+    "topic": "Polity",
+    "sub": "Constitution",
+    "q": "Who is the ex-officio Chairman of the Rajya Sabha?",
+    "bn": "রাজ্যসভার পদাধিকারবলে সভাপতি কে?",
+    "o": [
+      "President|||রাষ্ট্রপতি",
+      "Vice-President|||উপরাষ্ট্রপতি",
+      "Prime Minister|||প্রধানমন্ত্রী",
+      "Speaker|||স্পিকার"
+    ],
+    "a": 1,
+    "e": "The Vice-President of India is the ex-officio Chairman of Rajya Sabha.",
+    "eBn": "ভারতের উপরাষ্ট্রপতি পদাধিকারবলে রাজ্যসভার সভাপতি।"
+  },
+  {
+    "topic": "Science",
+    "sub": "Physics",
+    "q": "What is the SI unit of electric current?",
+    "bn": "তড়িৎ প্রবাহের SI একক কী?",
+    "o": [
+      "Volt|||ভোল্ট",
+      "Ampere|||অ্যাম্পিয়ার",
+      "Ohm|||ওহম",
+      "Watt|||ওয়াট"
+    ],
+    "a": 1,
+    "e": "Electric current is measured in ampere (A).",
+    "eBn": "তড়িৎ প্রবাহ অ্যাম্পিয়ার (A) এককে মাপা হয়।"
+  },
+  {
+    "topic": "Science",
+    "sub": "Physics",
+    "q": "Which mirror is used as a rear-view mirror in vehicles?",
+    "bn": "গাড়ির রিয়ার-ভিউ মিরর হিসেবে কোন দর্পণ ব্যবহৃত হয়?",
+    "o": [
+      "Plane mirror|||সমতল দর্পণ",
+      "Concave mirror|||অবতল দর্পণ",
+      "Convex mirror|||উত্তল দর্পণ",
+      "Cylindrical mirror|||নলাকার দর্পণ"
+    ],
+    "a": 2,
+    "e": "A convex mirror provides a wider field of view.",
+    "eBn": "উত্তল দর্পণ বৃহত্তর দৃশ্যক্ষেত্র প্রদান করে।"
+  },
+  {
+    "topic": "Science",
+    "sub": "Physics",
+    "q": "What is the approximate speed of light in vacuum?",
+    "bn": "শূন্যস্থানে আলোর আনুমানিক বেগ কত?",
+    "o": [
+      "3 × 10⁶ m/s|||৩ × ১০⁶ মি/সে",
+      "3 × 10⁸ m/s|||৩ × ১০⁸ মি/সে",
+      "3 × 10⁵ m/s|||৩ × ১০⁵ মি/সে",
+      "3 × 10¹⁰ m/s|||৩ × ১০¹⁰ মি/সে"
+    ],
+    "a": 1,
+    "e": "The speed of light in vacuum is about 3 × 10⁸ metres per second.",
+    "eBn": "শূন্যস্থানে আলোর বেগ প্রায় ৩ × ১০⁸ মিটার প্রতি সেকেন্ড।"
+  },
+  {
+    "topic": "Science",
+    "sub": "Physics",
+    "q": "Which device converts electrical energy into mechanical energy?",
+    "bn": "কোন যন্ত্র বৈদ্যুতিক শক্তিকে যান্ত্রিক শক্তিতে রূপান্তরিত করে?",
+    "o": [
+      "Generator|||জেনারেটর",
+      "Electric motor|||বৈদ্যুতিক মোটর",
+      "Transformer|||ট্রান্সফরমার",
+      "Cell|||কোষ"
+    ],
+    "a": 1,
+    "e": "An electric motor converts electrical energy into mechanical energy.",
+    "eBn": "বৈদ্যুতিক মোটর বৈদ্যুতিক শক্তিকে যান্ত্রিক শক্তিতে রূপান্তরিত করে।"
+  },
+  {
+    "topic": "Science",
+    "sub": "Chemistry",
+    "q": "What is the chemical formula of baking soda?",
+    "bn": "খাবার সোডার রাসায়নিক সংকেত কী?",
+    "o": [
+      "Na₂CO₃|||Na₂CO₃",
+      "NaHCO₃|||NaHCO₃",
+      "CaCO₃|||CaCO₃",
+      "NaCl|||NaCl"
+    ],
+    "a": 1,
+    "e": "Baking soda is sodium hydrogen carbonate, NaHCO₃.",
+    "eBn": "খাবার সোডা হলো সোডিয়াম হাইড্রোজেন কার্বনেট, NaHCO₃।"
+  },
+  {
+    "topic": "Science",
+    "sub": "Chemistry",
+    "q": "A solution with pH 3 is what type?",
+    "bn": "pH ৩ বিশিষ্ট দ্রবণ কী ধরনের?",
+    "o": [
+      "Acidic|||অম্লীয়",
+      "Basic|||ক্ষারীয়",
+      "Neutral|||নিরপেক্ষ",
+      "Always salty|||সর্বদা লবণাক্ত"
+    ],
+    "a": 0,
+    "e": "A pH below 7 indicates an acidic solution.",
+    "eBn": "pH-এর মান ৭-এর কম হলে দ্রবণটি অম্লীয় হয়।"
+  },
+  {
+    "topic": "Science",
+    "sub": "Chemistry",
+    "q": "Which gas is released when an acid reacts with a metal?",
+    "bn": "অম্লের সঙ্গে ধাতুর বিক্রিয়ায় কোন গ্যাস নির্গত হয়?",
+    "o": [
+      "Oxygen|||অক্সিজেন",
+      "Hydrogen|||হাইড্রোজেন",
+      "Nitrogen|||নাইট্রোজেন",
+      "Chlorine|||ক্লোরিন"
+    ],
+    "a": 1,
+    "e": "Many acid-metal reactions release hydrogen gas.",
+    "eBn": "অনেক অম্ল-ধাতু বিক্রিয়ায় হাইড্রোজেন গ্যাস নির্গত হয়।"
+  },
+  {
+    "topic": "Science",
+    "sub": "Chemistry",
+    "q": "Which metal is liquid at ordinary room temperature?",
+    "bn": "সাধারণ ঘরের তাপমাত্রায় কোন ধাতু তরল থাকে?",
+    "o": [
+      "Iron|||লোহা",
+      "Mercury|||পারদ",
+      "Aluminium|||অ্যালুমিনিয়াম",
+      "Copper|||তামা"
+    ],
+    "a": 1,
+    "e": "Mercury is a metal that is liquid at ordinary room temperature.",
+    "eBn": "পারদ এমন একটি ধাতু যা সাধারণ ঘরের তাপমাত্রায় তরল থাকে।"
+  },
+  {
+    "topic": "Science",
+    "sub": "Biology",
+    "q": "In a typical eukaryotic cell, which organelle contains chromosomes?",
+    "bn": "একটি সাধারণ ইউক্যারিওটিক কোষে কোন অঙ্গাণুতে ক্রোমোজোম থাকে?",
+    "o": [
+      "Ribosome|||রাইবোজোম",
+      "Nucleus|||নিউক্লিয়াস",
+      "Cell wall|||কোষপ্রাচীর",
+      "Vacuole|||ভ্যাকুওল"
+    ],
+    "a": 1,
+    "e": "In a typical eukaryotic cell, chromosomes are located in the nucleus.",
+    "eBn": "একটি সাধারণ ইউক্যারিওটিক কোষে ক্রোমোজোম নিউক্লিয়াসে থাকে।"
+  },
+  {
+    "topic": "Science",
+    "sub": "Biology",
+    "q": "Which blood group is known as the universal red-cell donor?",
+    "bn": "সর্বজনীন লোহিত রক্তকণিকা দাতা হিসেবে কোন রক্তের গ্রুপ পরিচিত?",
+    "o": [
+      "AB positive|||AB পজিটিভ",
+      "O negative|||O নেগেটিভ",
+      "A positive|||A পজিটিভ",
+      "B negative|||B নেগেটিভ"
+    ],
+    "a": 1,
+    "e": "O negative red cells are commonly termed universal donor red cells.",
+    "eBn": "O নেগেটিভ লোহিত রক্তকণিকাকে সাধারণত সর্বজনীন দাতা বলা হয়।"
+  },
+  {
+    "topic": "Science",
+    "sub": "Physics",
+    "q": "Which phenomenon causes light to bend when it passes from air into water?",
+    "bn": "আলো বায়ু থেকে জলে প্রবেশের সময় বেঁকে যাওয়ার ঘটনাকে কী বলে?",
+    "o": [
+      "Reflection|||প্রতিফলন",
+      "Refraction|||প্রতিসরণ",
+      "Diffraction|||ব্যতিচার",
+      "Dispersion|||বিচ্ছুরণ"
+    ],
+    "a": 1,
+    "e": "The change in direction of light as it passes between media is called refraction.",
+    "eBn": "আলো এক মাধ্যম থেকে অন্য মাধ্যমে যাওয়ার সময় দিক পরিবর্তন করলে তাকে প্রতিসরণ বলে।"
+  },
+  {
+    "topic": "Science",
+    "sub": "Biology",
+    "q": "Which part of the human eye controls the amount of light entering it?",
+    "bn": "মানুষের চোখে প্রবেশকারী আলোর পরিমাণ কোন অংশ নিয়ন্ত্রণ করে?",
+    "o": [
+      "Retina|||রেটিনা",
+      "Iris|||আইরিস",
+      "Cornea|||কর্নিয়া",
+      "Optic nerve|||দৃষ্টিস্নায়ু"
+    ],
+    "a": 1,
+    "e": "The iris adjusts pupil size and regulates incoming light.",
+    "eBn": "আইরিস চোখের মণির আকার পরিবর্তন করে প্রবেশকারী আলোর পরিমাণ নিয়ন্ত্রণ করে।"
+  },
+  {
+    "topic": "Science",
+    "sub": "Biology",
+    "q": "What is the basic structural and functional unit of the kidney?",
+    "bn": "বৃক্কের গঠনগত ও কার্যগত মৌলিক একক কী?",
+    "o": [
+      "Neuron|||নিউরন",
+      "Nephron|||নেফ্রন",
+      "Alveolus|||অ্যালভিওলাস",
+      "Villus|||ভিলাস"
+    ],
+    "a": 1,
+    "e": "The nephron is the structural and functional unit of the kidney.",
+    "eBn": "নেফ্রন হলো বৃক্কের গঠনগত ও কার্যগত একক।"
+  },
+  {
+    "topic": "Science",
+    "sub": "Biology",
+    "q": "Which pigment gives green colour to plants?",
+    "bn": "উদ্ভিদকে সবুজ রং দেয় কোন রঞ্জক?",
+    "o": [
+      "Haemoglobin|||হিমোগ্লোবিন",
+      "Chlorophyll|||ক্লোরোফিল",
+      "Melanin|||মেলানিন",
+      "Carotene|||ক্যারোটিন"
+    ],
+    "a": 1,
+    "e": "Chlorophyll absorbs light and gives plants their green appearance.",
+    "eBn": "ক্লোরোফিল আলো শোষণ করে এবং উদ্ভিদকে সবুজ দেখায়।"
+  },
+  {
+    "topic": "Science",
+    "sub": "Biology",
+    "q": "Which is the largest gland in the human body?",
+    "bn": "মানবদেহের বৃহত্তম গ্রন্থি কোনটি?",
+    "o": [
+      "Pancreas|||অগ্ন্যাশয়",
+      "Thyroid|||থাইরয়েড",
+      "Liver|||যকৃৎ",
+      "Pituitary|||পিটুইটারি"
+    ],
+    "a": 2,
+    "e": "The liver is the largest gland in the human body.",
+    "eBn": "যকৃৎ মানবদেহের বৃহত্তম গ্রন্থি।"
+  },
+  {
+    "topic": "Science",
+    "sub": "Biology",
+    "q": "How many chambers are present in the human heart?",
+    "bn": "মানুষের হৃদপিণ্ডে কয়টি প্রকোষ্ঠ থাকে?",
+    "o": [
+      "Two|||দুটি",
+      "Three|||তিনটি",
+      "Four|||চারটি",
+      "Five|||পাঁচটি"
+    ],
+    "a": 2,
+    "e": "The human heart has four chambers: two atria and two ventricles.",
+    "eBn": "মানুষের হৃদপিণ্ডে চারটি প্রকোষ্ঠ—দুটি অলিন্দ ও দুটি নিলয় থাকে।"
+  },
+  {
+    "topic": "West Bengal GK",
+    "sub": "Culture",
+    "q": "Who wrote the song “Amar Sonar Bangla”?",
+    "bn": "“আমার সোনার বাংলা” গানটি কে রচনা করেন?",
+    "o": [
+      "Kazi Nazrul Islam|||কাজী নজরুল ইসলাম",
+      "Rabindranath Tagore|||রবীন্দ্রনাথ ঠাকুর",
+      "Dwijendralal Roy|||দ্বিজেন্দ্রলাল রায়",
+      "Atulprasad Sen|||অতুলপ্রসাদ সেন"
+    ],
+    "a": 1,
+    "e": "Rabindranath Tagore wrote “Amar Sonar Bangla”.",
+    "eBn": "“আমার সোনার বাংলা” রবীন্দ্রনাথ ঠাকুর রচনা করেন।"
+  },
+  {
+    "topic": "West Bengal GK",
+    "sub": "Culture",
+    "q": "The Gajan festival, particularly Shiva Gajan, is associated with which deity?",
+    "bn": "গাজন উৎসব, বিশেষত শিবের গাজন, কোন দেবতার সঙ্গে যুক্ত?",
+    "o": [
+      "Shiva|||শিব",
+      "Vishnu|||বিষ্ণু",
+      "Indra|||ইন্দ্র",
+      "Surya|||সূর্য"
+    ],
+    "a": 0,
+    "e": "Shiva Gajan is dedicated to Shiva. Some regional Gajan traditions are also associated with Dharmathakur.",
+    "eBn": "শিবের গাজন শিবের উদ্দেশ্যে পালিত হয়। কিছু অঞ্চলের গাজন ধর্মঠাকুরের সঙ্গেও যুক্ত।"
+  },
+  {
+    "topic": "West Bengal GK",
+    "sub": "History",
+    "q": "In which year was the transfer of the capital from Calcutta to Delhi announced?",
+    "bn": "কলকাতা থেকে দিল্লিতে রাজধানী স্থানান্তরের ঘোষণা কোন সালে করা হয়েছিল?",
+    "o": [
+      "1905|||১৯০৫",
+      "1911|||১৯১১",
+      "1919|||১৯১৯",
+      "1935|||১৯৩৫"
+    ],
+    "a": 1,
+    "e": "The transfer was announced by King George V at the Delhi Durbar in December 1911.",
+    "eBn": "১৯১১ সালের ডিসেম্বর মাসে দিল্লি দরবারে রাজা পঞ্চম জর্জ রাজধানী স্থানান্তরের ঘোষণা করেন।"
+  },
+  {
+    "topic": "West Bengal GK",
+    "sub": "Geography",
+    "q": "Which is the largest mangrove forest in the world, partly located in West Bengal?",
+    "bn": "পশ্চিমবঙ্গের অংশবিশেষে অবস্থিত বিশ্বের বৃহত্তম ম্যানগ্রোভ বন কোনটি?",
+    "o": [
+      "Amazon|||আমাজন",
+      "Sundarbans|||সুন্দরবন",
+      "Congo|||কঙ্গো",
+      "Daintree|||ডেইন্ট্রি"
+    ],
+    "a": 1,
+    "e": "The Sundarbans is the world’s largest mangrove forest region.",
+    "eBn": "সুন্দরবন বিশ্বের বৃহত্তম ম্যানগ্রোভ বনাঞ্চল।"
+  },
+  {
+    "topic": "West Bengal GK",
+    "sub": "Culture",
+    "q": "Which town is famous for the Rasmancha?",
+    "bn": "রাসমঞ্চের জন্য কোন শহর বিখ্যাত?",
+    "o": [
+      "Murshidabad|||মুর্শিদাবাদ",
+      "Bishnupur|||বিষ্ণুপুর",
+      "Krishnanagar|||কৃষ্ণনগর",
+      "Chandernagore|||চন্দননগর"
+    ],
+    "a": 1,
+    "e": "The Rasmancha is a landmark monument in Bishnupur, Bankura.",
+    "eBn": "রাসমঞ্চ বাঁকুড়ার বিষ্ণুপুরের একটি উল্লেখযোগ্য স্থাপত্য।"
+  },
+  {
+    "topic": "West Bengal GK",
+    "sub": "History",
+    "q": "Where was the first session of the Indian National Congress held in 1885?",
+    "bn": "১৮৮৫ সালে ভারতীয় জাতীয় কংগ্রেসের প্রথম অধিবেশন কোথায় অনুষ্ঠিত হয়?",
+    "o": [
+      "Calcutta|||কলকাতা",
+      "Bombay|||বোম্বে",
+      "Madras|||মাদ্রাজ",
+      "Allahabad|||এলাহাবাদ"
+    ],
+    "a": 1,
+    "e": "The first Congress session was held in Bombay in December 1885.",
+    "eBn": "১৮৮৫ সালের ডিসেম্বর মাসে বোম্বেতে কংগ্রেসের প্রথম অধিবেশন অনুষ্ঠিত হয়।"
+  },
+  {
+    "topic": "West Bengal GK",
+    "sub": "Geography",
+    "q": "Which city is known as the “Steel City of West Bengal”?",
+    "bn": "পশ্চিমবঙ্গের “ইস্পাত নগরী” নামে কোন শহর পরিচিত?",
+    "o": [
+      "Durgapur|||দুর্গাপুর",
+      "Siliguri|||শিলিগুড়ি",
+      "Howrah|||হাওড়া",
+      "Haldia|||হলদিয়া"
+    ],
+    "a": 0,
+    "e": "Durgapur is known for its steel plant and industrial complex.",
+    "eBn": "ইস্পাত কারখানা ও শিল্পাঞ্চলের জন্য দুর্গাপুর পরিচিত।"
+  },
+  {
+    "topic": "West Bengal GK",
+    "sub": "Culture",
+    "q": "The Chhau dance of Purulia is traditionally performed wearing what?",
+    "bn": "পুরুলিয়ার ছৌ নৃত্যে ঐতিহ্যগতভাবে কী পরা হয়?",
+    "o": [
+      "Masks|||মুখোশ",
+      "Long wooden shoes|||লম্বা কাঠের জুতো",
+      "Metal helmets|||ধাতব হেলমেট",
+      "Face paint only|||শুধু মুখে রং"
+    ],
+    "a": 0,
+    "e": "Purulia Chhau is famous for its elaborate masks.",
+    "eBn": "পুরুলিয়া ছৌ তার বর্ণাঢ্য মুখোশের জন্য বিখ্যাত।"
+  },
+  {
+    "topic": "West Bengal GK",
+    "sub": "History",
+    "q": "Who founded the Asiatic Society in Calcutta in 1784?",
+    "bn": "১৭৮৪ সালে কলকাতায় এশিয়াটিক সোসাইটি কে প্রতিষ্ঠা করেন?",
+    "o": [
+      "William Jones|||উইলিয়াম জোন্স",
+      "Warren Hastings|||ওয়ারেন হেস্টিংস",
+      "James Prinsep|||জেমস প্রিন্সেপ",
+      "David Hare|||ডেভিড হেয়ার"
+    ],
+    "a": 0,
+    "e": "Sir William Jones founded the Asiatic Society in 1784.",
+    "eBn": "স্যার উইলিয়াম জোন্স ১৭৮৪ সালে এশিয়াটিক সোসাইটি প্রতিষ্ঠা করেন।"
+  },
+  {
+    "topic": "West Bengal GK",
+    "sub": "Geography",
+    "q": "Which port is located on the Hooghly River?",
+    "bn": "হুগলি নদীর তীরে কোন বন্দর অবস্থিত?",
+    "o": [
+      "Kandla|||কাণ্ডলা",
+      "Kolkata Port|||কলকাতা বন্দর",
+      "Paradip|||পারাদ্বীপ",
+      "Mormugao|||মোরমুগাও"
+    ],
+    "a": 1,
+    "e": "Kolkata Port is situated on the Hooghly River.",
+    "eBn": "কলকাতা বন্দর হুগলি নদীর তীরে অবস্থিত।"
+  },
+  {
+    "topic": "West Bengal GK",
+    "sub": "Culture",
+    "q": "Which Bengali poet is popularly known as “Bidrohi Kobi”?",
+    "bn": "কোন বাঙালি কবি “বিদ্রোহী কবি” নামে পরিচিত?",
+    "o": [
+      "Jibanananda Das|||জীবনানন্দ দাশ",
+      "Kazi Nazrul Islam|||কাজী নজরুল ইসলাম",
+      "Sukanta Bhattacharya|||সুকান্ত ভট্টাচার্য",
+      "Michael Madhusudan Dutt|||মাইকেল মধুসূদন দত্ত"
+    ],
+    "a": 1,
+    "e": "Kazi Nazrul Islam is popularly known as the Rebel Poet.",
+    "eBn": "কাজী নজরুল ইসলাম “বিদ্রোহী কবি” নামে পরিচিত।"
+  },
+  {
+    "topic": "West Bengal GK",
+    "sub": "Geography",
+    "q": "Which district is associated with the Jaldapara National Park?",
+    "bn": "জলদাপাড়া জাতীয় উদ্যান কোন জেলার সঙ্গে যুক্ত?",
+    "o": [
+      "Alipurduar|||আলিপুরদুয়ার",
+      "Purba Medinipur|||পূর্ব মেদিনীপুর",
+      "Howrah|||হাওড়া",
+      "Nadia|||নদিয়া"
+    ],
+    "a": 0,
+    "e": "Jaldapara National Park is in Alipurduar district.",
+    "eBn": "জলদাপাড়া জাতীয় উদ্যান আলিপুরদুয়ার জেলায় অবস্থিত।"
+  },
+  {
+    "topic": "Arithmetic",
+    "sub": "Percentage",
+    "q": "What is 25% of 360?",
+    "bn": "৩৬০-এর ২৫% কত?",
+    "o": [
+      "80|||৮০",
+      "90|||৯০",
+      "100|||১০০",
+      "120|||১২০"
+    ],
+    "a": 1,
+    "e": "25% = 1/4; 360 ÷ 4 = 90.",
+    "eBn": "২৫% = ১/৪; ৩৬০ ÷ ৪ = ৯০।"
+  },
+  {
+    "topic": "Arithmetic",
+    "sub": "Profit and Loss",
+    "q": "An article bought for ₹800 is sold for ₹920. Find the profit percentage.",
+    "bn": "৮০০ টাকায় কেনা একটি জিনিস ৯২০ টাকায় বিক্রি করা হলো। লাভের শতকরা হার কত?",
+    "o": [
+      "10%|||১০%",
+      "12%|||১২%",
+      "15%|||১৫%",
+      "20%|||২০%"
+    ],
+    "a": 2,
+    "e": "Profit = 920 − 800 = 120; profit% = 120/800 × 100 = 15%.",
+    "eBn": "লাভ = ৯২০ − ৮০০ = ১২০; লাভ% = ১২০/৮০০ × ১০০ = ১৫%।"
+  },
+  {
+    "topic": "Arithmetic",
+    "sub": "Ratio",
+    "q": "The ratio of 3:5 is equivalent to which ratio?",
+    "bn": "৩:৫ অনুপাতের সমতুল্য কোন অনুপাত?",
+    "o": [
+      "6:10|||৬:১০",
+      "9:20|||৯:২০",
+      "12:25|||১২:২৫",
+      "15:30|||১৫:৩০"
+    ],
+    "a": 0,
+    "e": "Multiplying both terms of 3:5 by 2 gives 6:10.",
+    "eBn": "৩:৫-এর উভয় পদকে ২ দিয়ে গুণ করলে ৬:১০ হয়।"
+  },
+  {
+    "topic": "Arithmetic",
+    "sub": "Average",
+    "q": "Find the average of 12, 18, 20 and 30.",
+    "bn": "১২, ১৮, ২০ ও ৩০-এর গড় নির্ণয় করুন।",
+    "o": [
+      "18|||১৮",
+      "20|||২০",
+      "22|||২২",
+      "24|||২৪"
+    ],
+    "a": 1,
+    "e": "Average = (12 + 18 + 20 + 30) ÷ 4 = 20.",
+    "eBn": "গড় = (১২ + ১৮ + ২০ + ৩০) ÷ ৪ = ২০।"
+  },
+  {
+    "topic": "Arithmetic",
+    "sub": "Simple Interest",
+    "q": "Find the simple interest on ₹2,000 at 5% per annum for 3 years.",
+    "bn": "বার্ষিক ৫% হারে ৩ বছরে ২,০০০ টাকার সরল সুদ কত?",
+    "o": [
+      "₹250|||২৫০ টাকা",
+      "₹300|||৩০০ টাকা",
+      "₹350|||৩৫০ টাকা",
+      "₹400|||৪০০ টাকা"
+    ],
+    "a": 1,
+    "e": "SI = PRT/100 = 2000 × 5 × 3 / 100 = ₹300.",
+    "eBn": "সরল সুদ = PRT/১০০ = ২০০০ × ৫ × ৩ / ১০০ = ৩০০ টাকা।"
+  },
+  {
+    "topic": "Arithmetic",
+    "sub": "Time and Work",
+    "q": "A can complete a job in 10 days. What part of the job does A complete in one day?",
+    "bn": "A একটি কাজ ১০ দিনে করতে পারে। A এক দিনে কাজের কত অংশ করে?",
+    "o": [
+      "1/5|||১/৫",
+      "1/10|||১/১০",
+      "1/15|||১/১৫",
+      "1/20|||১/২০"
+    ],
+    "a": 1,
+    "e": "One day’s work = 1/10 of the total work.",
+    "eBn": "এক দিনের কাজ = মোট কাজের ১/১০ অংশ।"
+  },
+  {
+    "topic": "Arithmetic",
+    "sub": "Speed and Distance",
+    "q": "A vehicle travels 150 km in 3 hours. What is its average speed?",
+    "bn": "একটি যান ৩ ঘণ্টায় ১৫০ কিমি যায়। গড় বেগ কত?",
+    "o": [
+      "40 km/h|||৪০ কিমি/ঘণ্টা",
+      "45 km/h|||৪৫ কিমি/ঘণ্টা",
+      "50 km/h|||৫০ কিমি/ঘণ্টা",
+      "60 km/h|||৬০ কিমি/ঘণ্টা"
+    ],
+    "a": 2,
+    "e": "Speed = distance/time = 150/3 = 50 km/h.",
+    "eBn": "বেগ = দূরত্ব/সময় = ১৫০/৩ = ৫০ কিমি/ঘণ্টা।"
+  },
+  {
+    "topic": "Arithmetic",
+    "sub": "Number System",
+    "q": "What is the smallest prime number?",
+    "bn": "ক্ষুদ্রতম মৌলিক সংখ্যা কোনটি?",
+    "o": [
+      "0|||০",
+      "1|||১",
+      "2|||২",
+      "3|||৩"
+    ],
+    "a": 2,
+    "e": "2 is the smallest prime number and the only even prime.",
+    "eBn": "২ ক্ষুদ্রতম মৌলিক সংখ্যা এবং একমাত্র জোড় মৌলিক সংখ্যা।"
+  },
+  {
+    "topic": "Arithmetic",
+    "sub": "Mensuration",
+    "q": "What is the perimeter of a square with side 7 cm?",
+    "bn": "৭ সেমি বাহুবিশিষ্ট বর্গক্ষেত্রের পরিসীমা কত?",
+    "o": [
+      "14 cm|||১৪ সেমি",
+      "21 cm|||২১ সেমি",
+      "28 cm|||২৮ সেমি",
+      "49 cm|||৪৯ সেমি"
+    ],
+    "a": 2,
+    "e": "Perimeter of a square = 4 × side = 4 × 7 = 28 cm.",
+    "eBn": "বর্গক্ষেত্রের পরিসীমা = ৪ × বাহু = ৪ × ৭ = ২৮ সেমি।"
+  },
+  {
+    "topic": "Arithmetic",
+    "sub": "Algebra",
+    "q": "If x + 7 = 19, what is x?",
+    "bn": "x + ৭ = ১৯ হলে x-এর মান কত?",
+    "o": [
+      "10|||১০",
+      "11|||১১",
+      "12|||১২",
+      "13|||১৩"
+    ],
+    "a": 2,
+    "e": "Subtract 7 from both sides: x = 19 − 7 = 12.",
+    "eBn": "উভয় দিক থেকে ৭ বিয়োগ করলে x = ১৯ − ৭ = ১২।"
+  },
+  {
+    "topic": "Arithmetic",
+    "sub": "Fractions",
+    "q": "What is 3/4 of 80?",
+    "bn": "৮০-এর ৩/৪ কত?",
+    "o": [
+      "40|||৪০",
+      "50|||৫০",
+      "60|||৬০",
+      "70|||৭০"
+    ],
+    "a": 2,
+    "e": "80 × 3/4 = 60.",
+    "eBn": "৮০ × ৩/৪ = ৬০।"
+  },
+  {
+    "topic": "Arithmetic",
+    "sub": "Simplification",
+    "q": "Evaluate: 18 ÷ 3 × 2 + 4.",
+    "bn": "মান নির্ণয় করুন: ১৮ ÷ ৩ × ২ + ৪।",
+    "o": [
+      "10|||১০",
+      "12|||১২",
+      "16|||১৬",
+      "20|||২০"
+    ],
+    "a": 2,
+    "e": "Division and multiplication are done left to right: 18 ÷ 3 × 2 + 4 = 6 × 2 + 4 = 16.",
+    "eBn": "ভাগ ও গুণ বাম দিক থেকে ডান দিকে: ১৮ ÷ ৩ × ২ + ৪ = ৬ × ২ + ৪ = ১৬।"
+  },
+  {
+    "topic": "Reasoning",
+    "sub": "Analogy",
+    "q": "Book is related to Reading in the same way as Food is related to what?",
+    "bn": "বই যেমন পড়ার সঙ্গে সম্পর্কিত, খাদ্য তেমন কিসের সঙ্গে সম্পর্কিত?",
+    "o": [
+      "Cooking|||রান্না",
+      "Eating|||খাওয়া",
+      "Buying|||কেনা",
+      "Serving|||পরিবেশন"
+    ],
+    "a": 1,
+    "e": "A book is read; food is eaten.",
+    "eBn": "বই পড়া হয়; খাদ্য খাওয়া হয়।"
+  },
+  {
+    "topic": "Reasoning",
+    "sub": "Number Series",
+    "q": "Find the next number: 3, 6, 12, 24, __.",
+    "bn": "পরবর্তী সংখ্যাটি নির্ণয় করুন: ৩, ৬, ১২, ২৪, __।",
+    "o": [
+      "30|||৩০",
+      "36|||৩৬",
+      "42|||৪২",
+      "48|||৪৮"
+    ],
+    "a": 3,
+    "e": "Each term is multiplied by 2; the next term is 48.",
+    "eBn": "প্রতিটি পদকে ২ দিয়ে গুণ করা হয়েছে; পরবর্তী পদ ৪৮।"
+  },
+  {
+    "topic": "Reasoning",
+    "sub": "Odd One Out",
+    "q": "Choose the odd one out.",
+    "bn": "বেমানানটি নির্বাচন করুন।",
+    "o": [
+      "Triangle|||ত্রিভুজ",
+      "Square|||বর্গক্ষেত্র",
+      "Circle|||বৃত্ত",
+      "Cube|||ঘনক"
+    ],
+    "a": 3,
+    "e": "Cube is a three-dimensional solid; the others are plane figures.",
+    "eBn": "ঘনক ত্রিমাত্রিক ঘনবস্তু; অন্যগুলি সমতল চিত্র।"
+  },
+  {
+    "topic": "Reasoning",
+    "sub": "Direction",
+    "q": "A person walks 5 km north and then 5 km east. In which direction is the person from the starting point?",
+    "bn": "একজন ব্যক্তি ৫ কিমি উত্তরে এবং তারপর ৫ কিমি পূর্বে হাঁটলেন। তিনি শুরুর স্থান থেকে কোন দিকে আছেন?",
+    "o": [
+      "North-West|||উত্তর-পশ্চিম",
+      "South-East|||দক্ষিণ-পূর্ব",
+      "North-East|||উত্তর-পূর্ব",
+      "South-West|||দক্ষিণ-পশ্চিম"
+    ],
+    "a": 2,
+    "e": "Moving north and then east places the person to the north-east.",
+    "eBn": "উত্তরে এবং তারপর পূর্বে গেলে ব্যক্তি উত্তর-পূর্ব দিকে থাকবেন।"
+  },
+  {
+    "topic": "Reasoning",
+    "sub": "Coding-Decoding",
+    "q": "If CAT is coded as DBU, how is DOG coded?",
+    "bn": "CAT-কে DBU লেখা হলে DOG-কে কীভাবে লেখা হবে?",
+    "o": [
+      "EPH|||EPH",
+      "EPI|||EPI",
+      "FPH|||FPH",
+      "CNG|||CNG"
+    ],
+    "a": 0,
+    "e": "Each letter is shifted one step forward: D→E, O→P, G→H.",
+    "eBn": "প্রতিটি অক্ষর এক ধাপ এগিয়েছে: D→E, O→P, G→H।"
+  },
+  {
+    "topic": "Reasoning",
+    "sub": "Blood Relation",
+    "q": "A is the brother of B. B is the mother of C. How is A related to C?",
+    "bn": "A, B-এর ভাই। B হলো C-এর মা। A, C-এর কী হন?",
+    "o": [
+      "Father|||বাবা",
+      "Maternal uncle|||মামা",
+      "Brother|||ভাই",
+      "Grandfather|||দাদু/ঠাকুরদা"
+    ],
+    "a": 1,
+    "e": "The brother of one’s mother is the maternal uncle.",
+    "eBn": "মায়ের ভাই হলেন মামা।"
+  },
+  {
+    "topic": "Reasoning",
+    "sub": "Alphabet",
+    "q": "Which letter is 5th to the right of the 10th letter from the left in the English alphabet?",
+    "bn": "ইংরেজি বর্ণমালায় বাম দিক থেকে ১০ম অক্ষরের ডানদিকে ৫ম অক্ষর কোনটি?",
+    "o": [
+      "N|||N",
+      "O|||O",
+      "P|||P",
+      "Q|||Q"
+    ],
+    "a": 1,
+    "e": "The 10th letter is J; five places to its right is O.",
+    "eBn": "১০ম অক্ষর J; তার ডানদিকে পাঁচ ধাপ গেলে O।"
+  },
+  {
+    "topic": "Reasoning",
+    "sub": "Analogy",
+    "q": "Doctor : Hospital :: Teacher : ?",
+    "bn": "ডাক্তার : হাসপাতাল :: শিক্ষক : ?",
+    "o": [
+      "Court|||আদালত",
+      "School|||বিদ্যালয়",
+      "Bank|||ব্যাংক",
+      "Factory|||কারখানা"
+    ],
+    "a": 1,
+    "e": "A doctor commonly works in a hospital; a teacher commonly works in a school.",
+    "eBn": "ডাক্তার সাধারণত হাসপাতালে এবং শিক্ষক বিদ্যালয়ে কাজ করেন।"
+  },
+  {
+    "topic": "Reasoning",
+    "sub": "Number Series",
+    "q": "Find the missing number: 2, 5, 10, 17, 26, __.",
+    "bn": "শূন্যস্থানের সংখ্যাটি নির্ণয় করুন: ২, ৫, ১০, ১৭, ২৬, __।",
+    "o": [
+      "35|||৩৫",
+      "36|||৩৬",
+      "37|||৩৭",
+      "38|||৩৮"
+    ],
+    "a": 2,
+    "e": "The differences are 3, 5, 7, 9; next difference is 11, giving 37.",
+    "eBn": "পার্থক্যগুলি ৩, ৫, ৭, ৯; পরের পার্থক্য ১১, তাই উত্তর ৩৭।"
+  },
+  {
+    "topic": "Reasoning",
+    "sub": "Classification",
+    "q": "Which one is not a mammal?",
+    "bn": "কোনটি স্তন্যপায়ী নয়?",
+    "o": [
+      "Whale|||তিমি",
+      "Bat|||বাদুড়",
+      "Dolphin|||ডলফিন",
+      "Shark|||হাঙর"
+    ],
+    "a": 3,
+    "e": "A shark is a fish; whale, bat and dolphin are mammals.",
+    "eBn": "হাঙর মাছ; তিমি, বাদুড় ও ডলফিন স্তন্যপায়ী।"
+  },
+  {
+    "topic": "Reasoning",
+    "sub": "Ranking",
+    "q": "Rina is 8th from the top and 13th from the bottom in a class. How many students are there?",
+    "bn": "রিনা শ্রেণিতে উপর থেকে ৮ম এবং নীচ থেকে ১৩তম। মোট শিক্ষার্থী কতজন?",
+    "o": [
+      "19|||১৯",
+      "20|||২০",
+      "21|||২১",
+      "22|||২২"
+    ],
+    "a": 1,
+    "e": "Total = 8 + 13 − 1 = 20.",
+    "eBn": "মোট = ৮ + ১৩ − ১ = ২০।"
+  },
+  {
+    "topic": "Reasoning",
+    "sub": "Calendar",
+    "q": "If today is Monday, what day will it be after 10 days?",
+    "bn": "আজ সোমবার হলে ১০ দিন পরে কী বার হবে?",
+    "o": [
+      "Wednesday|||বুধবার",
+      "Thursday|||বৃহস্পতিবার",
+      "Friday|||শুক্রবার",
+      "Saturday|||শনিবার"
+    ],
+    "a": 1,
+    "e": "10 days later is 3 days after Monday, which is Thursday.",
+    "eBn": "১০ দিন পরে সোমবারের ৩ দিন পর, অর্থাৎ বৃহস্পতিবার হবে।"
+  },
+  {
+    "topic": "English",
+    "sub": "Grammar",
+    "q": "Choose the correct form: Neither of the boys ___ present.",
+    "bn": "সঠিক রূপটি নির্বাচন করুন: Neither of the boys ___ present.",
+    "o": [
+      "are|||are",
+      "were|||were",
+      "is|||is",
+      "have|||have"
+    ],
+    "a": 2,
+    "e": "“Neither” is singular here, so it takes “is”.",
+    "eBn": "এখানে “Neither” একবচন, তাই এর সঙ্গে “is” বসে।"
+  },
+  {
+    "topic": "English",
+    "sub": "Vocabulary",
+    "q": "Choose the synonym of “Abundant”.",
+    "bn": "“Abundant”-এর সমার্থক শব্দ নির্বাচন করুন।",
+    "o": [
+      "Scarce|||অপ্রতুল",
+      "Plentiful|||প্রচুর",
+      "Tiny|||ক্ষুদ্র",
+      "Empty|||খালি"
+    ],
+    "a": 1,
+    "e": "Abundant means plentiful or available in large quantities.",
+    "eBn": "Abundant অর্থ প্রচুর বা বিপুল পরিমাণে বিদ্যমান।"
+  },
+  {
+    "topic": "English",
+    "sub": "Vocabulary",
+    "q": "Choose the antonym of “Expand”.",
+    "bn": "“Expand”-এর বিপরীতার্থক শব্দ নির্বাচন করুন।",
+    "o": [
+      "Enlarge|||বড় করা",
+      "Extend|||প্রসারিত করা",
+      "Contract|||সংকুচিত করা",
+      "Increase|||বৃদ্ধি করা"
+    ],
+    "a": 2,
+    "e": "Contract means to become smaller; it is the opposite of expand.",
+    "eBn": "Contract অর্থ সংকুচিত হওয়া; এটি Expand-এর বিপরীত।"
+  },
+  {
+    "topic": "English",
+    "sub": "Grammar",
+    "q": "Fill in the blank: She has been waiting ___ two hours.",
+    "bn": "শূন্যস্থান পূরণ করুন: She has been waiting ___ two hours.",
+    "o": [
+      "since|||since",
+      "for|||for",
+      "from|||from",
+      "by|||by"
+    ],
+    "a": 1,
+    "e": "Use “for” with a period of time such as two hours.",
+    "eBn": "দুই ঘণ্টার মতো সময়কাল বোঝাতে “for” ব্যবহৃত হয়।"
+  },
+  {
+    "topic": "English",
+    "sub": "Grammar",
+    "q": "Choose the correct passive voice: “They built the bridge.”",
+    "bn": "সঠিক কর্মবাচ্য নির্বাচন করুন: “They built the bridge.”",
+    "o": [
+      "The bridge is built by them.|||The bridge is built by them.",
+      "The bridge was built by them.|||The bridge was built by them.",
+      "The bridge has built by them.|||The bridge has built by them.",
+      "The bridge had build by them.|||The bridge had build by them."
+    ],
+    "a": 1,
+    "e": "Simple past active changes to was/were + past participle in passive voice.",
+    "eBn": "Simple Past-এর কর্মবাচ্যে was/were + past participle ব্যবহৃত হয়।"
+  },
+  {
+    "topic": "English",
+    "sub": "Idioms",
+    "q": "What does the idiom “Once in a blue moon” mean?",
+    "bn": "“Once in a blue moon” বাগধারাটির অর্থ কী?",
+    "o": [
+      "Very frequently|||খুব ঘন ঘন",
+      "Very rarely|||খুব কম / কদাচিৎ",
+      "At night|||রাতে",
+      "At the right time|||সঠিক সময়ে"
+    ],
+    "a": 1,
+    "e": "The idiom means something that happens very rarely.",
+    "eBn": "বাগধারাটির অর্থ এমন কিছু যা খুব কম ঘটে।"
+  },
+  {
+    "topic": "English",
+    "sub": "Idioms",
+    "q": "What does “A blessing in disguise” mean?",
+    "bn": "“A blessing in disguise” বাগধারাটির অর্থ কী?",
+    "o": [
+      "A hidden problem|||লুকানো সমস্যা",
+      "Something good that seemed bad at first|||প্রথমে খারাপ মনে হলেও পরে ভালো ফল",
+      "A false promise|||মিথ্যা প্রতিশ্রুতি",
+      "An obvious success|||স্পষ্ট সাফল্য"
+    ],
+    "a": 1,
+    "e": "It refers to something that seems bad initially but turns out beneficial.",
+    "eBn": "যা প্রথমে খারাপ মনে হলেও পরে উপকারী প্রমাণিত হয়, তাকে বোঝায়।"
+  },
+  {
+    "topic": "English",
+    "sub": "Spelling",
+    "q": "Choose the correctly spelt word.",
+    "bn": "সঠিক বানানযুক্ত শব্দটি নির্বাচন করুন।",
+    "o": [
+      "Accomodation|||Accomodation",
+      "Acommodation|||Acommodation",
+      "Accommodation|||Accommodation",
+      "Accommadation|||Accommadation"
+    ],
+    "a": 2,
+    "e": "The correct spelling is “Accommodation”.",
+    "eBn": "সঠিক বানান হলো “Accommodation”।"
+  },
+  {
+    "topic": "English",
+    "sub": "Grammar",
+    "q": "Choose the correct reported speech: He said, “I am tired.”",
+    "bn": "সঠিক পরোক্ষ উক্তি নির্বাচন করুন: He said, “I am tired.”",
+    "o": [
+      "He said that I am tired.|||He said that I am tired.",
+      "He said that he was tired.|||He said that he was tired.",
+      "He says he was tired.|||He says he was tired.",
+      "He said that he is tiring.|||He said that he is tiring."
+    ],
+    "a": 1,
+    "e": "In reported speech, “am” changes to “was” and “I” changes to “he”.",
+    "eBn": "পরোক্ষ উক্তিতে “am” বদলে “was” এবং “I” বদলে “he” হয়।"
+  },
+  {
+    "topic": "English",
+    "sub": "Vocabulary",
+    "q": "What is the meaning of “Reluctant”?",
+    "bn": "“Reluctant” শব্দের অর্থ কী?",
+    "o": [
+      "Willing|||ইচ্ছুক",
+      "Unwilling|||অনিচ্ছুক",
+      "Excited|||উৎসাহিত",
+      "Certain|||নিশ্চিত"
+    ],
+    "a": 1,
+    "e": "Reluctant means unwilling or hesitant.",
+    "eBn": "Reluctant অর্থ অনিচ্ছুক বা দ্বিধাগ্রস্ত।"
+  },
+  {
+    "topic": "English",
+    "sub": "Grammar",
+    "q": "Choose the correct preposition: He is good ___ mathematics.",
+    "bn": "সঠিক preposition বেছে নিন: He is good ___ mathematics. (সে গণিতে ভালো।)",
+    "o": [
+      "in|||in",
+      "at|||at",
+      "on|||on",
+      "for|||for"
+    ],
+    "a": 1,
+    "e": "The standard expression is “good at” a subject or activity.",
+    "eBn": "কোনো বিষয় বা কাজে দক্ষতা বোঝাতে “good at” ব্যবহার করা হয়।"
+  },
+  {
+    "topic": "English",
+    "sub": "Vocabulary",
+    "q": "Choose the one-word substitution: A person who cannot read or write.",
+    "bn": "এক কথায় প্রকাশ করুন: যে ব্যক্তি পড়তে বা লিখতে পারে না।",
+    "o": [
+      "Immigrant|||অভিবাসী",
+      "Illiterate|||নিরক্ষর",
+      "Orphan|||অনাথ",
+      "Optimist|||আশাবাদী"
+    ],
+    "a": 1,
+    "e": "An illiterate person cannot read or write.",
+    "eBn": "Illiterate ব্যক্তি পড়তে বা লিখতে পারেন না।"
+  }
+];;;
+const sourceQuestions=questions.map((q,i)=>({...q,_sourceIndex:i}));
+const originalOptionSets=sourceQuestions.map(q=>({o:[...q.o],a:q.a}));
+function shuffleQuestionOrder(){
+ const order=[...sourceQuestions];
+ for(let i=order.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[order[i],order[j]]=[order[j],order[i]];}
+ questions.splice(0,questions.length,...order);
+ originalOptionSets.splice(0,originalOptionSets.length,...questions.map(q=>({o:[...q.o],a:q.a})));
+}
+function restoreQuestionOrder(savedOrder){
+ if(!Array.isArray(savedOrder)||savedOrder.length!==sourceQuestions.length)return;
+ const byId=new Map(sourceQuestions.map(q=>[q._sourceIndex,q]));
+ if(savedOrder.length!==byId.size||new Set(savedOrder).size!==byId.size||savedOrder.some(id=>!byId.has(id)))return;
+ questions.splice(0,questions.length,...savedOrder.map(id=>byId.get(id)));
+ originalOptionSets.splice(0,originalOptionSets.length,...questions.map(q=>({o:[...q.o],a:q.a})));
+}
+function shuffleFreshOptions(){
+ questions.forEach((q,i)=>{
+  const original=originalOptionSets[i];
+  const correctText=original.o[original.a];
+  const shuffled=[...original.o];
+  for(let j=shuffled.length-1;j>0;j--){
+   const k=Math.floor(Math.random()*(j+1));
+   [shuffled[j],shuffled[k]]=[shuffled[k],shuffled[j]];
+  }
+  q.o=shuffled;
+  q.a=shuffled.indexOf(correctText);
+ });
+}
+function restoreOptionOrders(optionOrders){
+ if(!Array.isArray(optionOrders)||optionOrders.length!==questions.length)return;
+ optionOrders.forEach((saved,i)=>{
+  if(saved&&Array.isArray(saved.o)&&saved.o.length===originalOptionSets[i].o.length&&
+     saved.o.every(x=>originalOptionSets[i].o.includes(x))&&
+     Number.isInteger(saved.a)&&saved.a>=0&&saved.a<saved.o.length&&
+     saved.o[saved.a]===originalOptionSets[i].o[originalOptionSets[i].a]){
+   questions[i].o=[...saved.o];
+   questions[i].a=saved.a;
+  }
+ });
+}
+const $=s=>document.querySelector(s),letters=["A","B","C","D"];
+function optionLabel(op){
+ const parts=String(op).split("|||");
+ if(language==="bengali")return parts[1]||parts[0];
+ if(language==="english")return parts[0];
+ return parts.length>1?`${parts[0]} / ${parts[1]}`:parts[0];
+}
+let answers=Array(questions.length).fill(null),burned=Array(questions.length).fill(false),review=Array(questions.length).fill(false),viewed=Array(questions.length).fill(false),times=Array(questions.length).fill(0),expired=Array(questions.length).fill(false),started=false,submitted=false,untimedMode=false,selectedMode="timed",remaining=30,stageSeconds=30,questionRemaining=Array(questions.length).fill(30),lastTick=Date.now(),difficulty="medium",language="bilingual",activeQ=0,currentQuestion=0,observer=null,soundOn=true,audioCtx=null,timerId=null,modalAction=null;
+let notebook=loadNotebook();
+function loadAttempt(){try{return JSON.parse(localStorage.getItem(TEST_KEY+"|attempt")||"null")}catch(e){return null}}
+function saveAttempt(){if(submitted)return;try{localStorage.setItem(TEST_KEY+"|attempt",JSON.stringify({answers,burned,review,viewed,times,expired,remaining:Math.max(0,Number(remaining)||0),stageSeconds,questionRemaining,started,untimedMode,difficulty,language,currentQuestion,questionOrder:questions.map(q=>q._sourceIndex),optionOrders:questions.map(q=>({o:[...q.o],a:q.a}))}))}catch(e){}}
+function restoreAttempt(){
+ const a=loadAttempt();
+ if(!a||!Array.isArray(a.answers)||a.answers.length!==questions.length)return;
+ 
+ answers=a.answers;
+ burned=Array.isArray(a.burned)?a.burned:burned;
+ review=Array.isArray(a.review)?a.review:review;
+ viewed=Array.isArray(a.viewed)?a.viewed:viewed;
+ times=Array.isArray(a.times)&&a.times.length===questions.length?a.times:times;
+ expired=Array.isArray(a.expired)&&a.expired.length===questions.length?a.expired:expired;
+ stageSeconds=[30,60].includes(Number(a.stageSeconds))?Number(a.stageSeconds):30; questionRemaining=Array.isArray(a.questionRemaining)&&a.questionRemaining.length===questions.length?a.questionRemaining:Array(questions.length).fill(stageSeconds); remaining=Math.max(0,Number(questionRemaining[currentQuestion])||0);
+ difficulty="medium";
+ untimedMode=!!a.untimedMode;
+ selectedMode=untimedMode?"unlimited":(Number(a.stageSeconds)===60?"stage60":"stage30");
+ language=a.language||"bilingual";
+ currentQuestion=Math.max(0,Math.min(questions.length-1,Number(a.currentQuestion)||0));
+ $("#levelSelect").value=difficulty;
+ confirmedLevel=difficulty;
+ $("#languageSelect").value=language;
+ $("#liveLanguageSelect").value=language;
+ updateSetupPreview();
+ started=false;
+ submitted=false;
+ if(a.started&&(untimedMode||remaining>0)){
+  $("#startBtn").textContent="Resume Exam";
+  $("#startPanel p").textContent="A previous attempt was saved on this browser. Tap Resume Exam to continue.";
+ }
+}
+const NOTEBOOK_KEY=TEST_KEY+"|mistakes-only-v2";
+function loadNotebook(){
+ try{
+  const saved=JSON.parse(localStorage.getItem(NOTEBOOK_KEY)||"{}");
+  if(!saved||typeof saved!=="object"||Array.isArray(saved))return{};
+  return Object.fromEntries(Object.entries(saved).filter(([key,item])=>
+   item&&item.question&&Array.isArray(item.question.o)&&
+   Number.isInteger(item.selected)&&Number.isInteger(item.correct)&&
+   item.selected!==item.correct
+  ));
+ }catch(e){return{}}
+}
+function saveNotebook(){
+ try{
+  const mistakes=Object.fromEntries(Object.entries(notebook).filter(([key,item])=>
+   item&&item.question&&Array.isArray(item.question.o)&&
+   Number.isInteger(item.selected)&&Number.isInteger(item.correct)&&
+   item.selected!==item.correct
+  ));
+  notebook=mistakes;
+  localStorage.setItem(NOTEBOOK_KEY,JSON.stringify(mistakes));
+ }catch(e){}
+}
+function applyBurnVisual(card){
+ if(!card)return;
+ card.classList.add("burned-out");
+ const overlay=document.createElement("div");
+ overlay.className="burn-overlay";
+ overlay.setAttribute("aria-hidden","true");
+ const flames=Array.from({length:16},(_,n)=>{
+  const x=(n*37+7)%96,size=20+((n*11)%22),bottom=-4+((n*13)%34);
+  const duration=2.2+((n*7)%15)/10,delay=-((n*9)%22)/10;
+  return `<span class="flame" style="--x:${x}%;--size:${size}px;--bottom:${bottom}px;--duration:${duration}s;--delay:${delay}s">🔥</span>`;
+ }).join("");
+ const embers=Array.from({length:8},(_,n)=>{
+  const x=(n*43+13)%98,bottom=(n*17)%32,duration=2.2+((n*5)%10)/10,delay=-((n*3)%14)/10;
+  return `<i class="ember" style="--x:${x}%;--bottom:${bottom}px;--duration:${duration}s;--delay:${delay}s"></i>`;
+ }).join("");
+ overlay.innerHTML='<div class="heat"></div>'+flames+embers;
+ card.appendChild(overlay);
+ card.querySelectorAll(".option,.qactions button").forEach(el=>{el.disabled=true;});
+ if("IntersectionObserver" in window){
+  const observer=new IntersectionObserver(entries=>entries.forEach(entry=>overlay.classList.toggle("paused",!entry.isIntersecting)),{threshold:0.01});
+  observer.observe(card);
+  card._burnObserver=observer;
+ }
+}
+function render(){
+ $("#questions").innerHTML=questions.map((q,i)=>`<article class="qcard" id="q${i}" data-index="${i}"><div class="qtop"><div class="qmeta"><span class="qnum">QUESTION ${i+1}</span><span class="tag">${q.topic} · ${q.sub}</span><span class="timebadge" id="tb${i}">◷ 0s</span></div><div class="qactions"><button class="mini reviewbtn" data-review="${i}">⚑ Review</button><button class="mini" data-clear="${i}">Clear</button><button class="mini" data-shot="${i}">▧ Screenshot</button><button class="mini solution" data-solution="${i}">View Solution</button></div></div><div class="question">${language==="bengali"?q.bn:q.q}</div>${language==="bilingual"?`<p class="bn">${q.bn}</p>`:""}<div class="options">${q.o.map((op,j)=>{let shown=optionLabel(op);return `<button class="option" data-q="${i}" data-a="${j}"><span class="letter">${letters[j]}</span><span>${shown}</span></button>`}).join("")}</div><div class="solutionbox" id="sol${i}"><strong>Correct answer: ${letters[q.a]}. ${optionLabel(q.o[q.a])}</strong><br>${language==="bengali"?(q.eBn||q.e):language==="bilingual"?q.e+"<br><span class=\"bn\">"+(q.eBn||"")+"</span>":q.e}</div></article>`).join("");
+ $("#questions").insertAdjacentHTML("beforeend",`<div class="question-nav" aria-label="Question navigation"><button type="button" class="prev-question" id="prevQuestion">← Previous</button><button type="button" class="next-question" id="nextQuestion">Next Question →</button></div>`);
+ $("#palette").innerHTML=questions.map((q,i)=>`<button class="pal" data-go="${i}" id="p${i}">${i+1}</button>`).join("");
+ burned.forEach((isBurned,i)=>{if(isBurned)applyBurnVisual($("#q"+i));});
+ viewed.forEach((isViewed,i)=>{if(isViewed){const box=$("#sol"+i);if(box)box.classList.add("show");}});
+ updateUI();setupObserver();
+}
+function updateLiveScore(){
+ let correct=0,wrong=0,score=0;
+ questions.forEach((q,i)=>{if(viewed[i]||answers[i]===null)return;if(answers[i]===q.a){correct++;score+=1}else{wrong++;score-=.25}});
+ const el=$("#liveScore");if(el)el.textContent=`Score: ${score.toFixed(1)}`;
+ return {correct,wrong,score};
+}
+function updateUI(){
+ let n=answers.filter((a,i)=>a!==null&&!viewed[i]&&!expired[i]).length,done=questions.filter((q,i)=>answers[i]!==null||viewed[i]||burned[i]||expired[i]).length;
+ $("#count").textContent=`${n} answered · ${done}/${questions.length} completed`;$("#progress").style.width=(done/questions.length*100)+"%";updateQuestionClock();
+ updateLiveScore();
+ questions.forEach((q,i)=>{let p=$("#p"+i);if(!p)return;p.className="pal"+(expired[i]?" expired":burned[i]?" burned":viewed[i]?" viewed":answers[i]!==null?" answered":"")+(review[i]&&!viewed[i]?" review":"");p.disabled=submitted;let card=$("#q"+i);if(card){card.classList.toggle("active-question",i===currentQuestion);card.querySelectorAll(".option").forEach((b,j)=>{b.classList.toggle("selected",answers[i]===j);b.classList.toggle("feedback-correct",answers[i]!==null&&j===answers[i]&&answers[i]===q.a);b.classList.toggle("feedback-wrong",answers[i]!==null&&j===answers[i]&&answers[i]!==q.a);b.disabled=submitted||viewed[i]||expired[i]||answers[i]!==null;});let rb=card.querySelector(".reviewbtn");if(rb){rb.classList.toggle("active",review[i]);rb.textContent=review[i]?"⚑ Marked":"⚑ Review";}card.querySelectorAll("[data-clear],[data-review],[data-shot],[data-solution]").forEach(b=>b.disabled=submitted||(viewed[i]&&b.hasAttribute("data-clear"))||(answers[i]!==null&&(b.hasAttribute("data-clear")||b.hasAttribute("data-solution"))));}let t=$("#tb"+i);if(t)t.textContent=expired[i]?"⏱ Time expired": "◷ "+formatTime(times[i]);});
+ const prev=$("#prevQuestion"),next=$("#nextQuestion");if(prev)prev.disabled=findNextAvailable(currentQuestion,-1)<0||submitted;if(next){next.disabled=findNextAvailable(currentQuestion,1)<0||submitted;const answered=answers[currentQuestion]!==null||viewed[currentQuestion]||burned[currentQuestion];next.classList.toggle("ready",answered&&!next.disabled);next.textContent="Next Question →";}
+}
+function formatTime(s){return s<60?Math.floor(s)+"s":Math.floor(s/60)+"m "+Math.floor(s%60)+"s"}
+function setupObserver(){
+ if(observer)observer.disconnect();
+ // Keep IntersectionObserver only as a lightweight wake-up signal.
+ if("IntersectionObserver"in window){
+  observer=new IntersectionObserver(()=>{activeQ=findMostVisibleQuestion()},{threshold:[0,.1,.25,.5,.75,1]});
+  document.querySelectorAll(".qcard").forEach(c=>observer.observe(c));
+ }
+ window.addEventListener("scroll",()=>{if(!document.hidden)activeQ=findMostVisibleQuestion()},{passive:true});
+ window.addEventListener("resize",()=>{activeQ=findMostVisibleQuestion()},{passive:true});
+ activeQ=findMostVisibleQuestion();
+}
+function findMostVisibleQuestion(){
+ const cards=document.querySelectorAll(".qcard");
+ const vh=window.innerHeight||document.documentElement.clientHeight;
+ let bestIndex=activeQ,bestArea=0;
+ cards.forEach(card=>{
+  const r=card.getBoundingClientRect();
+  const visibleH=Math.max(0,Math.min(r.bottom,vh)-Math.max(r.top,0));
+  const visibleW=Math.max(0,Math.min(r.right,window.innerWidth)-Math.max(r.left,0));
+  const area=visibleH*visibleW;
+  if(area>bestArea){bestArea=area;bestIndex=Number(card.dataset.index)}
+ });
+ return bestIndex;
+}
+function beep(freq=650,dur=.07,type="sine"){if(!soundOn)return;try{audioCtx=audioCtx||new(window.AudioContext||window.webkitAudioContext)();let o=audioCtx.createOscillator(),g=audioCtx.createGain();o.type=type;o.frequency.value=freq;g.gain.setValueAtTime(.07,audioCtx.currentTime);g.gain.exponentialRampToValueAtTime(.001,audioCtx.currentTime+dur);o.connect(g);g.connect(audioCtx.destination);o.start();o.stop(audioCtx.currentTime+dur)}catch(e){}}
+
+function playButtonSound(el){
+ if(!soundOn||!el)return;
+ let id=el.id||"", key="";
+ if(el.dataset.q!==undefined){return;} // Answer selection has its own correct/incorrect sound.
+ if(el.dataset.go!==undefined){key="palette"}
+ else if(el.id==="prevQuestion"){key="previous"}
+ else if(el.id==="nextQuestion"){key="next"}
+ else if(el.id==="submitBtn"||el.id==="confirmModal"){key="submit"}
+ else if(el.id==="paletteToggle"){key="paletteToggle"}
+ else if(el.id==="darkBtn"){key="theme"}
+ else if(el.id==="soundBtn"){key="sound"}
+ else if(el.id==="fullBtn"){key="fullscreen"}
+ else if(el.id==="startBtn"||el.id==="setupStart"){key="start"}
+ else if(el.id==="startNewBtn"||el.id==="restartBtn"){key="restart"}
+ else if(el.id==="setupCancel"||el.id==="cancelModal"||el.id==="levelRethink"){key="cancel"}
+ else if(el.id==="levelAccept"){key="confirm"}
+ else if(el.dataset.review!==undefined){key="review"}
+ else if(el.dataset.clear!==undefined){key="clear"}
+ else if(el.dataset.shot!==undefined){key="screenshot"}
+ else if(el.dataset.solution!==undefined){key="solution"}
+ else if(el.dataset.burn!==undefined){key="burn"}
+ else if(el.dataset.toggle){key="toggle"}
+ else if(el.id==="retakeBtn"||el.id==="retakeNext"){key="retake"}
+ else if(el.id==="clearNotebook"){key="delete"}
+ else if(el.classList.contains("printbtn")){key="print"}
+ else if(el.classList.contains("primary")){key="primary"}
+ else if(el.classList.contains("secondary")){key="secondary"}
+ else {key="generic:"+id+":"+el.textContent.trim().slice(0,18)}
+ const presets={
+  palette:{f:520,t:"sine",d:.055},previous:{f:390,t:"triangle",d:.07},
+  next:{f:740,t:"sine",d:.075},submit:{f:260,t:"sawtooth",d:.13},
+  paletteToggle:{f:610,t:"triangle",d:.06},theme:{f:470,t:"sine",d:.08},
+  sound:{f:880,t:"sine",d:.05},fullscreen:{f:680,t:"triangle",d:.07},
+  start:{f:660,t:"sine",d:.12},restart:{f:330,t:"sawtooth",d:.1},
+  cancel:{f:300,t:"triangle",d:.07},confirm:{f:790,t:"sine",d:.09},
+  review:{f:570,t:"triangle",d:.07},clear:{f:350,t:"sawtooth",d:.07},
+  screenshot:{f:1000,t:"square",d:.045},solution:{f:550,t:"sine",d:.1},
+  burn:{f:180,t:"sawtooth",d:.16},toggle:{f:620,t:"triangle",d:.06},
+  retake:{f:760,t:"sine",d:.09},delete:{f:220,t:"sawtooth",d:.12},
+  print:{f:920,t:"square",d:.06},primary:{f:700,t:"sine",d:.07},
+  secondary:{f:430,t:"triangle",d:.06}
+ };
+ let cfg=presets[key];
+ if(!cfg){
+  let hash=0;for(let i=0;i<key.length;i++)hash=(hash*31+key.charCodeAt(i))>>>0;
+  cfg={f:420+(hash%520),t:["sine","triangle","square"][hash%3],d:.055};
+ }
+ try{
+  audioCtx=audioCtx||new(window.AudioContext||window.webkitAudioContext)();
+  if(audioCtx.state==="suspended")audioCtx.resume();
+  const o=audioCtx.createOscillator(),g=audioCtx.createGain();
+  o.type=cfg.t;o.frequency.setValueAtTime(cfg.f,audioCtx.currentTime);
+  g.gain.setValueAtTime(.045,audioCtx.currentTime);
+  g.gain.exponentialRampToValueAtTime(.001,audioCtx.currentTime+cfg.d);
+  o.connect(g);g.connect(audioCtx.destination);o.start();o.stop(audioCtx.currentTime+cfg.d);
+ }catch(e){}
+}
+document.addEventListener("click",e=>{
+ const button=e.target.closest("button");
+ if(button&&!button.disabled)playButtonSound(button);
+});
+function updateSetupPreview(){
+ if(selectedMode==="unlimited"){
+  $("#timePreview").textContent="∞";
+  $("#timePerQuestion").textContent="No time limit";
+  $("#levelHint").textContent="Unlimited practice: take as much time as you need. No countdown or automatic advancement.";
+ }else{
+  const sec=selectedMode==="stage60"?60:30;
+  $("#timePreview").textContent=sec+" sec";
+  $("#timePerQuestion").textContent=sec+" seconds per question";
+  $("#levelHint").textContent="Each question gets its own "+sec+"-second countdown. On timeout, the test moves to the next question.";
+ }
+}
+function setPracticeMode(mode){
+ selectedMode=["stage30","stage60","unlimited"].includes(mode)?mode:"stage30";
+ untimedMode=selectedMode==="unlimited";
+ stageSeconds=selectedMode==="stage60"?60:30;
+ $("#timedModeBtn").classList.toggle("active",selectedMode==="stage30");
+ $("#untimedModeBtn").classList.toggle("active",selectedMode==="stage60");
+ $("#unlimitedModeBtn").classList.toggle("active",untimedMode);
+ $("#timedModeBtn").setAttribute("aria-pressed",String(selectedMode==="stage30"));
+ $("#untimedModeBtn").setAttribute("aria-pressed",String(selectedMode==="stage60"));
+ $("#unlimitedModeBtn").setAttribute("aria-pressed",String(untimedMode));
+ $("#timepreviewWrap").classList.toggle("hidden",untimedMode);
+ $("#setupLanguageLabel").classList.remove("hidden");
+ $("#languageSelect").classList.remove("hidden");
+ updateSetupPreview();
+}
+function openSetup(){
+ if(started)return;
+ const saved=loadAttempt();
+ const resumable=!!(saved&&saved.started&&Array.isArray(saved.answers)&&saved.answers.length===questions.length&&Array.isArray(saved.questionRemaining));
+ setPracticeMode(resumable?(saved.untimedMode?"unlimited":(Number(saved.stageSeconds)===60?"stage60":"stage30")):"stage30");
+ $("#setupModal").classList.add("show");$("#setupModal").setAttribute("aria-hidden","false");updateSetupPreview()
+}
+function start(){
+ if(started)return;
+ const saved=loadAttempt();
+ const resuming=!!(saved&&saved.started&&Array.isArray(saved.answers)&&saved.answers.length===questions.length&&Array.isArray(saved.questionRemaining));
+ if(!resuming){
+  stageSeconds=selectedMode==="stage60"?60:30;
+  untimedMode=selectedMode==="unlimited";
+  expired=Array(questions.length).fill(false);
+  questionRemaining=Array(questions.length).fill(stageSeconds);
+  remaining=stageSeconds;
+  answers=Array(questions.length).fill(null);
+  burned=Array(questions.length).fill(false);
+  review=Array(questions.length).fill(false);
+  viewed=Array(questions.length).fill(false);
+  times=Array(questions.length).fill(0);
+  currentQuestion=0;
+ }else{
+  stageSeconds=[30,60].includes(Number(saved.stageSeconds))?Number(saved.stageSeconds):30;
+  untimedMode=!!saved.untimedMode;
+  selectedMode=untimedMode?"unlimited":(stageSeconds===60?"stage60":"stage30");
+  expired=Array.isArray(saved.expired)&&saved.expired.length===questions.length?saved.expired:expired;
+  questionRemaining=saved.questionRemaining;
+  answers=saved.answers;
+  burned=Array.isArray(saved.burned)&&saved.burned.length===questions.length?saved.burned:burned;
+  review=Array.isArray(saved.review)&&saved.review.length===questions.length?saved.review:review;
+  viewed=Array.isArray(saved.viewed)&&saved.viewed.length===questions.length?saved.viewed:viewed;
+  times=Array.isArray(saved.times)&&saved.times.length===questions.length?saved.times:times;
+  currentQuestion=Math.max(0,Math.min(questions.length-1,Number(saved.currentQuestion)||0));
+  remaining=Math.max(0,Number(questionRemaining[currentQuestion])||0);
+ }
+ language=resuming?(saved.language||"bilingual"):($("#languageSelect").value||"bilingual");
+ $("#liveLanguageSelect").value=language;
+ $("#liveLanguageWrap").classList.remove("hidden");
+ if(remaining<=0){remaining=0;autoAdvanceStage();if(submitted)return;}
+ render();
+ started=true;
+ updateLiveScore();
+ updateQuestionClock();
+ $("#setupModal").classList.remove("show");
+ $("#setupModal").setAttribute("aria-hidden","true");
+ $("#startPanel").classList.add("hidden");
+ $("#examLayout").classList.remove("hidden");
+ $("#submitBtn").classList.remove("hidden");
+ $("#submitBtn").disabled=false;
+ $("#startBtn").disabled=true;
+ $("#startBtn").textContent="Stage Mode Started";
+ lastTick=Date.now();
+ activeQ=currentQuestion;
+ clearInterval(timerId);
+ timerId=setInterval(tick,100);
+ beep(520,.12);
+ saveAttempt();
+ window.scrollTo({top:0,behavior:"smooth"});
+}
+function findNextPending(from){
+ for(let k=1;k<=questions.length;k++){
+  const i=(from+k+questions.length)%questions.length;
+  if(!expired[i]&&answers[i]===null&&!viewed[i]&&!burned[i])return i;
+ }
+ return -1;
+}
+function findNextAvailable(from,dir=1){
+ const i=from+dir;
+ return i>=0&&i<questions.length?i:-1;
+}
+function updateQuestionClock(){
+ if(untimedMode){
+  $("#timer").textContent="∞";
+  $("#timer").classList.remove("warn");
+  $("#timerLabel").textContent=`Question ${currentQuestion+1} of ${questions.length} · Unlimited time`;
+  return;
+ }
+ const sec=Math.ceil(remaining);
+ $("#timer").textContent=`00:${String(sec).padStart(2,"0")}`;
+ $("#timer").classList.toggle("warn",remaining<=10);
+ $("#timerLabel").textContent=`Question ${currentQuestion+1} of ${questions.length} · ${stageSeconds}s per question`;
+}
+function accountElapsed(now=Date.now()){
+ const delta=Math.max(0,(now-lastTick)/1000);
+ if(started&&!submitted&&!document.hidden){
+  times[currentQuestion]=(Number(times[currentQuestion])||0)+delta;
+  if(!untimedMode){
+   questionRemaining[currentQuestion]=Math.max(0,(Number(questionRemaining[currentQuestion])||0)-delta);
+   remaining=questionRemaining[currentQuestion];
+  }
+  const badge=$("#tb"+currentQuestion);
+  if(badge)badge.textContent="◷ "+formatTime(times[currentQuestion]);
+ }
+ lastTick=now;
+ return delta;
+}
+function autoAdvanceStage(){
+ if(submitted)return;
+ expired[currentQuestion]=true;
+ questionRemaining[currentQuestion]=0;
+ remaining=0;
+ beep(880,.12,"sine");
+ try{if(navigator.vibrate)navigator.vibrate([70,35,100]);}catch(e){}
+ if(currentQuestion>=questions.length-1){
+  saveAttempt();
+  submit(true);
+  return;
+ }
+ currentQuestion++;
+ activeQ=currentQuestion;
+ remaining=Math.max(0,Number(questionRemaining[currentQuestion])||stageSeconds);
+ if(remaining<=0)remaining=stageSeconds;
+ questionRemaining[currentQuestion]=remaining;
+ lastTick=Date.now();
+ render();
+ updateQuestionClock();
+ saveAttempt();
+ window.scrollTo({top:0,behavior:"smooth"});
+}
+function timeExpired(){
+ if(untimedMode||remaining>0||submitted)return false;
+ autoAdvanceStage();
+ return true;
+}
+function moveToQuestion(i){
+ if(i<0||i>=questions.length||submitted||expired[i])return;
+ if(started){
+  accountElapsed();
+  if(timeExpired())return;
+ }
+ currentQuestion=i;
+ activeQ=i;
+ remaining=untimedMode?0:Math.max(0,Number(questionRemaining[i])||0);
+ if(!untimedMode&&remaining<=0&&!expired[i]){remaining=stageSeconds;questionRemaining[i]=stageSeconds;}
+ lastTick=Date.now();
+ updateUI();
+ updateQuestionClock();
+ saveAttempt();
+ window.scrollTo({top:0,behavior:"smooth"});
+}
+function tick(){
+ if(started&&!submitted&&!document.hidden){
+  accountElapsed();
+  if(timeExpired())return;
+ }
+ updateQuestionClock();
+ saveAttempt();
+}
+
+document.addEventListener("visibilitychange",()=>{
+ // Discard the hidden interval so it is never added to a question's time.
+ lastTick=Date.now();
+ if(!document.hidden)activeQ=findMostVisibleQuestion();
+});
+function showModal(title,msg,yes,cancelLabel="Cancel"){ $("#modalTitle").textContent=title;$("#modalText").textContent=msg;$("#confirmModal").textContent=yes.label||"Confirm";$("#cancelModal").textContent=cancelLabel;modalAction=yes.fn;$("#modal").classList.add("show")}
+$("#cancelModal").onclick=()=>$("#modal").classList.remove("show");
+$("#confirmModal").onclick=()=>{let fn=modalAction;$("#modal").classList.remove("show");if(fn)fn()};
+function submit(auto=false){
+ if(submitted)return;
+ if(!auto){showModal("Submit exam?","Are you sure you want to submit? You will not be able to change your answers.",{label:"Submit exam",fn:()=>finish()});return;}
+ const modal=$("#modal"),cancel=$("#cancelModal"),confirm=$("#confirmModal");
+ $("#modalTitle").textContent="⏰ Time is up!";
+ $("#modalText").textContent="The total test time has ended. Your test is being submitted automatically…";
+ cancel.style.display="none";confirm.style.display="none";
+ modal.classList.add("auto-submit-modal","show");
+ beep(740,.12,"sine");setTimeout(()=>beep(920,.18,"sine"),150);
+ setTimeout(()=>{cancel.style.display="";confirm.style.display="";modal.classList.remove("auto-submit-modal");if(!submitted)finish();},1900);
+}
+function finish(){submitted=true;try{localStorage.removeItem(TEST_KEY+"|attempt")}catch(e){}clearInterval(timerId);if(observer)observer.disconnect();beep(420,.16);$("#startPanel").classList.add("hidden");$("#examLayout").classList.add("hidden");$("#results").style.display="block";$("#submitBtn").disabled=true;calculateResult();window.scrollTo({top:0,behavior:"smooth"})}
+function calculateResult(){
+ let correct=0,wrong=0,unanswered=0,score=0,attempted=0;
+ questions.forEach((q,i)=>{if(viewed[i]){unanswered++;return}if(answers[i]===null){unanswered++;return}attempted++;if(answers[i]===q.a){correct++;score+=1}else{wrong++;score-=.25;let old=notebook[i]||{attemptCount:0};notebook[i]={question:q,selected:answers[i],correct:q.a,explanation:q.e,attemptCount:old.attemptCount+1,lastAttempt:new Date().toLocaleString()}}});
+ saveNotebook();let totalTime=times.reduce((a,b)=>a+b,0),avg=totalTime/questions.length,accuracy=attempted?correct/attempted*100:0,attemptRate=attempted/questions.length*100;
+ $("#score").textContent=`${score.toFixed(1)} / ${questions.length}`;$("#resultline").textContent=`${correct} correct • ${wrong} incorrect • ${unanswered} unanswered or solution-viewed`;
+ let fastest=Math.min(...times),slowest=Math.max(...times);
+ $("#metrics").innerHTML=[["Correct",correct],["Incorrect",wrong],["Unanswered / timed out",unanswered],["Solution viewed",viewed.filter(Boolean).length],["Accuracy",accuracy.toFixed(1)+"%"],["Attempt rate",attemptRate.toFixed(1)+"%"],["Time taken",formatTime(totalTime)],["Avg / question",formatTime(avg)],["Fastest",formatTime(fastest)],["Slowest",formatTime(slowest)]].map(x=>`<div class="metric"><b>${x[1]}</b><span>${x[0]}</span></div>`).join("");
+ let topics={};questions.forEach((q,i)=>{let t=topics[q.topic]||{attempted:0,correct:0,incorrect:0};if(!viewed[i]&&answers[i]!==null){t.attempted++;if(answers[i]===q.a)t.correct++;else t.incorrect++}topics[q.topic]=t});
+ let entries=Object.entries(topics).map(([name,t])=>({name,...t,accuracy:t.attempted?t.correct/t.attempted*100:0}));let ranked=entries.filter(t=>t.attempted).sort((a,b)=>b.accuracy-a.accuracy);
+ $("#topicStats").innerHTML=`<table><thead><tr><th>Topic</th><th>Attempted</th><th>Correct</th><th>Incorrect</th><th>Accuracy</th></tr></thead><tbody>${entries.map(t=>`<tr><td>${t.name}</td><td>${t.attempted}</td><td>${t.correct}</td><td>${t.incorrect}</td><td>${t.accuracy.toFixed(0)}%</td></tr>`).join("")}</tbody></table><p style="font-size:11px;color:var(--muted)">Strongest: ${ranked[0]?.name||"—"}${ranked.length>1?" • Weakest: "+ranked[ranked.length-1].name:""}</p>`;
+ $("#timeStats").innerHTML=`<table><thead><tr><th>Q</th><th>Time</th><th>Status</th></tr></thead><tbody>${questions.map((q,i)=>({i,t:times[i]})).sort((a,b)=>b.t-a.t).map(x=>`<tr><td>${x.i+1}</td><td>${formatTime(x.t)}</td><td>${status(x.i)}</td></tr>`).join("")}</tbody></table>`;
+ $("#answerReview").innerHTML=questions.map((q,i)=>`<div class="reviewrow"><b>Q${i+1}. ${q.q}</b><div style="color:var(--muted)">${q.bn}</div><div>Selected: ${answers[i]===null?"Not answered":letters[answers[i]]+". "+optionLabel(q.o[answers[i]])} • Correct: ${letters[q.a]}. ${optionLabel(q.o[q.a])}</div><div class="status ${viewed[i]?"viewed":answers[i]===null?"unanswered":answers[i]===q.a?"correct":"incorrect"}">${status(i)}</div><div style="color:var(--muted);margin-top:3px">${q.e}</div></div>`).join("");
+ renderNotebook();
+}
+function status(i){return expired[i]?"Time expired (0 marks)":viewed[i]?"Solution viewed (0 marks)":burned[i]?"Skipped/locked (0 marks)":answers[i]===null?"Unanswered":answers[i]===questions[i].a?"Correct":"Incorrect"}
+function renderNotebook(){
+ const items=Object.entries(notebook).filter(([key,item])=>
+  item&&item.question&&Array.isArray(item.question.o)&&
+  Number.isInteger(item.selected)&&Number.isInteger(item.correct)&&
+  item.selected!==item.correct
+ );
+ $("#notebookList").innerHTML=items.length
+  ?items.map(([i,item])=>`<div class="notebookitem"><b>Q${Number(i)+1} • ${item.question.topic}</b><br>${item.question.q}<br>Selected: ${letters[item.selected]} • Correct: ${letters[item.correct]} • Attempts: ${item.attemptCount||1}<br><span style="color:var(--muted)">Last attempt: ${item.lastAttempt||"—"}</span><br>${item.explanation||""}</div>`).join("")
+  :"<p style='font-size:12px;color:var(--muted)'>No mistakes recorded yet. Only incorrectly answered questions will appear here.</p>";
+}
+function showRetake(){
+ let entries=Object.entries(notebook).filter(([key,item])=>item&&item.question&&Array.isArray(item.question.o)&&Number.isInteger(item.question.a)&&Number.isInteger(item.selected)&&Number.isInteger(item.correct)&&item.selected!==item.correct);
+ let area=$("#retakeArea");
+ if(!entries.length){area.innerHTML="<p>No incorrect questions to retake yet. Complete and submit the test with at least one incorrect answer first.</p>";area.scrollIntoView({behavior:"smooth",block:"nearest"});return}
+ let idx=0;
+ function draw(){
+  if(idx>=entries.length){area.innerHTML="<h4>Retake complete</h4><p>Correctly answered items have been removed from your notebook.</p>";renderNotebook();area.scrollIntoView({behavior:"smooth",block:"nearest"});return}
+  const [key,item]=entries[idx],q=item.question;
+  area.innerHTML=`<div class="section open" style="margin-top:12px"><h3>Retake ${idx+1} of ${entries.length} • ${q.topic||"Review"}</h3><b>${q.q}</b><p class="bn">${q.bn||""}</p><div id="retakeOptions">${q.o.map((op,j)=>`<button type="button" class="retakeopt" data-ra="${j}">${letters[j]}. ${optionLabel(op)}</button>`).join("")}</div><div class="feedback" id="retakeFeedback" aria-live="polite"></div><div id="retakeExplain" style="font-size:12px;color:var(--muted);margin-top:5px"></div><button type="button" class="primary hidden" id="retakeNext">Next question</button></div>`;
+  area.querySelectorAll("[data-ra]").forEach(b=>b.addEventListener("click",()=>{
+   if(b.disabled)return;
+   const answer=Number(b.dataset.ra),correct=answer===q.a;
+   area.querySelectorAll("[data-ra]").forEach(x=>x.disabled=true);
+   const feedback=area.querySelector("#retakeFeedback"),explain=area.querySelector("#retakeExplain"),next=area.querySelector("#retakeNext");
+   feedback.textContent=correct?"Correct! Removed from your mistake notebook.":"Not quite. This question will stay in your mistake notebook.";
+   feedback.style.color=correct?"var(--green)":"var(--red)";
+   explain.textContent=`Correct answer: ${letters[q.a]}. ${optionLabel(q.o[q.a])}. ${q.e||""}`;
+   if(correct){delete notebook[key];saveNotebook();beep(880,.15)}else{item.attemptCount=(item.attemptCount||0)+1;item.lastAttempt=new Date().toLocaleString();saveNotebook();beep(220,.2,"sawtooth")}
+   next.classList.remove("hidden");
+  }));
+  area.querySelector("#retakeNext").addEventListener("click",()=>{idx++;draw()});
+  area.scrollIntoView({behavior:"smooth",block:"nearest"});
+ }
+ draw();
+}
+$("#retakeBtn").addEventListener("click",showRetake);
+$("#clearNotebook").onclick=()=>showModal("Clear mistake notebook?","This permanently clears the notebook saved in this browser/device.",{label:"Clear notebook",fn:()=>{notebook={};saveNotebook();renderNotebook();$("#retakeArea").innerHTML=""}});
+function screenshot(i){let q=questions[i],scale=2,w=900,pad=44,canvas=document.createElement("canvas"),ctx=canvas.getContext("2d"),font='24px Arial';let lines=[];ctx.font=font;function wrap(text,max){let words=text.split(/\s+/),line="";let out=[];for(let word of words){let test=line?line+" "+word:word;if(ctx.measureText(test).width>max&&line){out.push(line);line=word}else line=test}if(line)out.push(line);return out}
+let qlines=wrap(q.q,w-pad*2),bnlines=wrap(q.bn,w-pad*2),olines=q.o.map((o,j)=>wrap(`${letters[j]}. ${optionLabel(o)}`,w-pad*2-30));let height=pad+34+34+qlines.length*34+bnlines.length*30+20+olines.reduce((s,l)=>s+l.length*32+12,0)+pad;
+canvas.width=w*scale;canvas.height=height*scale;ctx.scale(scale,scale);ctx.fillStyle="#ffffff";ctx.fillRect(0,0,w,height);ctx.fillStyle="#14243b";ctx.fillRect(0,0,w,78);ctx.fillStyle="#fff";ctx.font="bold 22px Arial";ctx.fillText("WBPSC CLERKSHIP • 200-QUESTION MOCK TEST",pad,34);ctx.font="15px Arial";ctx.fillText(`QUESTION ${i+1} | ${q.topic} • ${q.sub} | Time: ${formatTime(times[i])}`,pad,60);let y=120;ctx.fillStyle="#1c2938";ctx.font="bold 24px Arial";qlines.forEach(l=>{ctx.fillText(l,pad,y);y+=34});ctx.fillStyle="#526273";ctx.font="20px Arial";bnlines.forEach(l=>{ctx.fillText(l,pad,y);y+=30});y+=15;
+q.o.forEach((o,j)=>{let h=olines[j].length*32+12;ctx.strokeStyle=answers[i]===j?"#2878d0":"#d9e1ea";ctx.lineWidth=1.5;ctx.beginPath();ctx.roundRect(pad,y-22,w-pad*2,h,9);ctx.stroke();ctx.fillStyle="#1c2938";ctx.font="19px Arial";olines[j].forEach((l,k)=>ctx.fillText(l,pad+16,y+k*32));if(answers[i]===j){ctx.fillStyle="#2878d0";ctx.font="bold 14px Arial";ctx.fillText("SELECTED",w-pad-105,y+1)}y+=h+12});
+canvas.toBlob(blob=>{if(!blob)return;let url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download=`WBPSC_Clerkship_200Q_Q${i+1}.png`;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)},"image/png")}
+function carryTimeToNext(i){
+ const next=findNextPending(i);
+ if(next<0){submit(true);return;}
+ moveToQuestion(next);
+}
+$("#questions").addEventListener("click",e=>{let b=e.target.closest("button");if(!b)return;if(b.dataset.q!==undefined){
+ let i=+b.dataset.q,a=+b.dataset.a;
+ if(!started||submitted||i!==currentQuestion||viewed[i]||burned[i]||expired[i]||answers[i]!==null)return;
+ accountElapsed();
+ if(timeExpired())return;
+ answers[i]=a;
+ const correct=a===questions[i].a;
+ beep(correct?820:260,.09,correct?"sine":"triangle");
+ try{if(!correct&&navigator.vibrate)navigator.vibrate([45,35,70]);}catch(err){}
+ updateUI();saveAttempt();
+ setTimeout(()=>{if(!submitted&&currentQuestion===i)carryTimeToNext(i)},280)
+}else if(b.dataset.review!==undefined){let i=+b.dataset.review;if(submitted||viewed[i])return;review[i]=!review[i];updateUI()}else if(b.dataset.clear!==undefined){let i=+b.dataset.clear;if(submitted||viewed[i])return;answers[i]=null;updateUI()}else if(b.dataset.shot!==undefined){screenshot(+b.dataset.shot)}else if(b.dataset.solution!==undefined){let i=+b.dataset.solution;if(viewed[i])return;showModal("View solution?","Revealing the solution will lock this question. It will count as unanswered and earn zero marks.",{label:"Reveal solution",fn:()=>{let y=window.scrollY;viewed[i]=true;answers[i]=null;let box=$("#sol"+i);box.classList.add("show");updateUI();saveAttempt();const next=findNextPending(i);if(next>=0)moveToQuestion(next);else submit(true);}})}});
+$("#questions").addEventListener("click",e=>{
+ const b=e.target.closest("#prevQuestion,#nextQuestion");if(!b)return;
+ if(b.id==="prevQuestion"){
+  const prev=findNextAvailable(currentQuestion,-1);if(prev>=0)moveToQuestion(prev);
+ }else{
+  const next=findNextAvailable(currentQuestion,1);if(next>=0)moveToQuestion(next);
+ }
+});
+const paletteBox=$(".palettebox");
+const paletteButton=$("#paletteToggle");
+function setPaletteOpen(open){
+  paletteBox.classList.toggle("palette-open",open);
+  paletteButton.setAttribute("aria-expanded",String(open));
+  paletteButton.setAttribute("aria-label",open?"Close question palette":"Open question palette");
+  paletteButton.title=open?"Close question palette":"Open question palette";
+}
+$("#palette").addEventListener("click",e=>{
+  let b=e.target.closest("[data-go]");
+  if(b){
+    const target=Number(b.dataset.go);if(expired[target])return;moveToQuestion(target);
+    setPaletteOpen(false);
+  }
+});
+paletteButton.setAttribute("aria-expanded","false");
+paletteButton.addEventListener("click",()=>setPaletteOpen(!paletteBox.classList.contains("palette-open")));
+document.addEventListener("keydown",e=>{if(e.key==="Escape")setPaletteOpen(false)});
+document.addEventListener("click",e=>{
+  if(paletteBox.classList.contains("palette-open") &&
+     !paletteBox.contains(e.target) && !paletteButton.contains(e.target)){
+    setPaletteOpen(false);
+  }
+});
+let confirmedLevel=$("#levelSelect").value;
+const LEVEL_TEASERS={
+ noob:{emoji:"🌱",title:"Everyone starts somewhere!",message:"Let's build your momentum. Take your time and enjoy the challenge! 💪"},
+ medium:{emoji:"⚖️",title:"A balanced challenge!",message:"Show us what you've learned. Stay focused and trust your preparation! 🎯"},
+ pro:{emoji:"🔥",title:"Now things get serious!",message:"Bring your A-game. Accuracy and speed both matter! ⚡"},
+ superhuman:{emoji:"🧠",title:"Only your sharpest thinking will survive!",message:"Five minutes. Fifty questions. Are you ready for the ultimate challenge? 😈"}
+};
+function closeLevelConfirm(){ $("#levelConfirmModal").classList.remove("show");$("#levelConfirmModal").setAttribute("aria-hidden","true"); }
+function showLevelConfirm(level){let t=LEVEL_TEASERS[level]||LEVEL_TEASERS.medium;$("#levelConfirmEmoji").textContent=t.emoji;$("#levelConfirmTitle").textContent=t.title;$("#levelConfirmMessage").textContent=t.message;$("#levelConfirmModal").classList.add("show");$("#levelConfirmModal").setAttribute("aria-hidden","false");}
+$("#startBtn").onclick=openSetup;
+$("#timedModeBtn").onclick=()=>setPracticeMode("stage30");
+$("#untimedModeBtn").onclick=()=>setPracticeMode("stage60");
+$("#unlimitedModeBtn").onclick=()=>setPracticeMode("unlimited");
+function resetToLanding(){
+ clearInterval(timerId);timerId=null;
+ if(observer){observer.disconnect();observer=null}
+ try{localStorage.removeItem(TEST_KEY+"|attempt")}catch(e){}
+ answers=Array(questions.length).fill(null);
+ burned=Array(questions.length).fill(false);
+ review=Array(questions.length).fill(false);
+ viewed=Array(questions.length).fill(false);
+ times=Array(questions.length).fill(0);expired=Array(questions.length).fill(false);
+ started=false;submitted=false;untimedMode=selectedMode==="unlimited";stageSeconds=selectedMode==="stage60"?60:30;remaining=untimedMode?0:stageSeconds;questionRemaining=Array(questions.length).fill(stageSeconds);
+ activeQ=0;currentQuestion=0;lastTick=Date.now();
+ $("#results").style.display="none";
+ $("#examLayout").classList.add("hidden");
+ $("#submitBtn").classList.add("hidden");
+ $("#startPanel").classList.remove("hidden");
+ $("#startBtn").disabled=false;$("#startBtn").textContent="Start Exam";
+ $("#setupModal").classList.remove("show");$("#setupModal").setAttribute("aria-hidden","true");
+ $("#questions").innerHTML="";
+ updateQuestionClock();
+ window.scrollTo({top:0,behavior:"smooth"});
+}
+$("#startNewBtn").onclick=()=>{resetToLanding();openSetup()};
+$("#setupStart").onclick=start;$("#languageSelect").value="bilingual";$("#liveLanguageSelect").value="bilingual";$("#languageSelect").onchange=()=>{language=$("#languageSelect").value;$("#liveLanguageSelect").value=language;};$("#liveLanguageSelect").onchange=()=>{const y=window.scrollY;language=$("#liveLanguageSelect").value;$("#languageSelect").value=language;render();saveAttempt();requestAnimationFrame(()=>window.scrollTo(0,y));};$("#setupCancel").onclick=()=>{$("#setupModal").classList.remove("show");$("#setupModal").setAttribute("aria-hidden","true")};
+$("#levelSelect").onchange=()=>{updateSetupPreview();showLevelConfirm($("#levelSelect").value)};
+$("#levelAccept").onclick=()=>{confirmedLevel=$("#levelSelect").value;closeLevelConfirm();};
+$("#levelRethink").onclick=()=>{$("#levelSelect").value=confirmedLevel;updateSetupPreview();closeLevelConfirm();};
+$("#levelConfirmModal").addEventListener("click",e=>{if(e.target===$("#levelConfirmModal")){$("#levelSelect").value=confirmedLevel;updateSetupPreview();closeLevelConfirm();}});$("#submitBtn").addEventListener("click",e=>{e.preventDefault();if(started&&!submitted)finish();});$("#darkBtn").onclick=()=>{document.body.classList.toggle("dark");$("#darkBtn").textContent=document.body.classList.contains("dark")?"☀":"◐"};
+$("#soundBtn").onclick=()=>{soundOn=!soundOn;$("#soundBtn").textContent=soundOn?"🔊":"🔇";$("#soundBtn").title=soundOn?"Sound on":"Sound off"};
+$("#fullBtn").onclick=async()=>{try{if(!document.fullscreenElement){await document.documentElement.requestFullscreen()}else await document.exitFullscreen()}catch(e){alert("Full screen is not supported by this browser.")}};
+document.addEventListener("fullscreenchange",()=>$("#fullBtn").textContent=document.fullscreenElement?"⤢":"⛶");
+document.querySelectorAll("[data-toggle]").forEach(btn=>btn.addEventListener("click",()=>{
+ const panel=document.getElementById(btn.dataset.toggle);
+ if(!panel)return;
+ const opening=!panel.classList.contains("open");
+ panel.classList.toggle("open",opening);
+ btn.classList.toggle("active",opening);
+ if(opening)panel.scrollIntoView({behavior:"smooth",block:"start"});
+}));
+$("#restartBtn").onclick=()=>{resetToLanding();};
+restoreAttempt();render();
+
+</script>
+</body>
+</html>
