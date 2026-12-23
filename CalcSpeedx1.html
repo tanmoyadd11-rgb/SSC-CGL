@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Multiplication Speed Mock Test</title>
+<style>
+:root{--ink:#18213b;--muted:#68738d;--bg:#f4f6ff;--card:#fff;--primary:#6558e8;--pink:#ef5da8;--teal:#12a89d;--line:#e6e9f4}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;background:linear-gradient(135deg,#f5f3ff,#eaf8ff 55%,#fff2f8);color:var(--ink)}
+header{padding:12px 12px 10px;text-align:center;background:linear-gradient(110deg,#5c50df,#8a55d8 55%,#e45da4);color:white}
+header h1{margin:0;font-size:clamp(23px,5vw,34px)}header p{margin:8px 0 0;opacity:.92}
+.wrap{max-width:760px;margin:10px auto;padding:0 10px 18px}.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:11px;box-shadow:0 9px 28px #34406b12;margin-bottom:16px}
+.stats{display:flex;gap:6px;justify-content:space-between;flex-wrap:wrap}.stat{flex:1;min-width:85px;background:#f7f7ff;border-radius:10px;padding:7px;text-align:center}.stat b{display:block;font-size:18px;color:var(--primary)}.stat span{font-size:12px;color:var(--muted)}
+.progress{height:8px;background:#eceefa;border-radius:20px;overflow:hidden;margin-top:14px}.bar{height:100%;width:0;background:linear-gradient(90deg,var(--teal),#7b68ee);transition:width .2s}
+button{border:0;border-radius:12px;padding:12px 18px;font-weight:750;font-size:15px;cursor:pointer;background:var(--primary);color:white;box-shadow:0 4px 12px #6558e833}button:disabled{opacity:.45;cursor:not-allowed}.secondary{background:#eef0ff;color:var(--primary);box-shadow:none}.startrow{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.note{color:var(--muted);font-size:13px;line-height:1.5}
+#exam{display:none}.qhead{display:flex;justify-content:space-between;gap:10px;align-items:center}.pill{font-size:12px;font-weight:700;border-radius:30px;padding:6px 10px;background:#f0efff;color:#6355d9}.qnum{font-weight:800;color:var(--muted)}.question{font-size:clamp(26px,6vw,36px);font-weight:850;text-align:center;padding:9px 0 10px;letter-spacing:.3px}.options{display:grid;grid-template-columns:1fr 1fr;gap:10px}.option{background:#f8f9ff;border:2px solid #e9ebf7;color:var(--ink);box-shadow:none;text-align:center;min-height:43px;padding:8px 10px}.option.selected{border-color:var(--primary);background:#f0efff;color:#4d40c5}.option.correct{border-color:#12a89d;background:#e8fbf7}.option.wrong{border-color:#e45d7c;background:#fff0f3}.nav{display:flex;justify-content:space-between;gap:8px;margin-top:10px}.nav button{min-width:105px}
+#result{display:none}.score{font-size:42px;font-weight:900;color:var(--primary)}.review-item{border-top:1px solid var(--line);padding:13px 0}.good{color:#079b82;font-weight:750}.bad{color:#d94c6b;font-weight:750}
+@media(max-width:480px){.options{grid-template-columns:1fr 1fr}.panel{padding:10px}.nav button{flex:1}.wrap{margin:7px auto}.question{padding:6px 0}}
+</style>
+</head>
+<body>
+<header><h1>⚡ Multiplication Speed Test</h1><p>30 questions · Mental maths practice · Beat the clock</p></header>
+<main class="wrap">
+<section class="panel" id="intro">
+  <div class="stats">
+    <div class="stat"><b>30</b><span>Total questions</span></div>
+    <div class="stat"><b>10 min</b><span>Time limit</span></div>
+    <div class="stat"><b>+2 / −0.5</b><span>Scoring</span></div>
+  </div>
+  <h2>Test structure</h2>
+  <p><b>Q1–Q10:</b> Squares of numbers ending in 5 (from 15 to 115).</p>
+  <p><b>Q11–Q30:</b> Two-digit multiplication where the tens digits are the same and the unit digits add up to 10 (for example, 73 × 77 and 44 × 46).</p>
+  <p class="note">Each question gets exactly 6 seconds. The test automatically moves on when time runs out. Total time: 3 minutes. Unanswered questions score 0.</p>
+  <div class="startrow"><button id="start">Start exam</button><span class="note">6 seconds per question · auto-advance enabled</span></div>
+</section>
+<section class="panel" id="exam">
+  <div class="stats">
+    <div class="stat"><b id="timer">03:00</b><span>Total time</span></div>
+    <div class="stat"><b id="questionTimer">6</b><span>Seconds left</span></div>
+    <div class="stat"><b id="answered">0/30</b><span>Answered</span></div>
+    <div class="stat"><b id="current">1</b><span>Question</span></div>
+  </div>
+  <div class="progress" style="height:10px;margin:9px 0 5px;background:#eceefa"><div class="bar" id="timeBar" style="width:100%;background:linear-gradient(90deg,#12a89d,#6558e8)"></div></div>
+  <div class="progress"><div class="bar" id="bar"></div></div>
+  <div style="height:17px"></div>
+  <div class="qhead"><span class="qnum" id="qnum">Question 1 of 30</span><span class="pill" id="tag">Square</span></div>
+  <div class="question" id="prompt">75 × 75 = ?</div>
+  <div class="options" id="options"></div>
+  <div class="nav"><button class="secondary" id="prev">← Previous</button><button id="next">Next →</button></div>
+  <div style="margin-top:18px;text-align:center"><button id="submit" style="background:linear-gradient(100deg,#e6538e,#d84b70)">Submit test</button></div>
+</section>
+<section class="panel" id="result">
+  <h2>🏁 Test completed</h2>
+  <div class="score" id="score">0 / 60</div>
+  <p id="summary"></p>
+  <div class="stats">
+    <div class="stat"><b id="correct">0</b><span>Correct</span></div>
+    <div class="stat"><b id="incorrect">0</b><span>Incorrect</span></div>
+    <div class="stat"><b id="skipped">0</b><span>Unanswered</span></div>
+  </div>
+  <h3>Answer review</h3><div id="review"></div>
+  <button onclick="location.reload()">Retake test</button>
+</section>
+</main>
+<script>
+const questions = [{"a": 115, "b": 115, "kind": "Square", "answer": 13225, "options": [13225, 13105, 13165, 13265]}, {"a": 95, "b": 95, "kind": "Square", "answer": 9025, "options": [8985, 9145, 9025, 9125]}, {"a": 105, "b": 105, "kind": "Square", "answer": 11025, "options": [10905, 11145, 11025, 11105]}, {"a": 25, "b": 25, "kind": "Square", "answer": 625, "options": [625, 725, 705, 545]}, {"a": 55, "b": 55, "kind": "Square", "answer": 3025, "options": [3085, 3025, 2965, 3045]}, {"a": 65, "b": 65, "kind": "Square", "answer": 4225, "options": [4225, 4265, 4305, 4185]}, {"a": 15, "b": 15, "kind": "Square", "answer": 225, "options": [285, 225, 105, 325]}, {"a": 75, "b": 75, "kind": "Square", "answer": 5625, "options": [5505, 5545, 5665, 5625]}, {"a": 45, "b": 45, "kind": "Square", "answer": 2025, "options": [2145, 2105, 2025, 1945]}, {"a": 35, "b": 35, "kind": "Square", "answer": 1225, "options": [1225, 1285, 1145, 1325]}, {"a": 84, "b": 86, "kind": "Same tens, units sum 10", "answer": 7224, "options": [7264, 7224, 7104, 7284]}, {"a": 52, "b": 58, "kind": "Same tens, units sum 10", "answer": 3016, "options": [3056, 3016, 2916, 3096]}, {"a": 41, "b": 49, "kind": "Same tens, units sum 10", "answer": 2009, "options": [1889, 2009, 1949, 2069]}, {"a": 24, "b": 26, "kind": "Same tens, units sum 10", "answer": 624, "options": [704, 584, 624, 724]}, {"a": 53, "b": 57, "kind": "Same tens, units sum 10", "answer": 3021, "options": [2901, 3121, 3021, 3061]}, {"a": 92, "b": 98, "kind": "Same tens, units sum 10", "answer": 9016, "options": [8976, 9136, 9016, 8916]}, {"a": 34, "b": 36, "kind": "Same tens, units sum 10", "answer": 1224, "options": [1104, 1324, 1224, 1164]}, {"a": 82, "b": 88, "kind": "Same tens, units sum 10", "answer": 7216, "options": [7196, 7256, 7236, 7216]}, {"a": 33, "b": 37, "kind": "Same tens, units sum 10", "answer": 1221, "options": [1101, 1221, 1321, 1201]}, {"a": 31, "b": 39, "kind": "Same tens, units sum 10", "answer": 1209, "options": [1169, 1329, 1209, 1289]}, {"a": 72, "b": 78, "kind": "Same tens, units sum 10", "answer": 5616, "options": [5616, 5536, 5596, 5556]}, {"a": 44, "b": 46, "kind": "Same tens, units sum 10", "answer": 2024, "options": [2124, 2024, 2044, 1944]}, {"a": 63, "b": 67, "kind": "Same tens, units sum 10", "answer": 4221, "options": [4141, 4341, 4181, 4221]}, {"a": 51, "b": 59, "kind": "Same tens, units sum 10", "answer": 3009, "options": [3049, 3029, 3009, 2929]}, {"a": 32, "b": 38, "kind": "Same tens, units sum 10", "answer": 1216, "options": [1116, 1276, 1216, 1156]}, {"a": 81, "b": 89, "kind": "Same tens, units sum 10", "answer": 7209, "options": [7229, 7209, 7269, 7169]}, {"a": 91, "b": 99, "kind": "Same tens, units sum 10", "answer": 9009, "options": [9009, 8989, 9069, 8949]}, {"a": 94, "b": 96, "kind": "Same tens, units sum 10", "answer": 9024, "options": [8904, 8924, 9024, 9144]}, {"a": 64, "b": 66, "kind": "Same tens, units sum 10", "answer": 4224, "options": [4204, 4184, 4304, 4224]}, {"a": 74, "b": 76, "kind": "Same tens, units sum 10", "answer": 5624, "options": [5724, 5624, 5504, 5664]}];
+let answers = Array(questions.length).fill(null), index=0, seconds=6, interval=null, finished=false, audioCtx=null;
+const $=id=>document.getElementById(id);
+function fmt(s){return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')}
+function playTone(freq=660,duration=.11,type='sine',volume=.045){
+ try{
+  if(!audioCtx) audioCtx=new (window.AudioContext||window.webkitAudioContext)();
+  if(audioCtx.state==='suspended') audioCtx.resume();
+  const osc=audioCtx.createOscillator(), gain=audioCtx.createGain();
+  osc.type=type;osc.frequency.setValueAtTime(freq,audioCtx.currentTime);
+  gain.gain.setValueAtTime(volume,audioCtx.currentTime);
+  gain.gain.exponentialRampToValueAtTime(.001,audioCtx.currentTime+duration);
+  osc.connect(gain);gain.connect(audioCtx.destination);osc.start();osc.stop(audioCtx.currentTime+duration);
+ }catch(e){}
+}
+function startQuestionClock(){
+ seconds=6;$('questionTimer').textContent=seconds;$('timeBar').style.width='100%';
+ clearInterval(interval);
+ interval=setInterval(()=>{
+  seconds--;$('questionTimer').textContent=seconds;$('timeBar').style.width=Math.max(0,seconds/6*100)+'%';
+  if(seconds<=3 && seconds>0) playTone(520+(3-seconds)*100,.07,'square',.025);
+  if(seconds<=0){
+   clearInterval(interval);playTone(330,.18,'triangle',.05);
+   if(index===29){submit();return;}
+   index++;render();startQuestionClock();
+  }
+ },1000);
+}
+function updateStats(){$('answered').textContent=answers.filter(x=>x!==null).length+'/30';$('bar').style.width=(answers.filter(x=>x!==null).length/30*100)+'%';$('current').textContent=index+1}
+function render(){
+ const q=questions[index];$('qnum').textContent=`Question ${index+1} of 30`;$('tag').textContent=q.kind;$('prompt').textContent=`${q.a} × ${q.b} = ?`;
+ $('options').innerHTML='';
+ q.options.forEach((v,i)=>{const b=document.createElement('button');b.className='option'+(answers[index]===v?' selected':'');b.textContent=String.fromCharCode(65+i)+'.  '+v;b.onclick=()=>{if(answers[index]!==null)return;answers[index]=v;playTone(760,.09,'sine',.04);render();clearInterval(interval);setTimeout(()=>{if(finished)return;if(index===29){submit();return;}index++;render();startQuestionClock();},180);};$('options').appendChild(b)});
+ $('prev').disabled=index===0;$('next').textContent=index===29?'Back to first':'Next →';updateStats();
+}
+function submit(){if(finished)return;finished=true;clearInterval(interval);playTone(880,.22,'sine',.05);setTimeout(()=>playTone(1100,.3,'sine',.05),130);let c=0,w=0,s=0;questions.forEach((q,i)=>{if(answers[i]===null)s++;else if(answers[i]===q.answer)c++;else w++});let score=c*2-w*.5;
+ $('exam').style.display='none';$('result').style.display='block';$('score').textContent=score.toFixed(1)+' / 60';$('summary').textContent=`You got ${c} correct, ${w} incorrect and left ${s} unanswered.`;$('correct').textContent=c;$('incorrect').textContent=w;$('skipped').textContent=s;
+ $('review').innerHTML='';questions.forEach((q,i)=>{let ok=answers[i]===q.answer;let d=document.createElement('div');d.className='review-item';d.innerHTML=`<b>Q${i+1}. ${q.a} × ${q.b} = ${q.answer}</b><br><span class="${ok?'good':answers[i]===null?'':'bad'}">${answers[i]===null?'Not answered':ok?'Correct':'Your answer: '+answers[i]}</span>${!ok?`<br><span class="note">Correct answer: ${q.answer}</span>`:''}`;$('review').appendChild(d)});
+}
+$('start').onclick=()=>{audioCtx=new (window.AudioContext||window.webkitAudioContext)();playTone(880,.16,'sine',.05);$('intro').style.display='none';$('exam').style.display='block';render();startQuestionClock()};
+$('prev').onclick=()=>{if(index>0){index--;render();startQuestionClock()}};$('next').onclick=()=>{index=index===29?0:index+1;render();startQuestionClock()};$('submit').onclick=()=>{if(confirm('Submit your test now?'))submit()};
+</script>
+</body></html>
