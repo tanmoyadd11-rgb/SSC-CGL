@@ -1,0 +1,5065 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#14243b">
+<title>Verb Basic — Part 1.7 Ultimate Hard Mock Test (300 Questions)</title>
+<style>
+:root{--navy:#14243b;--navy2:#1d3554;--blue:#2878d0;--blue2:#e8f2ff;--bg:#edf2f7;--card:#fff;--ink:#1c2938;--muted:#66768a;--line:#d9e1ea;--green:#168653;--greenbg:#e5f5ed;--red:#c43b42;--redbg:#fff0f0;--amber:#a66b0b;--amberbg:#fff4d9;--shadow:0 3px 12px #1b355015}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-size:14px;line-height:1.48}
+body.dark{--bg:#101923;--card:#1a2735;--ink:#e8eef5;--muted:#a7b5c5;--line:#344455;--blue2:#203b57;--greenbg:#173c30;--redbg:#47272b;--amberbg:#46381f;--shadow:0 3px 14px #0005}
+button{font:inherit;cursor:pointer}button:focus-visible,a:focus-visible{outline:3px solid #75b8ff;outline-offset:2px}
+header{position:sticky;top:0;z-index:30;background:linear-gradient(115deg,var(--navy),var(--navy2));color:white;padding:13px max(14px,calc((100% - 1080px)/2)) 12px;box-shadow:0 3px 14px #0b1b2b35}
+.headline{display:flex;align-items:center;justify-content:space-between;gap:10px}.brand{min-width:0}.brand h1{font-size:17px;line-height:1.2;margin:0 0 3px;font-weight:750;letter-spacing:.1px}.brand p{margin:0;color:#c4d2e2;font-size:11px}
+.toolbar{max-width:1080px;margin:11px auto 0;display:flex;align-items:center;gap:8px;flex-wrap:wrap}.timer{background:#fff;color:#14243b;border-radius:8px;padding:6px 10px;font-size:18px;font-weight:800;min-width:78px;text-align:center;font-variant-numeric:tabular-nums}.timer.warn{color:#b4232b;background:#fff0f0}
+.stat{font-size:12px;color:#dce7f3;white-space:nowrap}.progress{height:6px;background:#ffffff35;border-radius:9px;flex:1;min-width:65px;overflow:hidden}.progress span{display:block;height:100%;background:#69b4ff;width:0;transition:width .2s}
+.toolbtn{height:34px;min-width:34px;padding:0 9px;border:1px solid #ffffff45;border-radius:7px;background:#ffffff13;color:white;font-size:12px}.toolbtn.icon{width:34px;padding:0;font-size:16px}.submit{background:#c83d45;border-color:#c83d45;color:white;font-weight:700;padding:0 14px;height:34px;border-radius:7px}
+main{max-width:1080px;margin:14px auto;padding:0 12px 30px}.startpanel{background:var(--card);border:1px solid var(--line);border-radius:11px;padding:18px;box-shadow:var(--shadow);margin-bottom:12px;display:flex;align-items:center;justify-content:space-between;gap:16px}.startpanel h2{margin:0 0 3px;font-size:17px}.startpanel p{margin:0;color:var(--muted);font-size:12px}.primary{background:var(--blue);color:#fff;border:0;border-radius:7px;padding:10px 17px;font-weight:700;white-space:nowrap}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 222px;gap:12px;align-items:start}.questions{min-width:0}.palettebox{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px;box-shadow:var(--shadow);position:sticky;top:125px}.palettebox h3{margin:0 0 9px;font-size:13px}.palette{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}.pal.burned{background:#351308!important;color:#ff8b3d!important;border-color:#ff6a16!important;box-shadow:inset 0 0 0 1px rgba(255,106,22,.35)}.pal{height:31px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);font-size:11px;font-weight:650}.pal.answered{background:var(--greenbg);border-color:#80c8a5;color:var(--green)}.pal.review{background:var(--amberbg);border-color:#e5c477;color:var(--amber)}.pal.expired{background:#e3e7ec;border-color:#9aa5b1;color:#657180;text-decoration:line-through;cursor:not-allowed}.pal.viewed{background:var(--blue2);border-color:#7aaee8;color:var(--blue)}.legend{display:grid;grid-template-columns:1fr 1fr;gap:6px 8px;margin-top:10px;color:var(--muted);font-size:10px}.dot{display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:4px;background:#aab5c1}.dot.g{background:#39a879}.dot.a{background:#d9a43e}.dot.b{background:#428bd5}
+.qcard{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 15px;margin-bottom:11px;box-shadow:var(--shadow);scroll-margin-top:150px}.qtop{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px}.qnum{font-size:12px;font-weight:800;color:var(--blue)}.qmeta{display:flex;gap:6px;align-items:center;flex-wrap:wrap}.tag,.timebadge{font-size:10px;padding:3px 7px;border-radius:20px;background:var(--blue2);color:var(--blue);font-weight:650}.timebadge{background:var(--bg);color:var(--muted);font-variant-numeric:tabular-nums}.qactions{display:flex;gap:5px;flex-wrap:wrap}.mini{font-size:10px;padding:5px 8px;border:1px solid var(--line);background:var(--card);color:var(--muted);border-radius:6px}.mini.reviewbtn.active{background:var(--amberbg);color:var(--amber);border-color:#e5c477}.mini.solution{color:var(--blue);border-color:#9bbfe7}
+.question{font-size:15px;font-weight:730;line-height:1.42;margin:8px 0 4px}.bn{font-family:"Noto Sans Bengali","Nirmala UI","Vrinda",sans-serif;font-weight:500;color:var(--muted);font-size:13px;line-height:1.55;margin:0 0 10px}
+.options{display:grid;gap:7px}.option{display:flex;align-items:flex-start;gap:9px;width:100%;text-align:left;padding:9px 10px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:7px;line-height:1.4;font-size:13px}.option .letter{flex:0 0 22px;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;background:var(--bg);color:var(--muted);font-size:11px;font-weight:750}.option.selected{border-color:var(--blue);background:var(--blue2)}.option.selected .letter{background:var(--blue);color:#fff}.option:disabled{cursor:default;opacity:1}.option.correct{border-color:#3ba779;background:var(--greenbg)}.option.wrong{border-color:#d45b60;background:var(--redbg)}
+.solutionbox{display:none;margin-top:10px;padding:10px 12px;border-radius:7px;background:var(--blue2);border:1px solid #9bbfe7;font-size:12px}.solutionbox.show{display:block}.solutionbox strong{color:var(--blue)}
+.overlay{position:fixed;inset:0;background:#0a1726a8;display:none;align-items:center;justify-content:center;padding:18px;z-index:20}.overlay.show{display:flex}.modal{max-width:390px;width:100%;background:var(--card);color:var(--ink);padding:18px;border-radius:12px;box-shadow:0 15px 55px #0005}
+.auto-submit-modal .modal{animation:autoSubmitPop .55s cubic-bezier(.2,.9,.25,1.25) both;text-align:center;border:2px solid var(--blue)}
+.auto-submit-modal #modalTitle{font-size:22px;animation:autoSubmitPulse .8s ease-in-out infinite alternate}
+.auto-submit-modal #modalText{font-size:14px;margin-top:10px}
+@keyframes autoSubmitPop{0%{opacity:0;transform:translateY(22px) scale(.72)}70%{opacity:1;transform:translateY(-4px) scale(1.04)}100%{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes autoSubmitPulse{from{transform:scale(1)}to{transform:scale(1.045)}}
+.modal h3{margin:0 0 7px}.modal p{font-size:13px;color:var(--muted);margin:0 0 14px}.modalactions{display:flex;justify-content:flex-end;gap:8px}.secondary{background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:7px;padding:8px 13px}
+#results{display:none}#results .section{display:none}#results .section.open{display:block;scroll-margin-top:150px}.resulthead{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:17px;margin-bottom:12px}.score{font-size:34px;font-weight:850;color:var(--blue);line-height:1.15}.metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:13px}.metric{padding:9px;background:var(--bg);border-radius:7px}.metric b{display:block;font-size:16px}.metric span{font-size:10px;color:var(--muted)}
+.section{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;margin-bottom:11px}.section h3{font-size:14px;margin:0 0 10px}.section table{width:100%;border-collapse:collapse;font-size:12px}.section th,.section td{padding:7px 6px;border-bottom:1px solid var(--line);text-align:left}.section th{color:var(--muted);font-weight:650}.reviewrow{padding:10px 0;border-bottom:1px solid var(--line);font-size:12px}.reviewrow:last-child{border:0}.status{font-weight:750}.status.correct{color:var(--green)}.status.incorrect{color:var(--red)}.status.unanswered,.status.viewed{color:var(--amber)}
+footer{text-align:center;color:var(--muted);font-size:11px;padding:18px 10px}footer a{color:var(--blue);text-decoration:none}
+.actionrow{display:flex;gap:7px;flex-wrap:wrap}.hidden{display:none!important}.notebookitem{padding:9px 0;border-bottom:1px solid var(--line);font-size:12px}.retakeopt{display:block;width:100%;text-align:left;margin:6px 0;padding:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:6px}.feedback{margin-top:7px;font-weight:700}
+@media(max-width:700px){.palettebox{display:none;position:fixed;z-index:60;left:10px;right:10px;top:112px;max-height:65vh;overflow:auto;box-shadow:0 12px 35px #0005}.palettebox.palette-open{display:block}.palettebox{order:0}header{padding:11px 12px}.brand h1{font-size:15px}.layout{grid-template-columns:1fr}.palettebox{order:0}.palette{grid-template-columns:repeat(10,minmax(0,1fr));gap:4px}.pal{height:29px;font-size:10px}.legend{grid-template-columns:repeat(4,1fr)}.qcard{padding:12px}.question{font-size:14px}.toolbar{gap:6px}.timer{font-size:16px;min-width:70px}.stat{font-size:11px}.startpanel{align-items:flex-start;flex-direction:column}.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:390px){.toolbtn{height:32px;min-width:32px;padding:0 7px}.toolbtn.icon{width:32px}.submit{height:32px;padding:0 10px}.qactions{gap:4px}.mini{padding:5px 6px;font-size:9px}.palette{grid-template-columns:repeat(10,minmax(0,1fr));gap:3px}.pal{height:27px;font-size:9px}.brand h1{font-size:14px}}
+
+/* Extra clearance in fullscreen so the top header stays below the selfie-camera/notch area. */
+:fullscreen header { padding-top: calc(44px + env(safe-area-inset-top, 0px)); top:0; }
+:fullscreen main { scroll-padding-top: 18px; }
+
+.resultactions{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 12px;position:relative}
+.resultactions button{border:0;border-radius:8px;padding:11px 13px;font-weight:750;font-size:12px;cursor:pointer}
+.printbtn{background:#1769aa;color:#fff;box-shadow:0 2px 5px #1769aa40}
+.resulttoggle{background:var(--blue2);color:var(--blue);border:1px solid #8bb6e5!important}
+.resulttoggle.active{background:var(--blue);color:#fff}
+.restarttop{background:var(--green);color:#fff;margin-left:auto}
+@media(max-width:520px){.resultactions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.resultactions button{width:100%;padding:11px 7px}.restarttop{margin-left:0}}
+@media print{
+  *{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}
+  body{background:#fff!important;color:#172536!important}
+  header,.resultactions,footer,.overlay{display:none!important}
+  #results{display:block!important}
+  #results .section{display:block!important;break-inside:avoid}
+  .resulthead,.section{box-shadow:none!important;border:1px solid #cbd5df!important}
+  .resulthead{background:#eef4fb!important}
+  .metric{background:#edf2f7!important}
+  .score{color:#1769aa!important}
+  .status.correct{color:#168653!important}.status.incorrect{color:#c43b42!important}
+}
+
+
+.setupbackdrop{display:none;position:fixed;inset:0;z-index:100;background:#081525bd;backdrop-filter:blur(5px);padding:18px;align-items:center;justify-content:center}
+.setupbackdrop.show{display:flex}.setupcard{width:min(100%,430px);background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:18px;padding:23px;box-shadow:0 20px 70px #0005;animation:setupPop .18s ease-out}
+@keyframes setupPop{from{opacity:0;transform:translateY(10px) scale(.98)}to{opacity:1;transform:none}}
+.setup-kicker{font-size:10px;font-weight:850;letter-spacing:1.5px;color:var(--blue);margin-bottom:7px}.setupcard h2{font-size:22px;margin:0 0 5px}
+.setup-intro{font-size:13px;color:var(--muted);margin:0 0 19px}.setup-label{display:block;font-size:12px;font-weight:800;margin:14px 0 6px}
+.setup-select{width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:inherit;font-size:14px}
+.mode-options{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:13px 0 17px}.mode-option{min-width:0;text-align:left;padding:13px 12px;border:1.5px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);cursor:pointer;transition:border-color .15s,background .15s,transform .15s}.mode-option strong{display:block;font-size:13px;margin-bottom:5px}.mode-option span{display:block;font-size:11px;line-height:1.45;color:var(--muted)}.mode-option.active{border-color:var(--blue);background:var(--blue2);box-shadow:inset 0 0 0 1px var(--blue)}.mode-option:active{transform:scale(.985)}
+@media(max-width:360px){.mode-options{grid-template-columns:1fr}}
+.levelhint{font-size:11px;color:var(--muted);margin-top:6px;min-height:16px}.timepreview{display:flex;align-items:center;justify-content:space-between;background:var(--blue2);border-radius:11px;padding:12px 14px;margin-top:17px;color:var(--ink)}
+.timepreview span{font-size:12px;font-weight:700}.timepreview strong{font-size:22px;color:var(--blue);font-variant-numeric:tabular-nums}
+.setup-actions{display:flex;gap:9px;margin-top:17px}.setup-actions button{flex:1;border:0;border-radius:10px;padding:12px;font-weight:800}
+.setup-cancel{background:var(--bg);color:var(--ink);border:1px solid var(--line)!important}.setup-start{background:var(--blue);color:white}
+@media(max-width:420px){.setupcard{padding:19px}.setupcard h2{font-size:20px}}
+
+
+.level-confirm-backdrop{position:fixed;inset:0;background:rgba(8,14,30,.72);display:none;align-items:center;justify-content:center;padding:18px;z-index:1200;backdrop-filter:blur(5px)}
+.level-confirm-backdrop.show{display:flex}
+.level-confirm-card{width:min(100%,410px);background:var(--panel,#fff);color:var(--ink,#172033);border:1px solid var(--line,#dce2ed);border-radius:20px;padding:25px 22px 20px;box-shadow:0 24px 80px rgba(0,0,0,.3);text-align:center;animation:levelPop .2s ease-out}
+@keyframes levelPop{from{opacity:0;transform:translateY(10px) scale(.97)}to{opacity:1;transform:translateY(0) scale(1)}}
+.level-confirm-emoji{font-size:35px;margin-bottom:8px}
+.level-confirm-card h3{font-size:22px;line-height:1.25;margin:5px 0 10px}
+.level-confirm-card p{font-size:14px;line-height:1.55;color:var(--muted);margin:0 auto 20px;max-width:330px}
+.level-confirm-actions{display:flex;gap:10px}
+.level-confirm-actions button{flex:1;border:0;border-radius:11px;padding:12px 10px;font-weight:750;font-size:14px;cursor:pointer}
+.level-rethink{background:var(--blue2,#edf3ff);color:var(--ink)}
+.level-accept{background:var(--blue,#315efb);color:white}
+
+/* Lightweight burning-paper effect: fewer animated layers, no expensive filters */
+.burnbtn{color:#d64b12!important;border-color:#ff9a55!important;background:rgba(255,119,35,.09)!important}
+.qcard.burned-out{position:relative!important;isolation:isolate;overflow:hidden!important;border-color:#ef6b21!important;box-shadow:0 0 16px rgba(255,91,0,.22)!important}
+.qcard.burned-out>*:not(.burn-overlay){position:relative;z-index:1}
+.qcard.burned-out .question,.qcard.burned-out .bn{color:var(--ink)}
+.qcard.burned-out .option{opacity:.82}
+.burn-overlay{position:absolute;z-index:8;inset:0;overflow:hidden;pointer-events:none;background:linear-gradient(180deg,rgba(255,70,0,.025),rgba(255,102,0,.055) 55%,rgba(255,48,0,.15))}
+.burn-overlay .flame{position:absolute;bottom:var(--bottom);left:var(--x);font-size:var(--size);line-height:1;opacity:0;animation:paperFlame var(--duration) ease-in-out var(--delay) infinite;will-change:transform,opacity}
+.burn-overlay .ember{position:absolute;width:3px;height:3px;border-radius:50%;background:#ffd16b;box-shadow:0 0 5px 2px #ff6b00;left:var(--x);bottom:var(--bottom);opacity:0;animation:emberDrift var(--duration) linear var(--delay) infinite}
+.burn-overlay .heat{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 100%,rgba(255,111,0,.13),transparent 62%);animation:heatPulse 1.2s ease-in-out infinite alternate}
+.burn-overlay.paused .flame,.burn-overlay.paused .ember,.burn-overlay.paused .heat{animation-play-state:paused}
+@keyframes paperFlame{0%{transform:translate3d(0,20px,0) rotate(-10deg) scale(.7);opacity:0}12%{opacity:.92}45%{transform:translate3d(8px,-25px,0) rotate(7deg) scale(1);opacity:.9}100%{transform:translate3d(-7px,-100px,0) rotate(-8deg) scale(.72);opacity:0}}
+@keyframes emberDrift{0%{transform:translate(0,0);opacity:0}20%{opacity:.8}100%{transform:translate(12px,-110px);opacity:0}}
+@keyframes heatPulse{from{opacity:.25}to{opacity:.75}}
+@media(prefers-reduced-motion:reduce){.burn-overlay .flame,.burn-overlay .ember,.burn-overlay .heat{animation:none}.burn-overlay .flame{opacity:.7}}
+@media print{.burn-overlay{display:none!important}.qcard.burned-out{box-shadow:none!important}}
+.live-language-wrap{display:flex;align-items:center;gap:5px;color:#dce7f3;font-size:11px;white-space:nowrap}
+.live-language-wrap select{height:34px;max-width:112px;padding:0 7px;border:1px solid #ffffff55;border-radius:7px;background:#ffffff16;color:#fff;font-size:12px;font-weight:700}
+.live-language-wrap select option{color:#172033;background:#fff}
+@media(max-width:480px){.live-language-wrap span{display:none}.live-language-wrap select{max-width:94px;font-size:11px;padding:0 4px}}
+
+/* FIX: question palette remains available from the sticky header at every scroll position */
+@media(max-width:700px){
+  #examLayout .palettebox{
+    display:none;
+    position:fixed !important;
+    top:calc(env(safe-area-inset-top, 0px) + 112px) !important;
+    left:10px !important;
+    right:10px !important;
+    bottom:auto !important;
+    z-index:1000 !important;
+    max-height:calc(100dvh - 135px) !important;
+    overflow-y:auto !important;
+    overscroll-behavior:contain;
+    background:var(--card) !important;
+    border:1px solid var(--line);
+    border-radius:12px;
+    box-shadow:0 12px 35px #0007;
+    order:0 !important;
+  }
+  #examLayout .palettebox.palette-open{display:block !important}
+}
+@media(min-width:701px){
+  #examLayout .palettebox.palette-open{
+    position:fixed !important;
+    top:100px !important;
+    right:max(14px,calc((100% - 1080px)/2)) !important;
+    z-index:1000 !important;
+    max-height:calc(100vh - 120px);
+    overflow-y:auto;
+    width:260px;
+  }
+}
+#paletteToggle[aria-expanded="true"]{background:#ffffff35;border-color:#ffffffaa}
+
+
+/* One-question-at-a-time fast exam mode */
+#questions .qcard{display:none;min-height:calc(100dvh - 230px)}
+#questions .qcard.active-question{display:block}
+.question-nav{position:sticky;bottom:0;z-index:25;display:flex;gap:10px;align-items:center;justify-content:space-between;padding:10px 0 calc(10px + env(safe-area-inset-bottom,0px));background:linear-gradient(180deg,transparent,var(--bg) 18%)}
+.question-nav button{min-height:48px;border:0;border-radius:11px;padding:0 18px;font-weight:800;font-size:14px}
+.question-nav .prev-question{background:var(--card);color:var(--ink);border:1px solid var(--line)}
+.question-nav .next-question{flex:1;background:#9aa8b7;color:white;opacity:.55}
+.question-nav .next-question.ready{background:linear-gradient(100deg,#0878df,#25a5ff);opacity:1;box-shadow:0 0 0 2px #58b7ff55,0 0 18px #168cffb8;animation:nextGlow 1.15s ease-in-out infinite alternate}
+.question-nav button:disabled{opacity:.35;box-shadow:none;animation:none}
+@keyframes nextGlow{from{box-shadow:0 0 0 1px #58b7ff55,0 0 8px #168cff80}to{box-shadow:0 0 0 3px #58b7ff66,0 0 22px #168cffdd}}
+.option.feedback-correct{border-color:#168653;background:var(--greenbg);box-shadow:inset 0 0 0 1px #16865355}
+.option.feedback-wrong{border-color:#c43b42;background:var(--redbg);box-shadow:inset 0 0 0 1px #c43b4255}
+#liveScore{font-variant-numeric:tabular-nums;background:#ffffff18;border:1px solid #ffffff35;border-radius:7px;padding:5px 8px}
+@media(max-width:700px){#questions .qcard{min-height:calc(100dvh - 205px);padding-bottom:18px}.question-nav{position:fixed;left:0;right:0;bottom:0;padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));background:var(--card);border-top:1px solid var(--line);box-shadow:0 -5px 18px #14243b18}.question-nav button{min-height:50px}main{padding-bottom:85px}}
+
+</style>
+</head>
+<body>
+<header>
+ <div class="headline"><div class="brand"><h1>VERB BASIC • PART 1.7 • ULTIMATE HARD MOCK TEST</h1><p>Full-Chapter Mastery • Advanced Grammar • Examination Traps</p></div></div>
+ <div class="toolbar">
+ <div class="timer" id="timer">00:30</div><span class="stat" id="timerLabel" style="font-weight:700">Total time remaining</span><span class="stat" id="liveScore" style="font-weight:800;white-space:nowrap">Score: 0</span><span class="stat" id="count">0 / 60 answered</span><div class="progress"><span id="progress"></span></div>
+ <label class="live-language-wrap hidden" id="liveLanguageWrap" style="display:none!important" style="display:none!important" style="display:none!important" title="English only">
+  <span>Language</span>
+  <select id="liveLanguageSelect" aria-label="Question language">
+   <option value="english" selected>English</option>
+   </select>
+ </label>
+ <button class="toolbtn" id="paletteToggle" title="Open question palette" aria-label="Open question palette">☷</button>
+  <button class="toolbtn" id="darkBtn" aria-label="Toggle dark mode" title="Dark mode">◐</button>
+ <button class="toolbtn icon" id="fullBtn" aria-label="Toggle full screen" title="Full screen">⛶</button>
+ <button class="toolbtn icon" id="soundBtn" aria-label="Toggle sound" title="Sound on">🔊</button>
+ <button class="submit hidden" id="submitBtn" type="button">Submit</button>
+ </div>
+</header>
+<main>
+ <section class="startpanel" id="startPanel"><div><h2>Verb Basic – Part 1.7 (Ultimate Hard Level)</h2><p>300 questions • 600 marks • +2 correct • −0.5 incorrect • 0 unanswered.</p></div><div class="actionrow"><button class="primary" id="startBtn">Start Exam</button><button class="secondary" id="startNewBtn" type="button">Start New Test</button></div></section>
+ <div class="setupbackdrop" id="setupModal" aria-hidden="true">
+  <div class="setupcard" role="dialog" aria-modal="true" aria-labelledby="setupTitle">
+   <div class="setup-kicker">TEST SETUP / পরীক্ষার প্রস্তুতি</div>
+   <h2 id="setupTitle">Choose your practice mode</h2>
+   <p class="setup-intro">Choose a timed stage or practise without a time limit.</p>
+   <div class="mode-options" role="group" aria-label="Choose practice mode">
+    <button type="button" class="mode-option active" id="timedModeBtn" aria-pressed="true">
+     <strong>⏱️ 30 Seconds / Question</strong>
+     <span>Each question has a 30-second countdown and advances automatically.</span>
+    </button>
+    <button type="button" class="mode-option" id="untimedModeBtn" aria-pressed="false">
+     <strong>⏱️ 1 Minute / Question</strong>
+     <span>Each question has a 60-second countdown and advances automatically.</span>
+    </button>
+    <button type="button" class="mode-option" id="unlimitedModeBtn" aria-pressed="false">
+     <strong>♾️ Unlimited Practice Mode</strong>
+     <span>No countdown and no time limit. Solve every question at your own pace.</span>
+    </button>
+   </div>
+   <label class="setup-label" id="setupLanguageLabel" for="languageSelect">Choose your language</label>
+   <label class="setup-label" for="levelSelect" style="display:none">Difficulty level</label>
+   <select id="levelSelect" class="setup-select" style="display:none">
+    <option value="noob">Easy — Beginner</option><option value="medium">Medium — Intermediate</option>
+    <option value="pro">Hard — Expert</option><option value="superhuman">Extreme — Superhuman</option>
+   </select><div class="levelhint" id="levelHint" style="display:none">Balanced challenge with a comfortable time limit.</div>
+   <select id="languageSelect" class="setup-select">
+    <option value="english" selected>English</option>
+    </select>
+   <div class="timepreview" id="timepreviewWrap"><span>Time limit <small id="timePerQuestion" style="display:block;font-weight:500;color:var(--muted)">30 seconds per question</small></span><strong id="timePreview">30 sec</strong></div>
+   <div class="setup-actions"><button class="setup-cancel" id="setupCancel">Cancel</button><button class="setup-start" id="setupStart">Begin Exam</button></div>
+  </div>
+ </div>
+ <div class="level-confirm-backdrop" id="levelConfirmModal" aria-hidden="true">
+  <div class="level-confirm-card" role="dialog" aria-modal="true" aria-labelledby="levelConfirmTitle">
+   <div class="level-confirm-emoji" id="levelConfirmEmoji">😏</div>
+   <h3 id="levelConfirmTitle">Feeling brave?</h3>
+   <p id="levelConfirmMessage"></p>
+   <div class="level-confirm-actions">
+    <button type="button" class="level-rethink" id="levelRethink">Let me reconsider</button>
+    <button type="button" class="level-accept" id="levelAccept">Bring it on!</button>
+   </div>
+  </div>
+ </div>
+ <div class="layout hidden" id="examLayout">
+ <section class="questions" id="questions"></section>
+ <aside class="palettebox"><h3>Question Palette</h3><div class="palette" id="palette"></div><div class="legend"><span><i class="dot g"></i>Answered</span><span><i class="dot a"></i>Review</span><span><i class="dot b"></i>Solution viewed</span><span><i class="dot"></i>Unanswered</span></div></aside>
+ </div>
+ <section id="results">
+ <div class="resultactions" id="resultActions">
+  <button class="printbtn" id="printResultBtn" onclick="window.print()">🖨 Print Result</button>
+  <button class="resulttoggle" data-toggle="topicStatsSection">Topic Analysis</button>
+  <button class="resulttoggle" data-toggle="timeStatsSection">Question Time Analysis</button>
+  <button class="resulttoggle" data-toggle="answerReviewSection">Answer Review</button>
+  <button class="resulttoggle" data-toggle="notebookSection">Mistake Notebook</button>
+  <button class="restarttop" id="restartBtn">Restart Test</button>
+ </div>
+ <div class="resulthead"><div style="font-size:12px;color:var(--muted);font-weight:700">YOUR RESULT</div><div class="score" id="score">0 / 60</div><div id="resultline" style="color:var(--muted);font-size:12px"></div><div class="metrics" id="metrics"></div></div>
+ <div class="section" id="topicStatsSection"><h3>Topic-wise analysis</h3><div id="topicStats"></div></div>
+ <div class="section" id="timeStatsSection"><h3>Question-wise time analysis <small style="font-weight:400;color:var(--muted)">(based on the most visible question)</small></h3><div id="timeStats"></div></div>
+ <div class="section" id="answerReviewSection"><h3>Answer review</h3><div id="answerReview"></div></div>
+ <div class="section" id="notebookSection"><h3>Mistake Notebook</h3><p style="font-size:11px;color:var(--muted)">Incorrectly answered questions are saved on this browser/device only.</p><div class="actionrow"><button class="primary" id="retakeBtn">Retake incorrect questions</button><button class="secondary" id="clearNotebook">Clear notebook</button></div><div id="notebookList"></div><div id="retakeArea"></div></div>
+ </section>
+</main>
+<div class="overlay" id="modal"><div class="modal"><h3 id="modalTitle">Confirm</h3><p id="modalText"></p><div class="modalactions"><button class="secondary" id="cancelModal">Cancel</button><button class="primary" id="confirmModal">Confirm</button></div></div></div>
+<footer><a href="https://t.me/tanmoyadd44" target="_blank" rel="noopener">Give feedback on Telegram: @tanmoyadd44</a></footer>
+<script>
+
+"use strict";
+const TEST_KEY="verb-basic|part-1-7|ultimate-hard|300q-v1";
+const questions=[
+  {
+    "topic": "Irregular verb forms",
+    "sub": "Verb Basic · Part 1.7 · Question 1/300 · Hard",
+    "q": "Choose the correct V3 form of FORBID.",
+    "bn": "",
+    "o": [
+      "forbidden",
+      "forbade",
+      "forbided",
+      "forbidding"
+    ],
+    "a": 0,
+    "e": "FORBID–FORBADE–FORBIDDEN; FORBIDDEN is the past participle."
+  },
+  {
+    "topic": "Irregular verb forms",
+    "sub": "Verb Basic · Part 1.7 · Question 2/300 · Hard",
+    "q": "Choose the correct V2 form of FORBID.",
+    "bn": "",
+    "o": [
+      "forbidden",
+      "forbade",
+      "forbided",
+      "forbidding"
+    ],
+    "a": 1,
+    "e": "The simple past is FORBADE; the sequence is FORBID–FORBADE–FORBIDDEN."
+  },
+  {
+    "topic": "Irregular verb forms",
+    "sub": "Verb Basic · Part 1.7 · Question 3/300 · Hard",
+    "q": "Which option gives the correct V3 form of BEFALL?",
+    "bn": "",
+    "o": [
+      "befalling",
+      "befalled",
+      "befallen",
+      "befell"
+    ],
+    "a": 2,
+    "e": "befall–befell–befallen; the past participle is befallen."
+  },
+  {
+    "topic": "Irregular verb forms",
+    "sub": "Verb Basic · Part 1.7 · Question 4/300 · Hard",
+    "q": "Which option gives the correct V2 form of BEFALL?",
+    "bn": "",
+    "o": [
+      "befell",
+      "befalled",
+      "befalling",
+      "befallen"
+    ],
+    "a": 0,
+    "e": "The simple past form is befell; the sequence is befall–befell–befallen."
+  },
+  {
+    "topic": "Irregular verb forms",
+    "sub": "Verb Basic · Part 1.7 · Question 5/300 · Hard",
+    "q": "Which option gives the correct V3 form of BEHOLD?",
+    "bn": "",
+    "o": [
+      "beholden",
+      "beholded",
+      "beheld",
+      "beholding"
+    ],
+    "a": 2,
+    "e": "behold–beheld–beheld; the past participle is beheld."
+  },
+  {
+    "topic": "Irregular verb forms",
+    "sub": "Verb Basic · Part 1.7 · Question 6/300 · Hard",
+    "q": "Which option gives the correct V2 form of BEHOLD?",
+    "bn": "",
+    "o": [
+      "beholding",
+      "beheld",
+      "beholden",
+      "beholded"
+    ],
+    "a": 1,
+    "e": "The simple past form is beheld; the sequence is behold–beheld–beheld."
+  },
+  {
+    "topic": "Irregular verb forms",
+    "sub": "Verb Basic · Part 1.7 · Question 7/300 · Hard",
+    "q": "Which option gives the correct V3 form of BESEECH?",
+    "bn": "",
+    "o": [
+      "beseeched",
+      "beseechen",
+      "besought",
+      "beseeching"
+    ],
+    "a": 2,
+    "e": "beseech–besought–besought; the past participle is besought."
+  },
+  {
+    "topic": "Irregular verb forms",
+    "sub": "Verb Basic · Part 1.7 · Question 8/300 · Hard",
+    "q": "Which option gives the correct V2 form of BESEECH?",
+    "bn": "",
+    "o": [
+      "beseechen",
+      "beseeching",
+      "beseeched",
+      "besought"
+    ],
+    "a": 3,
+    "e": "The simple past form is besought; the sequence is beseech–besought–besought."
+  },
+  {
+    "topic": "Irregular verb forms",
+    "sub": "Verb Basic · Part 1.7 · Question 9/300 · Hard",
+    "q": "Which option gives the correct V3 form of BIND?",
+    "bn": "",
+    "o": [
+      "binding",
+      "bound",
+      "binden",
+      "binded"
+    ],
+    "a": 1,
+    "e": "bind–bound–bound; the past participle is bound."
+  },
+  {
+    "topic": "Irregular verb forms",
+    "sub": "Verb Basic · Part 1.7 · Question 10/300 · Hard",
+    "q": "Which option gives the correct V2 form of BIND?",
+    "bn": "",
+    "o": [
+      "binden",
+      "bound",
+      "binding",
+      "binded"
+    ],
+    "a": 1,
+    "e": "The simple past form is bound; the sequence is bind–bound–bound."
+  },
+  {
+    "topic": "Irregular verb forms",
+    "sub": "Verb Basic · Part 1.7 · Question 11/300 · Hard",
+    "q": "Which option gives the correct V3 form of BREED?",
+    "bn": "",
+    "o": [
+      "breeding",
+      "breeden",
+      "breeded",
+      "bred"
+    ],
+    "a": 3,
+    "e": "breed–bred–bred; the past participle is bred."
+  },
+  {
+    "topic": "Irregular verb forms",
+    "sub": "Verb Basic · Part 1.7 · Question 12/300 · Hard",
+    "q": "Which option gives the correct V2 form of BREED?",
+    "bn": "",
+    "o": [
+      "breeding",
+      "breeden",
+      "bred",
+      "breeded"
+    ],
+    "a": 2,
+    "e": "The simple past form is bred; the sequence is breed–bred–bred."
+  },
+  {
+    "topic": "Irregular verb forms",
+    "sub": "Verb Basic · Part 1.7 · Question 13/300 · Hard",
+    "q": "Which option gives the correct V3 form of CLING?",
+    "bn": "",
+    "o": [
+      "clinged",
+      "clinging",
+      "clingen",
+      "clung"
+    ],
+    "a": 3,
+    "e": "cling–clung–clung; the past participle is clung."
+  },
+  {
+    "topic": "Irregular verb forms",
+    "sub": "Verb Basic · Part 1.7 · Question 14/300 · Hard",
+    "q": "Which option gives the correct V2 form of CLING?",
+    "bn": "",
+    "o": [
+      "clingen",
+      "clinged",
+      "clung",
+      "clinging"
+    ],
+    "a": 2,
+    "e": "The simple past form is clung; the sequence is cling–clung–clung."
+  },
+  {
+    "topic": "Irregular verb forms",
+    "sub": "Verb Basic · Part 1.7 · Question 15/300 · Hard",
+    "q": "Which option gives the correct V3 form of CREEP?",
+    "bn": "",
+    "o": [
+      "creeping",
+      "creeped",
+      "crept",
+      "creepen"
+    ],
+    "a": 2,
+    "e": "creep–crept–crept; the past participle is crept."
+  },
+  {
+    "topic": "Irregular verb forms",
+    "sub": "Verb Basic · Part 1.7 · Question 16/300 · Hard",
+    "q": "Which option gives the correct V2 form of CREEP?",
+    "bn": "",
+    "o": [
+      "creepen",
+      "creeping",
+      "crept",
+      "creeped"
+    ],
+    "a": 2,
+    "e": "The simple past form is crept; the sequence is creep–crept–crept."
+  },
+  {
+    "topic": "Irregular verb forms",
+    "sub": "Verb Basic · Part 1.7 · Question 17/300 · Hard",
+    "q": "Which option gives the correct V3 form of DEAL?",
+    "bn": "",
+    "o": [
+      "dealt",
+      "dealing",
+      "dealen",
+      "dealed"
+    ],
+    "a": 0,
+    "e": "deal–dealt–dealt; the past participle is dealt."
+  },
+  {
+    "topic": "Irregular verb forms",
+    "sub": "Verb Basic · Part 1.7 · Question 18/300 · Hard",
+    "q": "Which option gives the correct V2 form of DEAL?",
+    "bn": "",
+    "o": [
+      "dealen",
+      "dealing",
+      "dealed",
+      "dealt"
+    ],
+    "a": 3,
+    "e": "The simple past form is dealt; the sequence is deal–dealt–dealt."
+  },
+  {
+    "topic": "Irregular verb forms",
+    "sub": "Verb Basic · Part 1.7 · Question 19/300 · Hard",
+    "q": "Which option gives the correct V3 form of DIG?",
+    "bn": "",
+    "o": [
+      "dug",
+      "diging",
+      "digen",
+      "diged"
+    ],
+    "a": 0,
+    "e": "dig–dug–dug; the past participle is dug."
+  },
+  {
+    "topic": "Irregular verb forms",
+    "sub": "Verb Basic · Part 1.7 · Question 20/300 · Hard",
+    "q": "Which option gives the correct V2 form of DIG?",
+    "bn": "",
+    "o": [
+      "diging",
+      "diged",
+      "digen",
+      "dug"
+    ],
+    "a": 3,
+    "e": "The simple past form is dug; the sequence is dig–dug–dug."
+  },
+  {
+    "topic": "Irregular verb forms",
+    "sub": "Verb Basic · Part 1.7 · Question 21/300 · Hard",
+    "q": "Choose the correct V3 form of FORGO.",
+    "bn": "",
+    "o": [
+      "forgoed",
+      "forwent",
+      "forgone",
+      "forgoing"
+    ],
+    "a": 2,
+    "e": "FORGO–FORWENT–FORGONE; FORGONE is the past participle."
+  },
+  {
+    "topic": "Irregular verb forms",
+    "sub": "Verb Basic · Part 1.7 · Question 22/300 · Hard",
+    "q": "Choose the correct V2 form of FORGO.",
+    "bn": "",
+    "o": [
+      "forgoed",
+      "forwent",
+      "forgone",
+      "forgoing"
+    ],
+    "a": 1,
+    "e": "The simple past is FORWENT; the sequence is FORGO–FORWENT–FORGONE."
+  },
+  {
+    "topic": "Irregular verb forms",
+    "sub": "Verb Basic · Part 1.7 · Question 23/300 · Hard",
+    "q": "Which option gives the correct V3 form of FLING?",
+    "bn": "",
+    "o": [
+      "flinging",
+      "flinged",
+      "flingen",
+      "flung"
+    ],
+    "a": 3,
+    "e": "fling–flung–flung; the past participle is flung."
+  },
+  {
+    "topic": "Irregular verb forms",
+    "sub": "Verb Basic · Part 1.7 · Question 24/300 · Hard",
+    "q": "Which option gives the correct V2 form of FLING?",
+    "bn": "",
+    "o": [
+      "flinged",
+      "flung",
+      "flinging",
+      "flingen"
+    ],
+    "a": 1,
+    "e": "The simple past form is flung; the sequence is fling–flung–flung."
+  },
+  {
+    "topic": "Irregular verb forms",
+    "sub": "Verb Basic · Part 1.7 · Question 25/300 · Hard",
+    "q": "Which option gives the correct V3 form of FORSAKE?",
+    "bn": "",
+    "o": [
+      "forsakeing",
+      "forsook",
+      "forsakeed",
+      "forsaken"
+    ],
+    "a": 3,
+    "e": "forsake–forsook–forsaken; the past participle is forsaken."
+  },
+  {
+    "topic": "Irregular verb forms",
+    "sub": "Verb Basic · Part 1.7 · Question 26/300 · Hard",
+    "q": "Which option gives the correct V2 form of FORSAKE?",
+    "bn": "",
+    "o": [
+      "forsaken",
+      "forsook",
+      "forsakeing",
+      "forsakeed"
+    ],
+    "a": 1,
+    "e": "The simple past form is forsook; the sequence is forsake–forsook–forsaken."
+  },
+  {
+    "topic": "Irregular verb forms",
+    "sub": "Verb Basic · Part 1.7 · Question 27/300 · Hard",
+    "q": "Choose the correct V3 form of SHRINK.",
+    "bn": "",
+    "o": [
+      "shrank",
+      "shrunk",
+      "shrinked",
+      "shrinking"
+    ],
+    "a": 1,
+    "e": "SHRINK–SHRANK–SHRUNK; SHRUNK is the past participle."
+  },
+  {
+    "topic": "Irregular verb forms",
+    "sub": "Verb Basic · Part 1.7 · Question 28/300 · Hard",
+    "q": "Choose the correct V2 form of SHRINK.",
+    "bn": "",
+    "o": [
+      "shrank",
+      "shrunk",
+      "shrinked",
+      "shrinking"
+    ],
+    "a": 0,
+    "e": "The simple past is SHRANK; the sequence is SHRINK–SHRANK–SHRUNK."
+  },
+  {
+    "topic": "Irregular verb forms",
+    "sub": "Verb Basic · Part 1.7 · Question 29/300 · Hard",
+    "q": "Choose the correct V3 form of WEAVE.",
+    "bn": "",
+    "o": [
+      "weaved",
+      "wove",
+      "woven",
+      "weaving"
+    ],
+    "a": 2,
+    "e": "WEAVE–WOVE–WOVEN; WOVEN is the past participle."
+  },
+  {
+    "topic": "Irregular verb forms",
+    "sub": "Verb Basic · Part 1.7 · Question 30/300 · Hard",
+    "q": "Choose the correct V2 form of WEAVE.",
+    "bn": "",
+    "o": [
+      "weaved",
+      "wove",
+      "woven",
+      "weaving"
+    ],
+    "a": 1,
+    "e": "The simple past is WOVE; the sequence is WEAVE–WOVE–WOVEN."
+  },
+  {
+    "topic": "Irregular verb forms",
+    "sub": "Verb Basic · Part 1.7 · Question 31/300 · Hard",
+    "q": "Which option gives the correct V3 form of MISLEAD?",
+    "bn": "",
+    "o": [
+      "misleaded",
+      "misleading",
+      "misled",
+      "misleaden"
+    ],
+    "a": 2,
+    "e": "mislead–misled–misled; the past participle is misled."
+  },
+  {
+    "topic": "Irregular verb forms",
+    "sub": "Verb Basic · Part 1.7 · Question 32/300 · Hard",
+    "q": "Which option gives the correct V2 form of MISLEAD?",
+    "bn": "",
+    "o": [
+      "misleaden",
+      "misled",
+      "misleaded",
+      "misleading"
+    ],
+    "a": 1,
+    "e": "The simple past form is misled; the sequence is mislead–misled–misled."
+  },
+  {
+    "topic": "Irregular verb forms",
+    "sub": "Verb Basic · Part 1.7 · Question 33/300 · Hard",
+    "q": "Which option gives the correct V3 form of OVERCOME?",
+    "bn": "",
+    "o": [
+      "overcame",
+      "overcomeed",
+      "overcomeing",
+      "overcome"
+    ],
+    "a": 3,
+    "e": "overcome–overcame–overcome; the past participle is overcome."
+  },
+  {
+    "topic": "Irregular verb forms",
+    "sub": "Verb Basic · Part 1.7 · Question 34/300 · Hard",
+    "q": "Which option gives the correct V2 form of OVERCOME?",
+    "bn": "",
+    "o": [
+      "overcomeing",
+      "overcame",
+      "overcomeed",
+      "overcome"
+    ],
+    "a": 1,
+    "e": "The simple past form is overcame; the sequence is overcome–overcame–overcome."
+  },
+  {
+    "topic": "Irregular verb forms",
+    "sub": "Verb Basic · Part 1.7 · Question 35/300 · Hard",
+    "q": "Which option gives the correct V3 form of SEEK?",
+    "bn": "",
+    "o": [
+      "seeken",
+      "sought",
+      "seeked",
+      "seeking"
+    ],
+    "a": 1,
+    "e": "seek–sought–sought; the past participle is sought."
+  },
+  {
+    "topic": "Irregular verb forms",
+    "sub": "Verb Basic · Part 1.7 · Question 36/300 · Hard",
+    "q": "Which option gives the correct V2 form of SEEK?",
+    "bn": "",
+    "o": [
+      "seeken",
+      "seeked",
+      "seeking",
+      "sought"
+    ],
+    "a": 3,
+    "e": "The simple past form is sought; the sequence is seek–sought–sought."
+  },
+  {
+    "topic": "Irregular verb forms",
+    "sub": "Verb Basic · Part 1.7 · Question 37/300 · Hard",
+    "q": "Which option gives the correct V3 form of STRIVE?",
+    "bn": "",
+    "o": [
+      "strove",
+      "striveed",
+      "striveing",
+      "striven"
+    ],
+    "a": 3,
+    "e": "strive–strove–striven; the past participle is striven."
+  },
+  {
+    "topic": "Irregular verb forms",
+    "sub": "Verb Basic · Part 1.7 · Question 38/300 · Hard",
+    "q": "Which option gives the correct V2 form of STRIVE?",
+    "bn": "",
+    "o": [
+      "striveing",
+      "striven",
+      "strove",
+      "striveed"
+    ],
+    "a": 2,
+    "e": "The simple past form is strove; the sequence is strive–strove–striven."
+  },
+  {
+    "topic": "Irregular verb forms",
+    "sub": "Verb Basic · Part 1.7 · Question 39/300 · Hard",
+    "q": "Which option gives the correct V3 form of WITHSTAND?",
+    "bn": "",
+    "o": [
+      "withstood",
+      "withstanding",
+      "withstanden",
+      "withstanded"
+    ],
+    "a": 0,
+    "e": "withstand–withstood–withstood; the past participle is withstood."
+  },
+  {
+    "topic": "Irregular verb forms",
+    "sub": "Verb Basic · Part 1.7 · Question 40/300 · Hard",
+    "q": "Which option gives the correct V2 form of WITHSTAND?",
+    "bn": "",
+    "o": [
+      "withstood",
+      "withstanden",
+      "withstanded",
+      "withstanding"
+    ],
+    "a": 0,
+    "e": "The simple past form is withstood; the sequence is withstand–withstood–withstood."
+  },
+  {
+    "topic": "Gerunds and infinitives",
+    "sub": "Verb Basic · Part 1.7 · Question 41/300 · Hard",
+    "q": "The director admitted ___ the figures after the audit.",
+    "bn": "",
+    "o": [
+      "having altered",
+      "have altered",
+      "to have altered",
+      "to altering"
+    ],
+    "a": 0,
+    "e": "ADMIT is followed by a gerund; the perfect gerund marks an earlier action."
+  },
+  {
+    "topic": "Gerunds and infinitives",
+    "sub": "Verb Basic · Part 1.7 · Question 42/300 · Hard",
+    "q": "Which form correctly completes the verb pattern after ADMIT?",
+    "bn": "",
+    "o": [
+      "to altering",
+      "have altered",
+      "having altered",
+      "to have altered"
+    ],
+    "a": 2,
+    "e": "ADMIT is followed by a gerund; the perfect gerund marks an earlier action."
+  },
+  {
+    "topic": "Gerunds and infinitives",
+    "sub": "Verb Basic · Part 1.7 · Question 43/300 · Hard",
+    "q": "The witness resented ___ as unreliable without supporting evidence.",
+    "bn": "",
+    "o": [
+      "to be treated",
+      "being treated",
+      "to treating",
+      "be treated"
+    ],
+    "a": 1,
+    "e": "RESENT is followed by a gerund."
+  },
+  {
+    "topic": "Gerunds and infinitives",
+    "sub": "Verb Basic · Part 1.7 · Question 44/300 · Hard",
+    "q": "Which form correctly completes the verb pattern after RESENT?",
+    "bn": "",
+    "o": [
+      "being treated",
+      "to be treated",
+      "be treated",
+      "to treating"
+    ],
+    "a": 0,
+    "e": "RESENT is followed by a gerund."
+  },
+  {
+    "topic": "Gerunds and infinitives",
+    "sub": "Verb Basic · Part 1.7 · Question 45/300 · Hard",
+    "q": "The team anticipates ___ a formal response by Monday.",
+    "bn": "",
+    "o": [
+      "receive",
+      "receiving",
+      "to receiving",
+      "to receive"
+    ],
+    "a": 1,
+    "e": "ANTICIPATE takes a gerund, not a to-infinitive."
+  },
+  {
+    "topic": "Gerunds and infinitives",
+    "sub": "Verb Basic · Part 1.7 · Question 46/300 · Hard",
+    "q": "Which form correctly completes the verb pattern after ANTICIPATE?",
+    "bn": "",
+    "o": [
+      "receiving",
+      "to receiving",
+      "to receive",
+      "receive"
+    ],
+    "a": 0,
+    "e": "ANTICIPATE takes a gerund, not a to-infinitive."
+  },
+  {
+    "topic": "Gerunds and infinitives",
+    "sub": "Verb Basic · Part 1.7 · Question 47/300 · Hard",
+    "q": "The board deferred ___ a final decision until the review was complete.",
+    "bn": "",
+    "o": [
+      "to make",
+      "making",
+      "make",
+      "to making"
+    ],
+    "a": 1,
+    "e": "DEFER is followed by a gerund."
+  },
+  {
+    "topic": "Gerunds and infinitives",
+    "sub": "Verb Basic · Part 1.7 · Question 48/300 · Hard",
+    "q": "Which form correctly completes the verb pattern after DEFER?",
+    "bn": "",
+    "o": [
+      "to making",
+      "make",
+      "to make",
+      "making"
+    ],
+    "a": 3,
+    "e": "DEFER is followed by a gerund."
+  },
+  {
+    "topic": "Gerunds and infinitives",
+    "sub": "Verb Basic · Part 1.7 · Question 49/300 · Hard",
+    "q": "The officer refrained ___ during the confidential proceedings.",
+    "bn": "",
+    "o": [
+      "to comment",
+      "comment",
+      "from commenting",
+      "from comment"
+    ],
+    "a": 2,
+    "e": "REFRAIN is followed by FROM + gerund."
+  },
+  {
+    "topic": "Gerunds and infinitives",
+    "sub": "Verb Basic · Part 1.7 · Question 50/300 · Hard",
+    "q": "Which form correctly completes the verb pattern after REFRAIN?",
+    "bn": "",
+    "o": [
+      "from comment",
+      "from commenting",
+      "to comment",
+      "comment"
+    ],
+    "a": 1,
+    "e": "REFRAIN is followed by FROM + gerund."
+  },
+  {
+    "topic": "Gerunds and infinitives",
+    "sub": "Verb Basic · Part 1.7 · Question 51/300 · Hard",
+    "q": "The director contemplated ___ before the inquiry concluded.",
+    "bn": "",
+    "o": [
+      "to resigning",
+      "resign",
+      "resigning",
+      "to resign"
+    ],
+    "a": 2,
+    "e": "CONTEMPLATE takes a gerund."
+  },
+  {
+    "topic": "Gerunds and infinitives",
+    "sub": "Verb Basic · Part 1.7 · Question 52/300 · Hard",
+    "q": "Which form correctly completes the verb pattern after CONTEMPLATE?",
+    "bn": "",
+    "o": [
+      "to resigning",
+      "resign",
+      "to resign",
+      "resigning"
+    ],
+    "a": 3,
+    "e": "CONTEMPLATE takes a gerund."
+  },
+  {
+    "topic": "Gerunds and infinitives",
+    "sub": "Verb Basic · Part 1.7 · Question 53/300 · Hard",
+    "q": "The official denied ___ the confidential records.",
+    "bn": "",
+    "o": [
+      "have leaked",
+      "to have leaked",
+      "having leaked",
+      "to leaking"
+    ],
+    "a": 2,
+    "e": "DENY is followed by a gerund; the perfect gerund marks an earlier act."
+  },
+  {
+    "topic": "Gerunds and infinitives",
+    "sub": "Verb Basic · Part 1.7 · Question 54/300 · Hard",
+    "q": "Which form correctly completes the verb pattern after DENY?",
+    "bn": "",
+    "o": [
+      "to have leaked",
+      "having leaked",
+      "have leaked",
+      "to leaking"
+    ],
+    "a": 1,
+    "e": "DENY is followed by a gerund; the perfect gerund marks an earlier act."
+  },
+  {
+    "topic": "Gerunds and infinitives",
+    "sub": "Verb Basic · Part 1.7 · Question 55/300 · Hard",
+    "q": "The company risked ___ the contract by ignoring the deadline.",
+    "bn": "",
+    "o": [
+      "to lose",
+      "lose",
+      "losing",
+      "to losing"
+    ],
+    "a": 2,
+    "e": "RISK takes a gerund."
+  },
+  {
+    "topic": "Gerunds and infinitives",
+    "sub": "Verb Basic · Part 1.7 · Question 56/300 · Hard",
+    "q": "Which form correctly completes the verb pattern after RISK?",
+    "bn": "",
+    "o": [
+      "to lose",
+      "losing",
+      "lose",
+      "to losing"
+    ],
+    "a": 1,
+    "e": "RISK takes a gerund."
+  },
+  {
+    "topic": "Gerunds and infinitives",
+    "sub": "Verb Basic · Part 1.7 · Question 57/300 · Hard",
+    "q": "The circumstances warrant ___ the complaint thoroughly.",
+    "bn": "",
+    "o": [
+      "to investigate",
+      "investigating",
+      "investigate",
+      "to investigating"
+    ],
+    "a": 1,
+    "e": "WARRANT can take a gerund as its object."
+  },
+  {
+    "topic": "Gerunds and infinitives",
+    "sub": "Verb Basic · Part 1.7 · Question 58/300 · Hard",
+    "q": "Which form correctly completes the verb pattern after WARRANT?",
+    "bn": "",
+    "o": [
+      "to investigate",
+      "investigating",
+      "investigate",
+      "to investigating"
+    ],
+    "a": 1,
+    "e": "WARRANT can take a gerund as its object."
+  },
+  {
+    "topic": "Gerunds and infinitives",
+    "sub": "Verb Basic · Part 1.7 · Question 59/300 · Hard",
+    "q": "The committee proposed ___ the launch until the safety checks were complete.",
+    "bn": "",
+    "o": [
+      "to postpone",
+      "to postponing",
+      "postponing",
+      "postpone"
+    ],
+    "a": 2,
+    "e": "PROPOSE meaning suggest is followed by a gerund."
+  },
+  {
+    "topic": "Gerunds and infinitives",
+    "sub": "Verb Basic · Part 1.7 · Question 60/300 · Hard",
+    "q": "Which form correctly completes the verb pattern after PROPOSE?",
+    "bn": "",
+    "o": [
+      "postponing",
+      "to postpone",
+      "postpone",
+      "to postponing"
+    ],
+    "a": 0,
+    "e": "PROPOSE meaning suggest is followed by a gerund."
+  },
+  {
+    "topic": "Gerunds and infinitives",
+    "sub": "Verb Basic · Part 1.7 · Question 61/300 · Hard",
+    "q": "The contractor undertook ___ the system before the inspection.",
+    "bn": "",
+    "o": [
+      "to completing",
+      "completing",
+      "to complete",
+      "complete"
+    ],
+    "a": 2,
+    "e": "UNDERTAKE is followed by a to-infinitive."
+  },
+  {
+    "topic": "Gerunds and infinitives",
+    "sub": "Verb Basic · Part 1.7 · Question 62/300 · Hard",
+    "q": "The committee undertook ___ the allegations independently.",
+    "bn": "",
+    "o": [
+      "investigating",
+      "to investigate",
+      "investigate",
+      "to investigating"
+    ],
+    "a": 1,
+    "e": "UNDERTAKE is followed by a TO-infinitive."
+  },
+  {
+    "topic": "Gerunds and infinitives",
+    "sub": "Verb Basic · Part 1.7 · Question 63/300 · Hard",
+    "q": "The lawyer hesitated ___ the witness’s account directly.",
+    "bn": "",
+    "o": [
+      "challenging",
+      "to challenging",
+      "to challenge",
+      "challenge"
+    ],
+    "a": 2,
+    "e": "HESITATE takes a to-infinitive."
+  },
+  {
+    "topic": "Gerunds and infinitives",
+    "sub": "Verb Basic · Part 1.7 · Question 64/300 · Hard",
+    "q": "The counsel hesitated before ___ the witness directly.",
+    "bn": "",
+    "o": [
+      "challenge",
+      "to challenge",
+      "challenging",
+      "challenged"
+    ],
+    "a": 2,
+    "e": "AFTER a preposition, use a gerund: before challenging."
+  },
+  {
+    "topic": "Gerunds and infinitives",
+    "sub": "Verb Basic · Part 1.7 · Question 65/300 · Hard",
+    "q": "The research team endeavoured ___ the cause of the failure.",
+    "bn": "",
+    "o": [
+      "establishing",
+      "to establish",
+      "to establishing",
+      "establish"
+    ],
+    "a": 1,
+    "e": "ENDEAVOUR takes a to-infinitive."
+  },
+  {
+    "topic": "Gerunds and infinitives",
+    "sub": "Verb Basic · Part 1.7 · Question 66/300 · Hard",
+    "q": "The laboratory endeavoured ___ the source of contamination.",
+    "bn": "",
+    "o": [
+      "identifying",
+      "identify",
+      "to identify",
+      "to identifying"
+    ],
+    "a": 2,
+    "e": "ENDEAVOUR is followed by a TO-infinitive."
+  },
+  {
+    "topic": "Gerunds and infinitives",
+    "sub": "Verb Basic · Part 1.7 · Question 67/300 · Hard",
+    "q": "The witness consented ___ the relevant details to the panel.",
+    "bn": "",
+    "o": [
+      "to disclosing",
+      "to disclose",
+      "disclosing",
+      "disclose"
+    ],
+    "a": 1,
+    "e": "CONSENT takes a to-infinitive."
+  },
+  {
+    "topic": "Gerunds and infinitives",
+    "sub": "Verb Basic · Part 1.7 · Question 68/300 · Hard",
+    "q": "The witness consented ___ a supplementary statement.",
+    "bn": "",
+    "o": [
+      "give",
+      "to give",
+      "giving",
+      "to giving"
+    ],
+    "a": 1,
+    "e": "CONSENT is followed by a TO-infinitive: consented to give."
+  },
+  {
+    "topic": "Gerunds and infinitives",
+    "sub": "Verb Basic · Part 1.7 · Question 69/300 · Hard",
+    "q": "The applicant pretended ___ the instructions despite being confused.",
+    "bn": "",
+    "o": [
+      "understand",
+      "understanding",
+      "to understanding",
+      "to understand"
+    ],
+    "a": 3,
+    "e": "PRETEND takes a to-infinitive."
+  },
+  {
+    "topic": "Gerunds and infinitives",
+    "sub": "Verb Basic · Part 1.7 · Question 70/300 · Hard",
+    "q": "The suspect pretended ___ asleep when the officers entered.",
+    "bn": "",
+    "o": [
+      "being",
+      "to be",
+      "be",
+      "been"
+    ],
+    "a": 1,
+    "e": "PRETEND is followed by a TO-infinitive."
+  },
+  {
+    "topic": "Gerunds and infinitives",
+    "sub": "Verb Basic · Part 1.7 · Question 71/300 · Hard",
+    "q": "The supplier failed ___ with the revised standards.",
+    "bn": "",
+    "o": [
+      "to complying",
+      "comply",
+      "to comply",
+      "complying"
+    ],
+    "a": 2,
+    "e": "FAIL takes a to-infinitive."
+  },
+  {
+    "topic": "Gerunds and infinitives",
+    "sub": "Verb Basic · Part 1.7 · Question 72/300 · Hard",
+    "q": "The board required the director ___ the revised undertaking before Friday.",
+    "bn": "",
+    "o": [
+      "to arrange",
+      "arranging",
+      "arrange",
+      "to arranging"
+    ],
+    "a": 0,
+    "e": "REQUIRE + object + TO-infinitive: required the director to arrange."
+  },
+  {
+    "topic": "Gerunds and infinitives",
+    "sub": "Verb Basic · Part 1.7 · Question 73/300 · Hard",
+    "q": "Before the hearing, the parties arranged ___ a joint inspection of the disputed property.",
+    "bn": "",
+    "o": [
+      "conducting",
+      "to conduct",
+      "conduct",
+      "to conducting"
+    ],
+    "a": 1,
+    "e": "ARRANGE is followed by a TO-infinitive: arranged to conduct a joint inspection."
+  },
+  {
+    "topic": "Gerunds and infinitives",
+    "sub": "Verb Basic · Part 1.7 · Question 74/300 · Hard",
+    "q": "The board required the director ___ the revised undertaking before the deadline.",
+    "bn": "",
+    "o": [
+      "replacing",
+      "replace",
+      "to replacing",
+      "to replace"
+    ],
+    "a": 3,
+    "e": "REQUIRE + object + TO-infinitive: required the director to replace."
+  },
+  {
+    "topic": "Gerunds and infinitives",
+    "sub": "Verb Basic · Part 1.7 · Question 75/300 · Hard",
+    "q": "The witness claimed ___ the original document before it was altered.",
+    "bn": "",
+    "o": [
+      "comment",
+      "commenting",
+      "to commenting",
+      "to have seen"
+    ],
+    "a": 3,
+    "e": "CLAIM can take a perfect infinitive to refer to an earlier action: claimed to have seen."
+  },
+  {
+    "topic": "Gerunds and infinitives",
+    "sub": "Verb Basic · Part 1.7 · Question 76/300 · Hard",
+    "q": "The official regrets ___ the confidential figures at yesterday’s meeting.",
+    "bn": "",
+    "o": [
+      "inform",
+      "to inform",
+      "informing",
+      "to informing"
+    ],
+    "a": 2,
+    "e": "REGRET + gerund refers to regret about an earlier action."
+  },
+  {
+    "topic": "Gerunds and infinitives",
+    "sub": "Verb Basic · Part 1.7 · Question 77/300 · Hard",
+    "q": "The firm could not afford ___ the entire system again.",
+    "bn": "",
+    "o": [
+      "to replace",
+      "replace",
+      "replacing",
+      "to replacing"
+    ],
+    "a": 0,
+    "e": "AFFORD is followed by a TO-infinitive: could not afford to replace."
+  },
+  {
+    "topic": "Gerunds and infinitives",
+    "sub": "Verb Basic · Part 1.7 · Question 78/300 · Hard",
+    "q": "I clearly remember ___ the archive door before leaving last night.",
+    "bn": "",
+    "o": [
+      "to lock",
+      "locking",
+      "lock",
+      "to locking"
+    ],
+    "a": 1,
+    "e": "REMEMBER + gerund refers to recalling an earlier action: remember locking."
+  },
+  {
+    "topic": "Gerunds and infinitives",
+    "sub": "Verb Basic · Part 1.7 · Question 79/300 · Hard",
+    "q": "The spokesperson declined ___ on the allegations.",
+    "bn": "",
+    "o": [
+      "to commenting",
+      "comment",
+      "commenting",
+      "to comment"
+    ],
+    "a": 3,
+    "e": "DECLINE is followed by a TO-infinitive: declined to comment."
+  },
+  {
+    "topic": "Gerunds and infinitives",
+    "sub": "Verb Basic · Part 1.7 · Question 80/300 · Hard",
+    "q": "The chairperson asked the delegates to stop ___ over minor wording.",
+    "bn": "",
+    "o": [
+      "to argue",
+      "argue",
+      "arguing",
+      "argued"
+    ],
+    "a": 2,
+    "e": "STOP + gerund means cease the activity: stop arguing."
+  },
+  {
+    "topic": "Gerunds and infinitives",
+    "sub": "Verb Basic · Part 1.7 · Question 81/300 · Hard",
+    "q": "Which form correctly completes the construction BE ACCUSTOMED TO + ___ ?",
+    "bn": "",
+    "o": [
+      "worked",
+      "to work",
+      "working",
+      "work"
+    ],
+    "a": 2,
+    "e": "The phrase BE ACCUSTOMED TO takes a noun or gerund because TO is a preposition."
+  },
+  {
+    "topic": "Gerunds and infinitives",
+    "sub": "Verb Basic · Part 1.7 · Question 82/300 · Hard",
+    "q": "Which form correctly completes the construction BE COMMITTED TO + ___ ?",
+    "bn": "",
+    "o": [
+      "to reduce",
+      "reduce",
+      "reduced",
+      "reducing"
+    ],
+    "a": 3,
+    "e": "COMMITTED TO takes a gerund; TO is a preposition."
+  },
+  {
+    "topic": "Gerunds and infinitives",
+    "sub": "Verb Basic · Part 1.7 · Question 83/300 · Hard",
+    "q": "Which form correctly completes the construction BE ON THE VERGE OF + ___ ?",
+    "bn": "",
+    "o": [
+      "to resign",
+      "resigned",
+      "resigning",
+      "resign"
+    ],
+    "a": 2,
+    "e": "VERGE OF is followed by a noun or gerund."
+  },
+  {
+    "topic": "Gerunds and infinitives",
+    "sub": "Verb Basic · Part 1.7 · Question 84/300 · Hard",
+    "q": "Which form correctly completes the construction BE INTENT ON + ___ ?",
+    "bn": "",
+    "o": [
+      "obtained",
+      "obtain",
+      "obtaining",
+      "to obtain"
+    ],
+    "a": 2,
+    "e": "INTENT ON takes a gerund."
+  },
+  {
+    "topic": "Gerunds and infinitives",
+    "sub": "Verb Basic · Part 1.7 · Question 85/300 · Hard",
+    "q": "Which form correctly completes the construction BE INCAPABLE OF + ___ ?",
+    "bn": "",
+    "o": [
+      "to distinguish",
+      "distinguishing",
+      "distinguish",
+      "distinguished"
+    ],
+    "a": 1,
+    "e": "INCAPABLE OF takes a gerund."
+  },
+  {
+    "topic": "Gerunds and infinitives",
+    "sub": "Verb Basic · Part 1.7 · Question 86/300 · Hard",
+    "q": "Which form correctly completes the construction BE LIABLE TO + ___ ?",
+    "bn": "",
+    "o": [
+      "make",
+      "making",
+      "to making",
+      "made"
+    ],
+    "a": 0,
+    "e": "LIABLE TO here takes a base infinitive."
+  },
+  {
+    "topic": "Gerunds and infinitives",
+    "sub": "Verb Basic · Part 1.7 · Question 87/300 · Hard",
+    "q": "Which form correctly completes the construction BE EAGER + ___ ?",
+    "bn": "",
+    "o": [
+      "to negotiating",
+      "negotiating",
+      "negotiate",
+      "to negotiate"
+    ],
+    "a": 3,
+    "e": "EAGER takes a to-infinitive."
+  },
+  {
+    "topic": "Gerunds and infinitives",
+    "sub": "Verb Basic · Part 1.7 · Question 88/300 · Hard",
+    "q": "Which form correctly completes the construction BE RELUCTANT + ___ ?",
+    "bn": "",
+    "o": [
+      "testifying",
+      "testify",
+      "to testify",
+      "to testifying"
+    ],
+    "a": 2,
+    "e": "RELUCTANT takes a to-infinitive."
+  },
+  {
+    "topic": "Gerunds and infinitives",
+    "sub": "Verb Basic · Part 1.7 · Question 89/300 · Hard",
+    "q": "Which form correctly completes the construction BE INCLINED + ___ ?",
+    "bn": "",
+    "o": [
+      "disagree",
+      "disagreeing",
+      "to disagreeing",
+      "to disagree"
+    ],
+    "a": 3,
+    "e": "INCLINED takes a to-infinitive."
+  },
+  {
+    "topic": "Gerunds and infinitives",
+    "sub": "Verb Basic · Part 1.7 · Question 90/300 · Hard",
+    "q": "Which form correctly completes the construction BE ENTITLED + ___ ?",
+    "bn": "",
+    "o": [
+      "claim",
+      "to claiming",
+      "claiming",
+      "to claim"
+    ],
+    "a": 3,
+    "e": "ENTITLED takes a to-infinitive."
+  },
+  {
+    "topic": "Causative verbs",
+    "sub": "Verb Basic · Part 1.7 · Question 91/300 · Hard",
+    "q": "The supervisor made the trainees ___ the entire report again.",
+    "bn": "",
+    "o": [
+      "rewriting",
+      "rewrite",
+      "to rewrite",
+      "rewrote"
+    ],
+    "a": 1,
+    "e": "MAKE + object + bare infinitive in active causative."
+  },
+  {
+    "topic": "Causative verbs",
+    "sub": "Verb Basic · Part 1.7 · Question 92/300 · Hard",
+    "q": "The trainees were made ___ the entire report again.",
+    "bn": "",
+    "o": [
+      "rewrite",
+      "rewritten",
+      "rewriting",
+      "to rewrite"
+    ],
+    "a": 3,
+    "e": "In the passive, MAKE is followed by TO + infinitive."
+  },
+  {
+    "topic": "Causative verbs",
+    "sub": "Verb Basic · Part 1.7 · Question 93/300 · Hard",
+    "q": "I had the technician ___ the faulty circuit.",
+    "bn": "",
+    "o": [
+      "to inspect",
+      "inspected",
+      "inspecting",
+      "inspect"
+    ],
+    "a": 3,
+    "e": "HAVE + person + bare infinitive."
+  },
+  {
+    "topic": "Causative verbs",
+    "sub": "Verb Basic · Part 1.7 · Question 94/300 · Hard",
+    "q": "I had the faulty circuit ___ by a technician.",
+    "bn": "",
+    "o": [
+      "inspect",
+      "inspected",
+      "inspecting",
+      "to inspect"
+    ],
+    "a": 1,
+    "e": "HAVE + object + past participle means arrange for a service to be done."
+  },
+  {
+    "topic": "Causative verbs",
+    "sub": "Verb Basic · Part 1.7 · Question 95/300 · Hard",
+    "q": "The director got the clerk ___ the figures before dispatch.",
+    "bn": "",
+    "o": [
+      "verified",
+      "to verify",
+      "verify",
+      "verifying"
+    ],
+    "a": 1,
+    "e": "GET + person + TO-infinitive."
+  },
+  {
+    "topic": "Causative verbs",
+    "sub": "Verb Basic · Part 1.7 · Question 96/300 · Hard",
+    "q": "The director got the figures ___ before dispatch.",
+    "bn": "",
+    "o": [
+      "verifying",
+      "verified",
+      "to verify",
+      "verify"
+    ],
+    "a": 1,
+    "e": "GET + object + past participle."
+  },
+  {
+    "topic": "Causative verbs",
+    "sub": "Verb Basic · Part 1.7 · Question 97/300 · Hard",
+    "q": "The instructor let the candidates ___ their dictionaries.",
+    "bn": "",
+    "o": [
+      "used",
+      "using",
+      "to use",
+      "use"
+    ],
+    "a": 3,
+    "e": "LET + object + bare infinitive."
+  },
+  {
+    "topic": "Causative verbs",
+    "sub": "Verb Basic · Part 1.7 · Question 98/300 · Hard",
+    "q": "The candidates were allowed ___ their dictionaries.",
+    "bn": "",
+    "o": [
+      "used",
+      "to use",
+      "use",
+      "using"
+    ],
+    "a": 1,
+    "e": "ALLOW + object + TO-infinitive; unlike LET."
+  },
+  {
+    "topic": "Causative verbs",
+    "sub": "Verb Basic · Part 1.7 · Question 99/300 · Hard",
+    "q": "The evidence helped the investigators ___ the sequence of events.",
+    "bn": "",
+    "o": [
+      "reconstructing",
+      "to reconstruct",
+      "reconstructed",
+      "reconstruct"
+    ],
+    "a": 3,
+    "e": "HELP can be followed by a bare infinitive or a to-infinitive."
+  },
+  {
+    "topic": "Causative verbs",
+    "sub": "Verb Basic · Part 1.7 · Question 100/300 · Hard",
+    "q": "The witness was heard ___ that the door had been open.",
+    "bn": "",
+    "o": [
+      "saying",
+      "say",
+      "said",
+      "to say"
+    ],
+    "a": 3,
+    "e": "In passive perception constructions, the infinitive generally takes TO."
+  },
+  {
+    "topic": "Causative verbs",
+    "sub": "Verb Basic · Part 1.7 · Question 101/300 · Hard",
+    "q": "The manager had the junior analyst ___ the figures independently.",
+    "bn": "",
+    "o": [
+      "to verify",
+      "verified",
+      "verify",
+      "verifying"
+    ],
+    "a": 2,
+    "e": "HAVE + person + bare infinitive expresses an arranged action."
+  },
+  {
+    "topic": "Causative verbs",
+    "sub": "Verb Basic · Part 1.7 · Question 102/300 · Hard",
+    "q": "The assistants were made ___ the entire report again.",
+    "bn": "",
+    "o": [
+      "to rewrite",
+      "rewritten",
+      "rewrite",
+      "rewriting"
+    ],
+    "a": 0,
+    "e": "In the passive, MAKE is followed by TO + infinitive."
+  },
+  {
+    "topic": "Causative verbs",
+    "sub": "Verb Basic · Part 1.7 · Question 103/300 · Hard",
+    "q": "I had the electrician ___ the faulty generator.",
+    "bn": "",
+    "o": [
+      "to inspect",
+      "inspect",
+      "inspecting",
+      "inspected"
+    ],
+    "a": 1,
+    "e": "HAVE + person + bare infinitive."
+  },
+  {
+    "topic": "Causative verbs",
+    "sub": "Verb Basic · Part 1.7 · Question 104/300 · Hard",
+    "q": "I had the faulty generator ___ by an electrician.",
+    "bn": "",
+    "o": [
+      "inspecting",
+      "to inspect",
+      "inspect",
+      "inspected"
+    ],
+    "a": 3,
+    "e": "HAVE + object + past participle means arrange for a service to be done."
+  },
+  {
+    "topic": "Causative verbs",
+    "sub": "Verb Basic · Part 1.7 · Question 105/300 · Hard",
+    "q": "The auditor got the accountant ___ the entries before dispatch.",
+    "bn": "",
+    "o": [
+      "verifying",
+      "verify",
+      "verified",
+      "to verify"
+    ],
+    "a": 3,
+    "e": "GET + person + TO-infinitive."
+  },
+  {
+    "topic": "Causative verbs",
+    "sub": "Verb Basic · Part 1.7 · Question 106/300 · Hard",
+    "q": "The auditor got the entries ___ before dispatch.",
+    "bn": "",
+    "o": [
+      "verifying",
+      "verified",
+      "verify",
+      "to verify"
+    ],
+    "a": 1,
+    "e": "GET + object + past participle."
+  },
+  {
+    "topic": "Causative verbs",
+    "sub": "Verb Basic · Part 1.7 · Question 107/300 · Hard",
+    "q": "The invigilator let the delegates ___ their reference books.",
+    "bn": "",
+    "o": [
+      "used",
+      "to use",
+      "use",
+      "using"
+    ],
+    "a": 2,
+    "e": "LET + object + bare infinitive."
+  },
+  {
+    "topic": "Causative verbs",
+    "sub": "Verb Basic · Part 1.7 · Question 108/300 · Hard",
+    "q": "The delegates were allowed ___ their reference books.",
+    "bn": "",
+    "o": [
+      "to use",
+      "used",
+      "use",
+      "using"
+    ],
+    "a": 0,
+    "e": "ALLOW + object + TO-infinitive; unlike LET."
+  },
+  {
+    "topic": "Causative verbs",
+    "sub": "Verb Basic · Part 1.7 · Question 109/300 · Hard",
+    "q": "The evidence helped the reviewers ___ the timeline.",
+    "bn": "",
+    "o": [
+      "reconstruct",
+      "to reconstruct",
+      "reconstructed",
+      "reconstructing"
+    ],
+    "a": 0,
+    "e": "HELP can be followed by a bare infinitive or a to-infinitive."
+  },
+  {
+    "topic": "Causative verbs",
+    "sub": "Verb Basic · Part 1.7 · Question 110/300 · Hard",
+    "q": "The guard was heard ___ that the gate had been open.",
+    "bn": "",
+    "o": [
+      "to say",
+      "said",
+      "saying",
+      "say"
+    ],
+    "a": 0,
+    "e": "In passive perception constructions, the infinitive generally takes TO."
+  },
+  {
+    "topic": "Causative verbs",
+    "sub": "Verb Basic · Part 1.7 · Question 111/300 · Hard",
+    "q": "The court made the defendant ___ the statement aloud.",
+    "bn": "",
+    "o": [
+      "to repeat",
+      "repeated",
+      "repeat",
+      "repeating"
+    ],
+    "a": 2,
+    "e": "MAKE + object + bare infinitive in the active voice."
+  },
+  {
+    "topic": "Causative verbs",
+    "sub": "Verb Basic · Part 1.7 · Question 112/300 · Hard",
+    "q": "The participants were made ___ the entire statement again.",
+    "bn": "",
+    "o": [
+      "rewrite",
+      "rewritten",
+      "to rewrite",
+      "rewriting"
+    ],
+    "a": 2,
+    "e": "In the passive, MAKE is followed by TO + infinitive."
+  },
+  {
+    "topic": "Causative verbs",
+    "sub": "Verb Basic · Part 1.7 · Question 113/300 · Hard",
+    "q": "I had the mechanic ___ the faulty engine.",
+    "bn": "",
+    "o": [
+      "inspect",
+      "to inspect",
+      "inspecting",
+      "inspected"
+    ],
+    "a": 0,
+    "e": "HAVE + person + bare infinitive."
+  },
+  {
+    "topic": "Causative verbs",
+    "sub": "Verb Basic · Part 1.7 · Question 114/300 · Hard",
+    "q": "I had the faulty engine ___ by a mechanic.",
+    "bn": "",
+    "o": [
+      "inspecting",
+      "inspected",
+      "inspect",
+      "to inspect"
+    ],
+    "a": 1,
+    "e": "HAVE + object + past participle means arrange for a service to be done."
+  },
+  {
+    "topic": "Causative verbs",
+    "sub": "Verb Basic · Part 1.7 · Question 115/300 · Hard",
+    "q": "The manager got the assistant ___ the records before dispatch.",
+    "bn": "",
+    "o": [
+      "verify",
+      "verified",
+      "to verify",
+      "verifying"
+    ],
+    "a": 2,
+    "e": "GET + person + TO-infinitive."
+  },
+  {
+    "topic": "Causative verbs",
+    "sub": "Verb Basic · Part 1.7 · Question 116/300 · Hard",
+    "q": "The manager got the records ___ before dispatch.",
+    "bn": "",
+    "o": [
+      "verify",
+      "to verify",
+      "verified",
+      "verifying"
+    ],
+    "a": 2,
+    "e": "GET + object + past participle."
+  },
+  {
+    "topic": "Causative verbs",
+    "sub": "Verb Basic · Part 1.7 · Question 117/300 · Hard",
+    "q": "The coach let the students ___ their notes.",
+    "bn": "",
+    "o": [
+      "used",
+      "to use",
+      "use",
+      "using"
+    ],
+    "a": 2,
+    "e": "LET + object + bare infinitive."
+  },
+  {
+    "topic": "Causative verbs",
+    "sub": "Verb Basic · Part 1.7 · Question 118/300 · Hard",
+    "q": "The students were allowed ___ their notes.",
+    "bn": "",
+    "o": [
+      "used",
+      "to use",
+      "use",
+      "using"
+    ],
+    "a": 1,
+    "e": "ALLOW + object + TO-infinitive; unlike LET."
+  },
+  {
+    "topic": "Causative verbs",
+    "sub": "Verb Basic · Part 1.7 · Question 119/300 · Hard",
+    "q": "The evidence helped the analysts ___ the chain of events.",
+    "bn": "",
+    "o": [
+      "to reconstruct",
+      "reconstructing",
+      "reconstruct",
+      "reconstructed"
+    ],
+    "a": 2,
+    "e": "HELP can be followed by a bare infinitive or a to-infinitive."
+  },
+  {
+    "topic": "Causative verbs",
+    "sub": "Verb Basic · Part 1.7 · Question 120/300 · Hard",
+    "q": "The officer was heard ___ that the entrance had been open.",
+    "bn": "",
+    "o": [
+      "to say",
+      "said",
+      "say",
+      "saying"
+    ],
+    "a": 0,
+    "e": "In passive perception constructions, the infinitive generally takes TO."
+  },
+  {
+    "topic": "Causative verbs",
+    "sub": "Verb Basic · Part 1.7 · Question 121/300 · Hard",
+    "q": "The editor had the proofreader ___ every citation.",
+    "bn": "",
+    "o": [
+      "checking",
+      "check",
+      "to check",
+      "checked"
+    ],
+    "a": 1,
+    "e": "HAVE + person + bare infinitive."
+  },
+  {
+    "topic": "Causative verbs",
+    "sub": "Verb Basic · Part 1.7 · Question 122/300 · Hard",
+    "q": "The new employees were made ___ the entire proposal again.",
+    "bn": "",
+    "o": [
+      "rewriting",
+      "to rewrite",
+      "rewritten",
+      "rewrite"
+    ],
+    "a": 1,
+    "e": "In the passive, MAKE is followed by TO + infinitive."
+  },
+  {
+    "topic": "Causative verbs",
+    "sub": "Verb Basic · Part 1.7 · Question 123/300 · Hard",
+    "q": "I had the engineer ___ the faulty panel.",
+    "bn": "",
+    "o": [
+      "inspecting",
+      "inspect",
+      "inspected",
+      "to inspect"
+    ],
+    "a": 1,
+    "e": "HAVE + person + bare infinitive."
+  },
+  {
+    "topic": "Causative verbs",
+    "sub": "Verb Basic · Part 1.7 · Question 124/300 · Hard",
+    "q": "I had the faulty panel ___ by an engineer.",
+    "bn": "",
+    "o": [
+      "inspecting",
+      "inspected",
+      "inspect",
+      "to inspect"
+    ],
+    "a": 1,
+    "e": "HAVE + object + past participle means arrange for a service to be done."
+  },
+  {
+    "topic": "Causative verbs",
+    "sub": "Verb Basic · Part 1.7 · Question 125/300 · Hard",
+    "q": "The controller got the secretary ___ the totals before dispatch.",
+    "bn": "",
+    "o": [
+      "verified",
+      "to verify",
+      "verify",
+      "verifying"
+    ],
+    "a": 1,
+    "e": "GET + person + TO-infinitive."
+  },
+  {
+    "topic": "Causative verbs",
+    "sub": "Verb Basic · Part 1.7 · Question 126/300 · Hard",
+    "q": "The controller got the totals ___ before dispatch.",
+    "bn": "",
+    "o": [
+      "verify",
+      "to verify",
+      "verified",
+      "verifying"
+    ],
+    "a": 2,
+    "e": "GET + object + past participle."
+  },
+  {
+    "topic": "Causative verbs",
+    "sub": "Verb Basic · Part 1.7 · Question 127/300 · Hard",
+    "q": "The trainer let the applicants ___ their glossaries.",
+    "bn": "",
+    "o": [
+      "to use",
+      "use",
+      "using",
+      "used"
+    ],
+    "a": 1,
+    "e": "LET + object + bare infinitive."
+  },
+  {
+    "topic": "Causative verbs",
+    "sub": "Verb Basic · Part 1.7 · Question 128/300 · Hard",
+    "q": "The applicants were allowed ___ their glossaries.",
+    "bn": "",
+    "o": [
+      "to use",
+      "using",
+      "used",
+      "use"
+    ],
+    "a": 0,
+    "e": "ALLOW + object + TO-infinitive; unlike LET."
+  },
+  {
+    "topic": "Causative verbs",
+    "sub": "Verb Basic · Part 1.7 · Question 129/300 · Hard",
+    "q": "The evidence helped the inspectors ___ the incident timeline.",
+    "bn": "",
+    "o": [
+      "reconstructed",
+      "reconstruct",
+      "to reconstruct",
+      "reconstructing"
+    ],
+    "a": 1,
+    "e": "HELP can be followed by a bare infinitive or a to-infinitive."
+  },
+  {
+    "topic": "Causative verbs",
+    "sub": "Verb Basic · Part 1.7 · Question 130/300 · Hard",
+    "q": "The caretaker was heard ___ that the entrance had been open.",
+    "bn": "",
+    "o": [
+      "saying",
+      "say",
+      "to say",
+      "said"
+    ],
+    "a": 2,
+    "e": "In passive perception constructions, the infinitive generally takes TO."
+  },
+  {
+    "topic": "Verb–preposition patterns",
+    "sub": "Verb Basic · Part 1.7 · Question 131/300 · Hard",
+    "q": "The contractor must ___ the safety regulations.",
+    "bn": "",
+    "o": [
+      "abide on",
+      "abide to",
+      "abide with",
+      "abide by"
+    ],
+    "a": 3,
+    "e": "ABIDE BY means comply with a rule."
+  },
+  {
+    "topic": "Verb–preposition patterns",
+    "sub": "Verb Basic · Part 1.7 · Question 132/300 · Hard",
+    "q": "The supplier must ___ the contract terms.",
+    "bn": "",
+    "o": [
+      "abide to",
+      "abide by",
+      "abide with",
+      "abide on"
+    ],
+    "a": 1,
+    "e": "ABIDE BY means comply with a rule."
+  },
+  {
+    "topic": "Verb–preposition patterns",
+    "sub": "Verb Basic · Part 1.7 · Question 133/300 · Hard",
+    "q": "The discrepancy must be ___ before the accounts are closed.",
+    "bn": "",
+    "o": [
+      "accounted to",
+      "accounted for",
+      "accounted with",
+      "accounted by"
+    ],
+    "a": 1,
+    "e": "ACCOUNT FOR means explain or justify."
+  },
+  {
+    "topic": "Verb–preposition patterns",
+    "sub": "Verb Basic · Part 1.7 · Question 134/300 · Hard",
+    "q": "The unexplained variance must be ___ before the audit is finalised.",
+    "bn": "",
+    "o": [
+      "accounted with",
+      "accounted to",
+      "accounted by",
+      "accounted for"
+    ],
+    "a": 3,
+    "e": "ACCOUNT FOR means explain or justify."
+  },
+  {
+    "topic": "Verb–preposition patterns",
+    "sub": "Verb Basic · Part 1.7 · Question 135/300 · Hard",
+    "q": "The committee decided to ___ voting until all evidence was reviewed.",
+    "bn": "",
+    "o": [
+      "abstain with",
+      "abstain to",
+      "abstain from",
+      "abstain of"
+    ],
+    "a": 2,
+    "e": "ABSTAIN FROM is followed by a noun or gerund."
+  },
+  {
+    "topic": "Verb–preposition patterns",
+    "sub": "Verb Basic · Part 1.7 · Question 136/300 · Hard",
+    "q": "The panel agreed to abstain ___ making a recommendation until Monday.",
+    "bn": "",
+    "o": [
+      "with",
+      "to",
+      "from",
+      "of"
+    ],
+    "a": 2,
+    "e": "ABSTAIN FROM is followed by a noun or gerund."
+  },
+  {
+    "topic": "Verb–preposition patterns",
+    "sub": "Verb Basic · Part 1.7 · Question 137/300 · Hard",
+    "q": "The board finally ___ the revised arrangement.",
+    "bn": "",
+    "o": [
+      "acquiesced on",
+      "acquiesced with",
+      "acquiesced to",
+      "acquiesced in"
+    ],
+    "a": 3,
+    "e": "ACQUIESCE IN means accept reluctantly."
+  },
+  {
+    "topic": "Verb–preposition patterns",
+    "sub": "Verb Basic · Part 1.7 · Question 138/300 · Hard",
+    "q": "The council finally ___ the proposed settlement.",
+    "bn": "",
+    "o": [
+      "acquiesced in",
+      "acquiesced with",
+      "acquiesced to",
+      "acquiesced on"
+    ],
+    "a": 0,
+    "e": "ACQUIESCE IN means accept reluctantly."
+  },
+  {
+    "topic": "Verb–preposition patterns",
+    "sub": "Verb Basic · Part 1.7 · Question 139/300 · Hard",
+    "q": "All applicants must ___ the prescribed format.",
+    "bn": "",
+    "o": [
+      "adhere with",
+      "adhere to",
+      "adhere on",
+      "adhere for"
+    ],
+    "a": 1,
+    "e": "ADHERE TO means follow or stick to."
+  },
+  {
+    "topic": "Verb–preposition patterns",
+    "sub": "Verb Basic · Part 1.7 · Question 140/300 · Hard",
+    "q": "All candidates must ___ the official template.",
+    "bn": "",
+    "o": [
+      "adhere with",
+      "adhere for",
+      "adhere on",
+      "adhere to"
+    ],
+    "a": 3,
+    "e": "ADHERE TO means follow or stick to."
+  },
+  {
+    "topic": "Verb–preposition patterns",
+    "sub": "Verb Basic · Part 1.7 · Question 141/300 · Hard",
+    "q": "The report briefly ___ an earlier investigation.",
+    "bn": "",
+    "o": [
+      "alluded to",
+      "alluded at",
+      "alluded for",
+      "alluded on"
+    ],
+    "a": 0,
+    "e": "ALLUDE TO means refer indirectly."
+  },
+  {
+    "topic": "Verb–preposition patterns",
+    "sub": "Verb Basic · Part 1.7 · Question 142/300 · Hard",
+    "q": "The memorandum briefly ___ the previous inquiry.",
+    "bn": "",
+    "o": [
+      "alluded at",
+      "alluded for",
+      "alluded to",
+      "alluded on"
+    ],
+    "a": 2,
+    "e": "ALLUDE TO means refer indirectly."
+  },
+  {
+    "topic": "Verb–preposition patterns",
+    "sub": "Verb Basic · Part 1.7 · Question 143/300 · Hard",
+    "q": "The officer apologised ___ delaying the proceedings.",
+    "bn": "",
+    "o": [
+      "about to",
+      "with",
+      "for",
+      "of"
+    ],
+    "a": 2,
+    "e": "APOLOGISE FOR identifies the action or reason."
+  },
+  {
+    "topic": "Verb–preposition patterns",
+    "sub": "Verb Basic · Part 1.7 · Question 144/300 · Hard",
+    "q": "The publisher apologised ___ having omitted the author’s name.",
+    "bn": "",
+    "o": [
+      "with",
+      "of",
+      "for",
+      "to"
+    ],
+    "a": 2,
+    "e": "APOLOGISE FOR identifies the action or reason."
+  },
+  {
+    "topic": "Verb–preposition patterns",
+    "sub": "Verb Basic · Part 1.7 · Question 145/300 · Hard",
+    "q": "Candidates should ___ every available opportunity.",
+    "bn": "",
+    "o": [
+      "avail themselves of",
+      "avail them of",
+      "avail themselves from",
+      "avail themselves to"
+    ],
+    "a": 0,
+    "e": "The idiom is AVAIL ONESELF OF."
+  },
+  {
+    "topic": "Verb–preposition patterns",
+    "sub": "Verb Basic · Part 1.7 · Question 146/300 · Hard",
+    "q": "The trainees were encouraged to avail themselves ___ the library facilities.",
+    "bn": "",
+    "o": [
+      "of",
+      "from",
+      "to",
+      "with"
+    ],
+    "a": 0,
+    "e": "The idiom is AVAIL ONESELF OF."
+  },
+  {
+    "topic": "Verb–preposition patterns",
+    "sub": "Verb Basic · Part 1.7 · Question 147/300 · Hard",
+    "q": "The organisation firmly ___ equal access to education.",
+    "bn": "",
+    "o": [
+      "believes on",
+      "believes at",
+      "believes in",
+      "believes for"
+    ],
+    "a": 2,
+    "e": "BELIEVE IN expresses faith in an idea or principle."
+  },
+  {
+    "topic": "Verb–preposition patterns",
+    "sub": "Verb Basic · Part 1.7 · Question 148/300 · Hard",
+    "q": "The institution firmly ___ impartial access to services.",
+    "bn": "",
+    "o": [
+      "believes for",
+      "believes in",
+      "believes on",
+      "believes at"
+    ],
+    "a": 1,
+    "e": "BELIEVE IN expresses faith in an idea or principle."
+  },
+  {
+    "topic": "Verb–preposition patterns",
+    "sub": "Verb Basic · Part 1.7 · Question 149/300 · Hard",
+    "q": "Visitors are advised to ___ loose electrical wires.",
+    "bn": "",
+    "o": [
+      "beware to",
+      "beware from",
+      "beware with",
+      "beware of"
+    ],
+    "a": 3,
+    "e": "BEWARE OF is the fixed construction."
+  },
+  {
+    "topic": "Verb–preposition patterns",
+    "sub": "Verb Basic · Part 1.7 · Question 150/300 · Hard",
+    "q": "Guests are advised to ___ damaged cables.",
+    "bn": "",
+    "o": [
+      "beware from",
+      "beware to",
+      "beware with",
+      "beware of"
+    ],
+    "a": 3,
+    "e": "BEWARE OF is the fixed construction."
+  },
+  {
+    "topic": "Verb–preposition patterns",
+    "sub": "Verb Basic · Part 1.7 · Question 151/300 · Hard",
+    "q": "He never ___ his achievements in public.",
+    "bn": "",
+    "o": [
+      "boasts for",
+      "boasts on",
+      "boasts with",
+      "boasts of"
+    ],
+    "a": 3,
+    "e": "BOAST OF means speak proudly about."
+  },
+  {
+    "topic": "Verb–preposition patterns",
+    "sub": "Verb Basic · Part 1.7 · Question 152/300 · Hard",
+    "q": "She never ___ her achievements in public.",
+    "bn": "",
+    "o": [
+      "boasts with",
+      "boasts of",
+      "boasts for",
+      "boasts on"
+    ],
+    "a": 1,
+    "e": "BOAST OF means speak proudly about."
+  },
+  {
+    "topic": "Verb–preposition patterns",
+    "sub": "Verb Basic · Part 1.7 · Question 153/300 · Hard",
+    "q": "Every department must ___ the new procedure.",
+    "bn": "",
+    "o": [
+      "comply on",
+      "comply for",
+      "comply to",
+      "comply with"
+    ],
+    "a": 3,
+    "e": "COMPLY WITH means act according to a rule."
+  },
+  {
+    "topic": "Verb–preposition patterns",
+    "sub": "Verb Basic · Part 1.7 · Question 154/300 · Hard",
+    "q": "Each division must ___ the approved protocol.",
+    "bn": "",
+    "o": [
+      "comply on",
+      "comply to",
+      "comply for",
+      "comply with"
+    ],
+    "a": 3,
+    "e": "COMPLY WITH means act according to a rule."
+  },
+  {
+    "topic": "Verb–preposition patterns",
+    "sub": "Verb Basic · Part 1.7 · Question 155/300 · Hard",
+    "q": "She chose to ___ her mentor about the difficulty.",
+    "bn": "",
+    "o": [
+      "confide to",
+      "confide in",
+      "confide for",
+      "confide at"
+    ],
+    "a": 1,
+    "e": "CONFIDE IN means trust someone with private information."
+  },
+  {
+    "topic": "Verb–preposition patterns",
+    "sub": "Verb Basic · Part 1.7 · Question 156/300 · Hard",
+    "q": "He chose to ___ his adviser about the difficulty.",
+    "bn": "",
+    "o": [
+      "confide to",
+      "confide at",
+      "confide in",
+      "confide for"
+    ],
+    "a": 2,
+    "e": "CONFIDE IN means trust someone with private information."
+  },
+  {
+    "topic": "Verb–preposition patterns",
+    "sub": "Verb Basic · Part 1.7 · Question 157/300 · Hard",
+    "q": "The final design must ___ the official specifications.",
+    "bn": "",
+    "o": [
+      "conform for",
+      "conform at",
+      "conform to",
+      "conform with to"
+    ],
+    "a": 2,
+    "e": "CONFORM TO means match a standard."
+  },
+  {
+    "topic": "Verb–preposition patterns",
+    "sub": "Verb Basic · Part 1.7 · Question 158/300 · Hard",
+    "q": "The submitted plan must ___ the required standards.",
+    "bn": "",
+    "o": [
+      "conform with to",
+      "conform to",
+      "conform for",
+      "conform at"
+    ],
+    "a": 1,
+    "e": "CONFORM TO means match a standard."
+  },
+  {
+    "topic": "Verb–preposition patterns",
+    "sub": "Verb Basic · Part 1.7 · Question 159/300 · Hard",
+    "q": "The new system can ___ a large volume of requests.",
+    "bn": "",
+    "o": [
+      "cope on",
+      "cope with",
+      "cope for",
+      "cope to"
+    ],
+    "a": 1,
+    "e": "COPE WITH means manage a difficulty or demand."
+  },
+  {
+    "topic": "Verb–preposition patterns",
+    "sub": "Verb Basic · Part 1.7 · Question 160/300 · Hard",
+    "q": "The revised platform can ___ heavy demand.",
+    "bn": "",
+    "o": [
+      "cope on",
+      "cope with",
+      "cope for",
+      "cope to"
+    ],
+    "a": 1,
+    "e": "COPE WITH means manage a difficulty or demand."
+  },
+  {
+    "topic": "Verb–preposition patterns",
+    "sub": "Verb Basic · Part 1.7 · Question 161/300 · Hard",
+    "q": "The revised process allows us to ___ unnecessary paperwork.",
+    "bn": "",
+    "o": [
+      "dispense from",
+      "dispense of",
+      "dispense with",
+      "dispense to"
+    ],
+    "a": 2,
+    "e": "DISPENSE WITH means do without."
+  },
+  {
+    "topic": "Verb–preposition patterns",
+    "sub": "Verb Basic · Part 1.7 · Question 162/300 · Hard",
+    "q": "The updated workflow allows us to ___ redundant forms.",
+    "bn": "",
+    "o": [
+      "dispense with",
+      "dispense from",
+      "dispense of",
+      "dispense to"
+    ],
+    "a": 0,
+    "e": "DISPENSE WITH means do without."
+  },
+  {
+    "topic": "Verb–preposition patterns",
+    "sub": "Verb Basic · Part 1.7 · Question 163/300 · Hard",
+    "q": "The auditor ___ seeing the original receipts.",
+    "bn": "",
+    "o": [
+      "insisted at",
+      "insisted to",
+      "insisted on",
+      "insisted for"
+    ],
+    "a": 2,
+    "e": "INSIST ON is followed by a noun or gerund."
+  },
+  {
+    "topic": "Verb–preposition patterns",
+    "sub": "Verb Basic · Part 1.7 · Question 164/300 · Hard",
+    "q": "Despite objections, the chair insisted ___ reviewing the original file.",
+    "bn": "",
+    "o": [
+      "at",
+      "for",
+      "to",
+      "on"
+    ],
+    "a": 3,
+    "e": "INSIST ON is followed by a noun or gerund."
+  },
+  {
+    "topic": "Verb–preposition patterns",
+    "sub": "Verb Basic · Part 1.7 · Question 165/300 · Hard",
+    "q": "Several residents objected ___ the proposed closure.",
+    "bn": "",
+    "o": [
+      "against to",
+      "to",
+      "for",
+      "with"
+    ],
+    "a": 1,
+    "e": "OBJECT TO takes a noun or gerund; TO is a preposition."
+  },
+  {
+    "topic": "Verb–preposition patterns",
+    "sub": "Verb Basic · Part 1.7 · Question 166/300 · Hard",
+    "q": "The committee is opposed ___ extending the deadline without consultation.",
+    "bn": "",
+    "o": [
+      "to",
+      "against",
+      "with",
+      "for"
+    ],
+    "a": 0,
+    "e": "BE OPPOSED TO is followed by a noun or gerund. Here, TO is a preposition, so it is followed by the gerund EXTENDING."
+  },
+  {
+    "topic": "Verb–preposition patterns",
+    "sub": "Verb Basic · Part 1.7 · Question 167/300 · Hard",
+    "q": "The figures do not ___ the bank statement.",
+    "bn": "",
+    "o": [
+      "reconcile for",
+      "reconcile to",
+      "reconcile with",
+      "reconcile at"
+    ],
+    "a": 2,
+    "e": "RECONCILE WITH means make consistent."
+  },
+  {
+    "topic": "Verb–preposition patterns",
+    "sub": "Verb Basic · Part 1.7 · Question 168/300 · Hard",
+    "q": "The totals do not ___ the ledger.",
+    "bn": "",
+    "o": [
+      "reconcile with",
+      "reconcile for",
+      "reconcile to",
+      "reconcile at"
+    ],
+    "a": 0,
+    "e": "RECONCILE WITH means make consistent."
+  },
+  {
+    "topic": "Verb–preposition patterns",
+    "sub": "Verb Basic · Part 1.7 · Question 169/300 · Hard",
+    "q": "A digital signature may ___ a handwritten one in this process.",
+    "bn": "",
+    "o": [
+      "substitute with",
+      "substitute for",
+      "substitute by",
+      "substitute to"
+    ],
+    "a": 1,
+    "e": "SUBSTITUTE FOR identifies what is replaced."
+  },
+  {
+    "topic": "Verb–preposition patterns",
+    "sub": "Verb Basic · Part 1.7 · Question 170/300 · Hard",
+    "q": "In a separate case, a digital signature may ___ a handwritten one in this process.",
+    "bn": "",
+    "o": [
+      "substitute to",
+      "substitute with",
+      "substitute by",
+      "substitute for"
+    ],
+    "a": 3,
+    "e": "SUBSTITUTE FOR identifies what is replaced."
+  },
+  {
+    "topic": "Advanced auxiliaries and modals",
+    "sub": "Verb Basic · Part 1.7 · Question 171/300 · Hard",
+    "q": "The figures are incomplete; the final total ___ be higher than the estimate.",
+    "bn": "",
+    "o": [
+      "may",
+      "ought to have",
+      "must",
+      "need"
+    ],
+    "a": 0,
+    "e": "MAY expresses a reasonable possibility, not certainty."
+  },
+  {
+    "topic": "Advanced auxiliaries and modals",
+    "sub": "Verb Basic · Part 1.7 · Question 172/300 · Hard",
+    "q": "The latest measurements are incomplete; the final cost ___ exceed the estimate.",
+    "bn": "",
+    "o": [
+      "may",
+      "must not",
+      "would rather",
+      "need not"
+    ],
+    "a": 0,
+    "e": "MAY expresses possibility; it does not assert certainty."
+  },
+  {
+    "topic": "Advanced auxiliaries and modals",
+    "sub": "Verb Basic · Part 1.7 · Question 173/300 · Hard",
+    "q": "Given the locked room and the missing key, the intruder ___ have entered through the window.",
+    "bn": "",
+    "o": [
+      "can",
+      "must",
+      "should",
+      "ought"
+    ],
+    "a": 1,
+    "e": "MUST HAVE + V3 expresses a strong deduction about the past."
+  },
+  {
+    "topic": "Advanced auxiliaries and modals",
+    "sub": "Verb Basic · Part 1.7 · Question 174/300 · Hard",
+    "q": "The security log is missing, but the room was locked. The intruder ___ have entered through the window.",
+    "bn": "",
+    "o": [
+      "must",
+      "might not",
+      "would rather",
+      "need not"
+    ],
+    "a": 0,
+    "e": "MUST HAVE + V3 expresses a strong deduction about a past event."
+  },
+  {
+    "topic": "Advanced auxiliaries and modals",
+    "sub": "Verb Basic · Part 1.7 · Question 175/300 · Hard",
+    "q": "You ___ have sent the original document; a scanned copy was sufficient.",
+    "bn": "",
+    "o": [
+      "ought not",
+      "could not",
+      "must not",
+      "need not"
+    ],
+    "a": 3,
+    "e": "NEED NOT HAVE + V3 means the action was unnecessary, though it may have happened."
+  },
+  {
+    "topic": "Advanced auxiliaries and modals",
+    "sub": "Verb Basic · Part 1.7 · Question 176/300 · Hard",
+    "q": "You ___ have sent the duplicate set; the department required only one copy.",
+    "bn": "",
+    "o": [
+      "need not",
+      "must not",
+      "would rather",
+      "ought to"
+    ],
+    "a": 0,
+    "e": "NEED NOT HAVE + V3 means the action was unnecessary, though it may have happened."
+  },
+  {
+    "topic": "Advanced auxiliaries and modals",
+    "sub": "Verb Basic · Part 1.7 · Question 177/300 · Hard",
+    "q": "The applicant ___ have misunderstood the instruction; the form is filled in correctly.",
+    "bn": "",
+    "o": [
+      "cannot",
+      "must",
+      "should",
+      "ought to"
+    ],
+    "a": 0,
+    "e": "CANNOT HAVE + V3 expresses a strong negative deduction about the past."
+  },
+  {
+    "topic": "Advanced auxiliaries and modals",
+    "sub": "Verb Basic · Part 1.7 · Question 178/300 · Hard",
+    "q": "The committee ___ have consulted the legal team before signing the agreement; doing so was essential.",
+    "bn": "",
+    "o": [
+      "should",
+      "need not",
+      "would rather",
+      "must not"
+    ],
+    "a": 0,
+    "e": "SHOULD HAVE + V3 expresses an advisable or expected action that was not completed."
+  },
+  {
+    "topic": "Advanced auxiliaries and modals",
+    "sub": "Verb Basic · Part 1.7 · Question 179/300 · Hard",
+    "q": "The committee ___ have reached a decision by now, given the scheduled meeting.",
+    "bn": "",
+    "o": [
+      "need not",
+      "should",
+      "would rather",
+      "must not"
+    ],
+    "a": 1,
+    "e": "SHOULD HAVE + V3 can express an expected result by now."
+  },
+  {
+    "topic": "Advanced auxiliaries and modals",
+    "sub": "Verb Basic · Part 1.7 · Question 180/300 · Hard",
+    "q": "The inquiry began yesterday, so the panel ___ have reached a conclusion yet.",
+    "bn": "",
+    "o": [
+      "cannot",
+      "should",
+      "need not",
+      "would rather"
+    ],
+    "a": 0,
+    "e": "CANNOT HAVE + V3 expresses that something was impossible or unlikely up to the present point."
+  },
+  {
+    "topic": "Advanced auxiliaries and modals",
+    "sub": "Verb Basic · Part 1.7 · Question 181/300 · Hard",
+    "q": "The documents ___ have been destroyed before the inspection; the CCTV recording shows them intact in the archive afterwards.",
+    "bn": "",
+    "o": [
+      "must",
+      "ought to",
+      "cannot",
+      "may"
+    ],
+    "a": 2,
+    "e": "CANNOT HAVE BEEN + V3 expresses a negative deduction about a past event."
+  },
+  {
+    "topic": "Advanced auxiliaries and modals",
+    "sub": "Verb Basic · Part 1.7 · Question 182/300 · Hard",
+    "q": "The signed originals ___ have been destroyed; the inventory confirms that they remain sealed in the archive.",
+    "bn": "",
+    "o": [
+      "cannot",
+      "ought to",
+      "may",
+      "must"
+    ],
+    "a": 0,
+    "e": "CANNOT HAVE BEEN + V3 expresses a negative deduction about a past event."
+  },
+  {
+    "topic": "Advanced auxiliaries and modals",
+    "sub": "Verb Basic · Part 1.7 · Question 183/300 · Hard",
+    "q": "The new bridge ___ be opened next month, provided the final tests are passed.",
+    "bn": "",
+    "o": [
+      "used to",
+      "is to",
+      "ought have",
+      "has to have"
+    ],
+    "a": 1,
+    "e": "BE TO can express an official arrangement or planned event."
+  },
+  {
+    "topic": "Advanced auxiliaries and modals",
+    "sub": "Verb Basic · Part 1.7 · Question 184/300 · Hard",
+    "q": "The new bridge ___ be opened in June, provided the final tests are passed.",
+    "bn": "",
+    "o": [
+      "has to have",
+      "used to",
+      "is to",
+      "ought have"
+    ],
+    "a": 2,
+    "e": "BE TO can express an official arrangement or planned event."
+  },
+  {
+    "topic": "Advanced auxiliaries and modals",
+    "sub": "Verb Basic · Part 1.7 · Question 185/300 · Hard",
+    "q": "The witness ___ to have left the country, according to the preliminary report.",
+    "bn": "",
+    "o": [
+      "has said",
+      "is saying",
+      "said",
+      "is said"
+    ],
+    "a": 3,
+    "e": "BE SAID TO + infinitive is a reporting passive construction."
+  },
+  {
+    "topic": "Advanced auxiliaries and modals",
+    "sub": "Verb Basic · Part 1.7 · Question 186/300 · Hard",
+    "q": "The witness ___ to have left the district, according to the preliminary report.",
+    "bn": "",
+    "o": [
+      "has said",
+      "is saying",
+      "is said",
+      "said"
+    ],
+    "a": 2,
+    "e": "BE SAID TO + infinitive is a reporting passive construction."
+  },
+  {
+    "topic": "Advanced auxiliaries and modals",
+    "sub": "Verb Basic · Part 1.7 · Question 187/300 · Hard",
+    "q": "The suspect is believed ___ the border before dawn.",
+    "bn": "",
+    "o": [
+      "to have crossed",
+      "crossing",
+      "to be cross",
+      "to cross"
+    ],
+    "a": 0,
+    "e": "A perfect infinitive after a reporting passive marks an earlier action."
+  },
+  {
+    "topic": "Advanced auxiliaries and modals",
+    "sub": "Verb Basic · Part 1.7 · Question 188/300 · Hard",
+    "q": "The journey normally takes fifteen minutes. The train left at 9:00; they ___ have reached the city by now.",
+    "bn": "",
+    "o": [
+      "need not",
+      "should",
+      "must not",
+      "would rather"
+    ],
+    "a": 1,
+    "e": "SHOULD HAVE + V3 can express an expected result by a particular time."
+  },
+  {
+    "topic": "Advanced auxiliaries and modals",
+    "sub": "Verb Basic · Part 1.7 · Question 189/300 · Hard",
+    "q": "The minister is expected ___ a statement later today.",
+    "bn": "",
+    "o": [
+      "to have make",
+      "make",
+      "to make",
+      "making"
+    ],
+    "a": 2,
+    "e": "BE EXPECTED TO + V1 is the standard reporting passive pattern."
+  },
+  {
+    "topic": "Advanced auxiliaries and modals",
+    "sub": "Verb Basic · Part 1.7 · Question 190/300 · Hard",
+    "q": "The minister is expected ___ a statement this evening.",
+    "bn": "",
+    "o": [
+      "make",
+      "to make",
+      "making",
+      "to have make"
+    ],
+    "a": 1,
+    "e": "BE EXPECTED TO + V1 is the standard reporting passive pattern."
+  },
+  {
+    "topic": "Advanced auxiliaries and modals",
+    "sub": "Verb Basic · Part 1.7 · Question 191/300 · Hard",
+    "q": "The equipment needs to be ___ by a qualified technician before it can be used safely.",
+    "bn": "",
+    "o": [
+      "service",
+      "servicing",
+      "serviced",
+      "to service"
+    ],
+    "a": 2,
+    "e": "In the structure NEED + TO BE + past participle, the passive form is required: needs to be serviced."
+  },
+  {
+    "topic": "Advanced auxiliaries and modals",
+    "sub": "Verb Basic · Part 1.7 · Question 192/300 · Hard",
+    "q": "You ___ have printed all the forms; the office accepts digital copies.",
+    "bn": "",
+    "o": [
+      "would rather",
+      "should",
+      "need not",
+      "must not"
+    ],
+    "a": 2,
+    "e": "NEED NOT HAVE + V3 means an action was unnecessary, although it may have been done."
+  },
+  {
+    "topic": "Advanced auxiliaries and modals",
+    "sub": "Verb Basic · Part 1.7 · Question 193/300 · Hard",
+    "q": "The regulation requires that the apparatus ___ before the trial can proceed.",
+    "bn": "",
+    "o": [
+      "is serviced",
+      "be serviced",
+      "being serviced",
+      "to be serviced"
+    ],
+    "a": 1,
+    "e": "After REQUIRE THAT, the formal mandative subjunctive uses the base form: that the apparatus be serviced."
+  },
+  {
+    "topic": "Advanced auxiliaries and modals",
+    "sub": "Verb Basic · Part 1.7 · Question 194/300 · Hard",
+    "q": "The officer ___ have overlooked the warning; he quoted it accurately in his report.",
+    "bn": "",
+    "o": [
+      "would rather",
+      "must not",
+      "cannot",
+      "need not"
+    ],
+    "a": 2,
+    "e": "CANNOT HAVE + V3 expresses a strong negative deduction about a past event."
+  },
+  {
+    "topic": "Advanced auxiliaries and modals",
+    "sub": "Verb Basic · Part 1.7 · Question 195/300 · Hard",
+    "q": "Hardly ___ the announcement been made when the phones began ringing.",
+    "bn": "",
+    "o": [
+      "had",
+      "was",
+      "did",
+      "has"
+    ],
+    "a": 0,
+    "e": "HARDLY is commonly followed by inversion with HAD + subject + V3."
+  },
+  {
+    "topic": "Advanced auxiliaries and modals",
+    "sub": "Verb Basic · Part 1.7 · Question 196/300 · Hard",
+    "q": "Hardly ___ the verdict been made when the reporters began ringing.",
+    "bn": "",
+    "o": [
+      "has",
+      "was",
+      "had",
+      "did"
+    ],
+    "a": 2,
+    "e": "HARDLY is commonly followed by inversion with HAD + subject + V3."
+  },
+  {
+    "topic": "Advanced auxiliaries and modals",
+    "sub": "Verb Basic · Part 1.7 · Question 197/300 · Hard",
+    "q": "No sooner had the train stopped ___ the passengers rushed towards the exit.",
+    "bn": "",
+    "o": [
+      "while",
+      "when",
+      "then",
+      "than"
+    ],
+    "a": 3,
+    "e": "NO SOONER is paired with THAN."
+  },
+  {
+    "topic": "Advanced auxiliaries and modals",
+    "sub": "Verb Basic · Part 1.7 · Question 198/300 · Hard",
+    "q": "No sooner had the express stopped ___ the commuters rushed towards the exit.",
+    "bn": "",
+    "o": [
+      "then",
+      "when",
+      "than",
+      "while"
+    ],
+    "a": 2,
+    "e": "NO SOONER is paired with THAN."
+  },
+  {
+    "topic": "Advanced auxiliaries and modals",
+    "sub": "Verb Basic · Part 1.7 · Question 199/300 · Hard",
+    "q": "Scarcely had the witness begun speaking ___ the judge interrupted.",
+    "bn": "",
+    "o": [
+      "while",
+      "then",
+      "when",
+      "than"
+    ],
+    "a": 2,
+    "e": "SCARCELY is commonly paired with WHEN."
+  },
+  {
+    "topic": "Advanced auxiliaries and modals",
+    "sub": "Verb Basic · Part 1.7 · Question 200/300 · Hard",
+    "q": "Scarcely had the guard begun speaking ___ the judge interrupted.",
+    "bn": "",
+    "o": [
+      "while",
+      "then",
+      "when",
+      "than"
+    ],
+    "a": 2,
+    "e": "SCARCELY is commonly paired with WHEN."
+  },
+  {
+    "topic": "Advanced auxiliaries and modals",
+    "sub": "Verb Basic · Part 1.7 · Question 201/300 · Hard",
+    "q": "Only after the audit ___ the extent of the loss become clear.",
+    "bn": "",
+    "o": [
+      "has",
+      "had",
+      "was",
+      "did"
+    ],
+    "a": 3,
+    "e": "ONLY + fronted adverbial triggers subject–auxiliary inversion."
+  },
+  {
+    "topic": "Advanced auxiliaries and modals",
+    "sub": "Verb Basic · Part 1.7 · Question 202/300 · Hard",
+    "q": "Only after the review ___ the extent of the shortfall become clear.",
+    "bn": "",
+    "o": [
+      "was",
+      "has",
+      "had",
+      "did"
+    ],
+    "a": 3,
+    "e": "ONLY + fronted adverbial triggers subject–auxiliary inversion."
+  },
+  {
+    "topic": "Advanced auxiliaries and modals",
+    "sub": "Verb Basic · Part 1.7 · Question 203/300 · Hard",
+    "q": "Not until the final page ___ the error noticed.",
+    "bn": "",
+    "o": [
+      "had",
+      "has",
+      "did",
+      "was"
+    ],
+    "a": 3,
+    "e": "NOT UNTIL at the beginning triggers inversion in the main clause."
+  },
+  {
+    "topic": "Advanced auxiliaries and modals",
+    "sub": "Verb Basic · Part 1.7 · Question 204/300 · Hard",
+    "q": "Not until the last appendix ___ the discrepancy noticed.",
+    "bn": "",
+    "o": [
+      "was",
+      "has",
+      "did",
+      "had"
+    ],
+    "a": 0,
+    "e": "NOT UNTIL at the beginning triggers inversion in the main clause."
+  },
+  {
+    "topic": "Advanced auxiliaries and modals",
+    "sub": "Verb Basic · Part 1.7 · Question 205/300 · Hard",
+    "q": "Under no circumstances ___ confidential data be shared externally.",
+    "bn": "",
+    "o": [
+      "does",
+      "would have",
+      "has",
+      "should"
+    ],
+    "a": 3,
+    "e": "Negative restrictive expressions trigger inversion; SHOULD expresses prohibition/advice."
+  },
+  {
+    "topic": "Advanced auxiliaries and modals",
+    "sub": "Verb Basic · Part 1.7 · Question 206/300 · Hard",
+    "q": "Under no circumstances ___ restricted records be shared externally.",
+    "bn": "",
+    "o": [
+      "should",
+      "would have",
+      "does",
+      "has"
+    ],
+    "a": 0,
+    "e": "Negative restrictive expressions trigger inversion; SHOULD expresses prohibition/advice."
+  },
+  {
+    "topic": "Advanced auxiliaries and modals",
+    "sub": "Verb Basic · Part 1.7 · Question 207/300 · Hard",
+    "q": "The director would sooner resign than ___ the false figures.",
+    "bn": "",
+    "o": [
+      "approve",
+      "to approve",
+      "approving",
+      "approved"
+    ],
+    "a": 0,
+    "e": "WOULD SOONER + bare infinitive is followed by THAN + bare infinitive."
+  },
+  {
+    "topic": "Advanced auxiliaries and modals",
+    "sub": "Verb Basic · Part 1.7 · Question 208/300 · Hard",
+    "q": "The director would sooner resign than ___ the inaccurate totals.",
+    "bn": "",
+    "o": [
+      "approved",
+      "approve",
+      "approving",
+      "to approve"
+    ],
+    "a": 1,
+    "e": "WOULD SOONER + bare infinitive is followed by THAN + bare infinitive."
+  },
+  {
+    "topic": "Advanced auxiliaries and modals",
+    "sub": "Verb Basic · Part 1.7 · Question 209/300 · Hard",
+    "q": "I would just as soon you ___ the matter confidential.",
+    "bn": "",
+    "o": [
+      "keep",
+      "kept",
+      "will keep",
+      "to keep"
+    ],
+    "a": 1,
+    "e": "WOULD JUST AS SOON + subject is commonly followed by a past-tense form to express a present preference."
+  },
+  {
+    "topic": "Advanced auxiliaries and modals",
+    "sub": "Verb Basic · Part 1.7 · Question 210/300 · Hard",
+    "q": "Given the usual processing time, the application ___ have been approved by now.",
+    "bn": "",
+    "o": [
+      "should",
+      "must not",
+      "would rather",
+      "need not"
+    ],
+    "a": 0,
+    "e": "SHOULD HAVE + V3 can express an expected result by now."
+  },
+  {
+    "topic": "Advanced auxiliaries and modals",
+    "sub": "Verb Basic · Part 1.7 · Question 211/300 · Hard",
+    "q": "If the files ___ backed up, the data would not have been lost.",
+    "bn": "",
+    "o": [
+      "have been",
+      "were",
+      "would be",
+      "had been"
+    ],
+    "a": 3,
+    "e": "Third conditional passive: IF + past perfect passive, WOULD HAVE + V3."
+  },
+  {
+    "topic": "Advanced auxiliaries and modals",
+    "sub": "Verb Basic · Part 1.7 · Question 212/300 · Hard",
+    "q": "If the records ___ backed up, the evidence would not have been lost.",
+    "bn": "",
+    "o": [
+      "have been",
+      "were",
+      "had been",
+      "would be"
+    ],
+    "a": 2,
+    "e": "Third conditional passive: IF + past perfect passive, WOULD HAVE + V3."
+  },
+  {
+    "topic": "Advanced auxiliaries and modals",
+    "sub": "Verb Basic · Part 1.7 · Question 213/300 · Hard",
+    "q": "Had the warning been taken seriously, the accident ___.",
+    "bn": "",
+    "o": [
+      "might be avoided",
+      "may avoid",
+      "might have been avoided",
+      "would be avoiding"
+    ],
+    "a": 2,
+    "e": "Inverted third conditional uses HAD + subject + V3; the result takes modal + have + been + V3."
+  },
+  {
+    "topic": "Advanced auxiliaries and modals",
+    "sub": "Verb Basic · Part 1.7 · Question 214/300 · Hard",
+    "q": "Had the instruction been taken seriously, the incident ___.",
+    "bn": "",
+    "o": [
+      "might have been avoided",
+      "might be avoided",
+      "may avoid",
+      "would be avoiding"
+    ],
+    "a": 0,
+    "e": "Inverted third conditional uses HAD + subject + V3; the result takes modal + have + been + V3."
+  },
+  {
+    "topic": "Advanced auxiliaries and modals",
+    "sub": "Verb Basic · Part 1.7 · Question 215/300 · Hard",
+    "q": "If he were more careful, he ___ so many errors.",
+    "bn": "",
+    "o": [
+      "did not make",
+      "would not make",
+      "will not make",
+      "would not have made"
+    ],
+    "a": 1,
+    "e": "Second conditional: IF + past form, WOULD + V1."
+  },
+  {
+    "topic": "Advanced auxiliaries and modals",
+    "sub": "Verb Basic · Part 1.7 · Question 216/300 · Hard",
+    "q": "If he were more careful, he ___ so many mistakes.",
+    "bn": "",
+    "o": [
+      "would not have made",
+      "did not make",
+      "will not make",
+      "would not make"
+    ],
+    "a": 3,
+    "e": "Second conditional: IF + past form, WOULD + V1."
+  },
+  {
+    "topic": "Advanced auxiliaries and modals",
+    "sub": "Verb Basic · Part 1.7 · Question 217/300 · Hard",
+    "q": "If she had accepted the offer then, she ___ in London now.",
+    "bn": "",
+    "o": [
+      "would have worked",
+      "will be working",
+      "would work",
+      "would be working"
+    ],
+    "a": 3,
+    "e": "Mixed conditional: past condition with a present result."
+  },
+  {
+    "topic": "Advanced auxiliaries and modals",
+    "sub": "Verb Basic · Part 1.7 · Question 218/300 · Hard",
+    "q": "If she had accepted the appointment then, she ___ in Delhi now.",
+    "bn": "",
+    "o": [
+      "would be working",
+      "would have worked",
+      "would work",
+      "will be working"
+    ],
+    "a": 0,
+    "e": "Mixed conditional: past condition with a present result."
+  },
+  {
+    "topic": "Advanced auxiliaries and modals",
+    "sub": "Verb Basic · Part 1.7 · Question 219/300 · Hard",
+    "q": "The manager insisted that every applicant ___ the declaration personally.",
+    "bn": "",
+    "o": [
+      "to sign",
+      "sign",
+      "signed",
+      "signs"
+    ],
+    "a": 1,
+    "e": "The mandative subjunctive uses the base form after INSIST THAT."
+  },
+  {
+    "topic": "Advanced auxiliaries and modals",
+    "sub": "Verb Basic · Part 1.7 · Question 220/300 · Hard",
+    "q": "The manager insisted that every applicant ___ the undertaking personally.",
+    "bn": "",
+    "o": [
+      "signs",
+      "to sign",
+      "signed",
+      "sign"
+    ],
+    "a": 3,
+    "e": "The mandative subjunctive uses the base form after INSIST THAT."
+  },
+  {
+    "topic": "Confusing verbs and distinctions",
+    "sub": "Verb Basic · Part 1.7 · Question 221/300 · Hard",
+    "q": "The sudden announcement ___ widespread speculation among investors.",
+    "bn": "",
+    "o": [
+      "raised",
+      "arose",
+      "aroused",
+      "rose"
+    ],
+    "a": 2,
+    "e": "AROUSE means cause a feeling or response; AROSE is the past of ARISE."
+  },
+  {
+    "topic": "Confusing verbs and distinctions",
+    "sub": "Verb Basic · Part 1.7 · Question 222/300 · Hard",
+    "q": "The smell of fresh bread ___ memories of her childhood.",
+    "bn": "",
+    "o": [
+      "arose",
+      "invoked",
+      "evoked",
+      "raised"
+    ],
+    "a": 2,
+    "e": "EVOKE means bring a memory or feeling to mind."
+  },
+  {
+    "topic": "Confusing verbs and distinctions",
+    "sub": "Verb Basic · Part 1.7 · Question 223/300 · Hard",
+    "q": "A new difficulty may ___ if the figures are not checked.",
+    "bn": "",
+    "o": [
+      "rise up",
+      "raise",
+      "arouse",
+      "arise"
+    ],
+    "a": 3,
+    "e": "ARISE means come into existence; it does not take a direct object."
+  },
+  {
+    "topic": "Confusing verbs and distinctions",
+    "sub": "Verb Basic · Part 1.7 · Question 224/300 · Hard",
+    "q": "Unexpected objections ___ during the consultation.",
+    "bn": "",
+    "o": [
+      "aroused",
+      "risen",
+      "arose",
+      "raised"
+    ],
+    "a": 2,
+    "e": "AROSE is the simple past of ARISE."
+  },
+  {
+    "topic": "Confusing verbs and distinctions",
+    "sub": "Verb Basic · Part 1.7 · Question 225/300 · Hard",
+    "q": "The board will ___ the matter at its next meeting.",
+    "bn": "",
+    "o": [
+      "arise",
+      "rise",
+      "aroused",
+      "raise"
+    ],
+    "a": 3,
+    "e": "RAISE takes an object and means bring up."
+  },
+  {
+    "topic": "Confusing verbs and distinctions",
+    "sub": "Verb Basic · Part 1.7 · Question 226/300 · Hard",
+    "q": "The chairperson asked the delegate to ___ a point of order.",
+    "bn": "",
+    "o": [
+      "rise",
+      "raise",
+      "arouse",
+      "arise"
+    ],
+    "a": 1,
+    "e": "RAISE takes a direct object."
+  },
+  {
+    "topic": "Confusing verbs and distinctions",
+    "sub": "Verb Basic · Part 1.7 · Question 227/300 · Hard",
+    "q": "The temperature ___ steadily throughout the afternoon.",
+    "bn": "",
+    "o": [
+      "raised",
+      "aroused",
+      "rose",
+      "arisen"
+    ],
+    "a": 2,
+    "e": "RISE is intransitive; its simple past is ROSE."
+  },
+  {
+    "topic": "Confusing verbs and distinctions",
+    "sub": "Verb Basic · Part 1.7 · Question 228/300 · Hard",
+    "q": "The balloon had ___ above the rooftops before it disappeared.",
+    "bn": "",
+    "o": [
+      "rose",
+      "arisen",
+      "risen",
+      "raised"
+    ],
+    "a": 2,
+    "e": "RISEN is the past participle of RISE."
+  },
+  {
+    "topic": "Confusing verbs and distinctions",
+    "sub": "Verb Basic · Part 1.7 · Question 229/300 · Hard",
+    "q": "The auditor ___ the discrepancy during the final review.",
+    "bn": "",
+    "o": [
+      "discovered",
+      "invented",
+      "found out of",
+      "detected"
+    ],
+    "a": 3,
+    "e": "DETECT means notice or discover something concealed."
+  },
+  {
+    "topic": "Confusing verbs and distinctions",
+    "sub": "Verb Basic · Part 1.7 · Question 230/300 · Hard",
+    "q": "The sensor can ___ even a slight change in pressure.",
+    "bn": "",
+    "o": [
+      "discover",
+      "detect",
+      "devising",
+      "invent"
+    ],
+    "a": 1,
+    "e": "DETECT is used for noticing a signal or hidden condition."
+  },
+  {
+    "topic": "Confusing verbs and distinctions",
+    "sub": "Verb Basic · Part 1.7 · Question 231/300 · Hard",
+    "q": "The scientist ___ a new method for measuring the reaction.",
+    "bn": "",
+    "o": [
+      "detected",
+      "discovered",
+      "invented out",
+      "devised"
+    ],
+    "a": 3,
+    "e": "DEVISE means plan or work out a method; DISCOVER means find something already existing."
+  },
+  {
+    "topic": "Confusing verbs and distinctions",
+    "sub": "Verb Basic · Part 1.7 · Question 232/300 · Hard",
+    "q": "The team ___ a practical workaround for the software fault.",
+    "bn": "",
+    "o": [
+      "detected",
+      "devised",
+      "unearthed",
+      "discovered"
+    ],
+    "a": 1,
+    "e": "DEVISE means formulate or plan."
+  },
+  {
+    "topic": "Confusing verbs and distinctions",
+    "sub": "Verb Basic · Part 1.7 · Question 233/300 · Hard",
+    "q": "The archaeologists ___ an ancient settlement beneath the field.",
+    "bn": "",
+    "o": [
+      "detected at",
+      "invented",
+      "unearthed",
+      "devised"
+    ],
+    "a": 2,
+    "e": "UNEARTHEd means uncover something buried or hidden."
+  },
+  {
+    "topic": "Confusing verbs and distinctions",
+    "sub": "Verb Basic · Part 1.7 · Question 234/300 · Hard",
+    "q": "Investigators ___ fresh evidence during the search.",
+    "bn": "",
+    "o": [
+      "invented",
+      "elicited",
+      "devised",
+      "unearthed"
+    ],
+    "a": 3,
+    "e": "UNEARTHEd means uncovered."
+  },
+  {
+    "topic": "Confusing verbs and distinctions",
+    "sub": "Verb Basic · Part 1.7 · Question 235/300 · Hard",
+    "q": "The campaign hopes to ___ contributions from local firms.",
+    "bn": "",
+    "o": [
+      "elicit",
+      "allude",
+      "evoke to",
+      "illicit"
+    ],
+    "a": 0,
+    "e": "ELICIT means draw out or obtain a response; ILLICIT means unlawful."
+  },
+  {
+    "topic": "Confusing verbs and distinctions",
+    "sub": "Verb Basic · Part 1.7 · Question 236/300 · Hard",
+    "q": "The interviewer used open questions to ___ a detailed response.",
+    "bn": "",
+    "o": [
+      "illicit",
+      "evoke",
+      "elicit",
+      "allude"
+    ],
+    "a": 2,
+    "e": "ELICIT means draw out a response."
+  },
+  {
+    "topic": "Confusing verbs and distinctions",
+    "sub": "Verb Basic · Part 1.7 · Question 237/300 · Hard",
+    "q": "The officer refused to ___ confidential information.",
+    "bn": "",
+    "o": [
+      "dilute",
+      "diverge",
+      "divulge",
+      "delude"
+    ],
+    "a": 2,
+    "e": "DIVULGE means reveal information."
+  },
+  {
+    "topic": "Confusing verbs and distinctions",
+    "sub": "Verb Basic · Part 1.7 · Question 238/300 · Hard",
+    "q": "The employee was dismissed for ___ trade secrets.",
+    "bn": "",
+    "o": [
+      "diluting",
+      "diverging",
+      "divulging",
+      "deluding"
+    ],
+    "a": 2,
+    "e": "DIVULGE means disclose."
+  },
+  {
+    "topic": "Confusing verbs and distinctions",
+    "sub": "Verb Basic · Part 1.7 · Question 239/300 · Hard",
+    "q": "The report was criticised for trying to ___ the seriousness of the incident.",
+    "bn": "",
+    "o": [
+      "militate",
+      "minimise",
+      "diminish to",
+      "mitigate"
+    ],
+    "a": 1,
+    "e": "MINIMISE means represent as less important; MITIGATE means make less severe."
+  },
+  {
+    "topic": "Confusing verbs and distinctions",
+    "sub": "Verb Basic · Part 1.7 · Question 240/300 · Hard",
+    "q": "The report should not ___ the consequences of the failure.",
+    "bn": "",
+    "o": [
+      "militate",
+      "minimise",
+      "mitigate",
+      "mediate"
+    ],
+    "a": 1,
+    "e": "MINIMISE means downplay; MITIGATE means reduce severity."
+  },
+  {
+    "topic": "Confusing verbs and distinctions",
+    "sub": "Verb Basic · Part 1.7 · Question 241/300 · Hard",
+    "q": "The new safeguards are intended to ___ the risk of data loss.",
+    "bn": "",
+    "o": [
+      "minimise to",
+      "militate",
+      "mediate",
+      "mitigate"
+    ],
+    "a": 3,
+    "e": "MITIGATE means make less severe."
+  },
+  {
+    "topic": "Confusing verbs and distinctions",
+    "sub": "Verb Basic · Part 1.7 · Question 242/300 · Hard",
+    "q": "Emergency shelters helped ___ the effects of the storm.",
+    "bn": "",
+    "o": [
+      "mediate",
+      "mitigate",
+      "militate",
+      "minimise"
+    ],
+    "a": 1,
+    "e": "MITIGATE means lessen severity."
+  },
+  {
+    "topic": "Confusing verbs and distinctions",
+    "sub": "Verb Basic · Part 1.7 · Question 243/300 · Hard",
+    "q": "Several facts ___ against accepting the witness’s version.",
+    "bn": "",
+    "o": [
+      "mediate",
+      "militate",
+      "mitigate",
+      "minimise"
+    ],
+    "a": 1,
+    "e": "MILITATE AGAINST means weigh against."
+  },
+  {
+    "topic": "Confusing verbs and distinctions",
+    "sub": "Verb Basic · Part 1.7 · Question 244/300 · Hard",
+    "q": "The shortage of evidence may ___ against prosecution.",
+    "bn": "",
+    "o": [
+      "mediate",
+      "mitigate",
+      "minimise",
+      "militate"
+    ],
+    "a": 3,
+    "e": "MILITATE AGAINST means act as an obstacle."
+  },
+  {
+    "topic": "Confusing verbs and distinctions",
+    "sub": "Verb Basic · Part 1.7 · Question 245/300 · Hard",
+    "q": "The speaker tried to ___ the audience with an exaggerated story.",
+    "bn": "",
+    "o": [
+      "capture to",
+      "captive",
+      "captivity",
+      "captivate"
+    ],
+    "a": 3,
+    "e": "CAPTIVATE means attract and hold attention."
+  },
+  {
+    "topic": "Confusing verbs and distinctions",
+    "sub": "Verb Basic · Part 1.7 · Question 246/300 · Hard",
+    "q": "The documentary was able to ___ viewers for two hours.",
+    "bn": "",
+    "o": [
+      "captivity",
+      "capture",
+      "captive",
+      "captivate"
+    ],
+    "a": 3,
+    "e": "CAPTIVATE means fascinate."
+  },
+  {
+    "topic": "Confusing verbs and distinctions",
+    "sub": "Verb Basic · Part 1.7 · Question 247/300 · Hard",
+    "q": "The guard managed to ___ the suspect before he reached the exit.",
+    "bn": "",
+    "o": [
+      "misapprehend",
+      "comprehend",
+      "apprehend",
+      "reprehend"
+    ],
+    "a": 2,
+    "e": "APPREHEND means arrest or seize; COMPREHEND means understand."
+  },
+  {
+    "topic": "Confusing verbs and distinctions",
+    "sub": "Verb Basic · Part 1.7 · Question 248/300 · Hard",
+    "q": "The police were unable to ___ the fugitive before nightfall.",
+    "bn": "",
+    "o": [
+      "comprehend",
+      "misapprehend",
+      "reprehend",
+      "apprehend"
+    ],
+    "a": 3,
+    "e": "APPREHEND means arrest or seize."
+  },
+  {
+    "topic": "Confusing verbs and distinctions",
+    "sub": "Verb Basic · Part 1.7 · Question 249/300 · Hard",
+    "q": "The student could not ___ the implication of the final paragraph.",
+    "bn": "",
+    "o": [
+      "comprehend",
+      "comprehensive",
+      "apprehend",
+      "apprehend of"
+    ],
+    "a": 0,
+    "e": "COMPREHEND means understand."
+  },
+  {
+    "topic": "Confusing verbs and distinctions",
+    "sub": "Verb Basic · Part 1.7 · Question 250/300 · Hard",
+    "q": "It took the class several minutes to ___ the abstract argument.",
+    "bn": "",
+    "o": [
+      "misapprehend",
+      "comprehend",
+      "reprehend",
+      "apprehend"
+    ],
+    "a": 1,
+    "e": "COMPREHEND means understand."
+  },
+  {
+    "topic": "Confusing verbs and distinctions",
+    "sub": "Verb Basic · Part 1.7 · Question 251/300 · Hard",
+    "q": "The manager tried to ___ the dispute before it escalated.",
+    "bn": "",
+    "o": [
+      "mediate on",
+      "mediate",
+      "meditate",
+      "mitigate"
+    ],
+    "a": 1,
+    "e": "MEDIATE means intervene to settle a dispute; MEDITATE means think deeply."
+  },
+  {
+    "topic": "Confusing verbs and distinctions",
+    "sub": "Verb Basic · Part 1.7 · Question 252/300 · Hard",
+    "q": "An independent officer was appointed to ___ between the parties.",
+    "bn": "",
+    "o": [
+      "mediate on",
+      "meditate",
+      "mitigate",
+      "mediate"
+    ],
+    "a": 3,
+    "e": "MEDIATE means intervene to settle a dispute."
+  },
+  {
+    "topic": "Confusing verbs and distinctions",
+    "sub": "Verb Basic · Part 1.7 · Question 253/300 · Hard",
+    "q": "She likes to ___ on the consequences before making a decision.",
+    "bn": "",
+    "o": [
+      "mediate",
+      "meditate",
+      "mitigate",
+      "mediate with"
+    ],
+    "a": 1,
+    "e": "MEDITATE means think deeply or reflect."
+  },
+  {
+    "topic": "Confusing verbs and distinctions",
+    "sub": "Verb Basic · Part 1.7 · Question 254/300 · Hard",
+    "q": "He prefers to ___ in silence before the interview.",
+    "bn": "",
+    "o": [
+      "meditate",
+      "mediate",
+      "mediate with",
+      "mitigate"
+    ],
+    "a": 0,
+    "e": "MEDITATE means reflect deeply."
+  },
+  {
+    "topic": "Confusing verbs and distinctions",
+    "sub": "Verb Basic · Part 1.7 · Question 255/300 · Hard",
+    "q": "The witness gave an ___ account of the incident.",
+    "bn": "",
+    "o": [
+      "illicit",
+      "elicit",
+      "explicit",
+      "implicit"
+    ],
+    "a": 2,
+    "e": "EXPLICIT means clearly stated; IMPLICIT means implied."
+  },
+  {
+    "topic": "Confusing verbs and distinctions",
+    "sub": "Verb Basic · Part 1.7 · Question 256/300 · Hard",
+    "q": "The contract must provide ___ instructions for terminating the agreement.",
+    "bn": "",
+    "o": [
+      "implicit",
+      "elicit",
+      "illicit",
+      "explicit"
+    ],
+    "a": 3,
+    "e": "EXPLICIT means fully and clearly expressed."
+  },
+  {
+    "topic": "Confusing verbs and distinctions",
+    "sub": "Verb Basic · Part 1.7 · Question 257/300 · Hard",
+    "q": "The agreement contains an ___ assumption that both parties will cooperate.",
+    "bn": "",
+    "o": [
+      "illicit",
+      "implicit",
+      "explicit",
+      "elicit"
+    ],
+    "a": 1,
+    "e": "IMPLICIT means suggested but not directly stated."
+  },
+  {
+    "topic": "Confusing verbs and distinctions",
+    "sub": "Verb Basic · Part 1.7 · Question 258/300 · Hard",
+    "q": "There was an ___ promise of support, though no words were spoken.",
+    "bn": "",
+    "o": [
+      "explicit",
+      "illicit",
+      "implicit",
+      "elicit"
+    ],
+    "a": 2,
+    "e": "IMPLICIT means understood without being directly stated."
+  },
+  {
+    "topic": "Confusing verbs and distinctions",
+    "sub": "Verb Basic · Part 1.7 · Question 259/300 · Hard",
+    "q": "The new evidence may ___ the earlier conclusion.",
+    "bn": "",
+    "o": [
+      "invalidate",
+      "invade",
+      "invaluable",
+      "validate"
+    ],
+    "a": 0,
+    "e": "INVALIDATE means make legally or logically invalid."
+  },
+  {
+    "topic": "Confusing verbs and distinctions",
+    "sub": "Verb Basic · Part 1.7 · Question 260/300 · Hard",
+    "q": "A missing signature may ___ the application.",
+    "bn": "",
+    "o": [
+      "invade",
+      "invalidate",
+      "validate",
+      "invaluable"
+    ],
+    "a": 1,
+    "e": "INVALIDATE means make invalid."
+  },
+  {
+    "topic": "Error detection and correction",
+    "sub": "Verb Basic · Part 1.7 · Question 261/300 · Hard",
+    "q": "Identify the incorrect part: “Neither the manager nor the assistants was willing to sign the minutes.”",
+    "bn": "",
+    "o": [
+      "Neither the manager",
+      "nor the assistants",
+      "to sign the minutes",
+      "was"
+    ],
+    "a": 3,
+    "e": "With NEITHER…NOR, the verb generally agrees with the nearer subject; “assistants were”."
+  },
+  {
+    "topic": "Error detection and correction",
+    "sub": "Verb Basic · Part 1.7 · Question 262/300 · Hard",
+    "q": "Which option is grammatically correct in a formal examination context? (Item 262)",
+    "bn": "",
+    "o": [
+      "Neither the director nor the clerks were present.",
+      "Neither the director nor the clerks be present.",
+      "Neither the director nor the clerks is present yesterday.",
+      "Neither the director nor the clerks was present."
+    ],
+    "a": 0,
+    "e": "With NEITHER…NOR, the verb agrees with the nearer plural subject CLERKS."
+  },
+  {
+    "topic": "Error detection and correction",
+    "sub": "Verb Basic · Part 1.7 · Question 263/300 · Hard",
+    "q": "Choose the correct revision: “Each of the machines have been tested twice.”",
+    "bn": "",
+    "o": [
+      "Each of the machines were tested twice.",
+      "Each of the machines have been tested twice.",
+      "Each of the machines has been tested twice.",
+      "Each of the machines are tested twice."
+    ],
+    "a": 2,
+    "e": "EACH is singular and takes HAS."
+  },
+  {
+    "topic": "Error detection and correction",
+    "sub": "Verb Basic · Part 1.7 · Question 264/300 · Hard",
+    "q": "Choose the correct revision: “Every one of the files are labelled.”",
+    "bn": "",
+    "o": [
+      "Every one of the files have labelled.",
+      "Every one of the files were labelled.",
+      "Every one of the files is labelled.",
+      "Every one of the files are labelled."
+    ],
+    "a": 2,
+    "e": "EVERY ONE is singular and takes IS."
+  },
+  {
+    "topic": "Error detection and correction",
+    "sub": "Verb Basic · Part 1.7 · Question 265/300 · Hard",
+    "q": "Identify the incorrect part: “The data indicate that the treatment were effective.”",
+    "bn": "",
+    "o": [
+      "indicate",
+      "were effective",
+      "The data",
+      "that the treatment"
+    ],
+    "a": 1,
+    "e": "TREATMENT is singular, so use WAS; DATA and INDICATE are already correct."
+  },
+  {
+    "topic": "Error detection and correction",
+    "sub": "Verb Basic · Part 1.7 · Question 266/300 · Hard",
+    "q": "Which option is grammatically correct in a formal examination context? (Item 266)",
+    "bn": "",
+    "o": [
+      "The data is indicating a significant change.",
+      "The data indicates a significant change.",
+      "The data has indicate a significant change.",
+      "The data indicate a significant change."
+    ],
+    "a": 3,
+    "e": "In formal academic usage, DATA is plural and takes INDICATE."
+  },
+  {
+    "topic": "Error detection and correction",
+    "sub": "Verb Basic · Part 1.7 · Question 267/300 · Hard",
+    "q": "Which option is grammatically correct in a formal examination context? (Item 267)",
+    "bn": "",
+    "o": [
+      "The jury were deliver its verdict.",
+      "The jury has delivered its verdict.",
+      "The jury have delivered their verdicts.",
+      "The jury are delivered its verdict."
+    ],
+    "a": 1,
+    "e": "A collective noun treated as a unit takes a singular verb."
+  },
+  {
+    "topic": "Error detection and correction",
+    "sub": "Verb Basic · Part 1.7 · Question 268/300 · Hard",
+    "q": "Which option is grammatically correct in a formal examination context? (Item 268)",
+    "bn": "",
+    "o": [
+      "The committee were reach a unanimous decision.",
+      "The committee are reached a unanimous decision.",
+      "The committee have reached a unanimous decision.",
+      "The committee has reached a unanimous decision."
+    ],
+    "a": 3,
+    "e": "The committee is treated as one unit here."
+  },
+  {
+    "topic": "Error detection and correction",
+    "sub": "Verb Basic · Part 1.7 · Question 269/300 · Hard",
+    "q": "Identify the incorrect part: “He is one of those candidates who has cleared every stage.”",
+    "bn": "",
+    "o": [
+      "He is one of those candidates",
+      "cleared every stage",
+      "has",
+      "who"
+    ],
+    "a": 2,
+    "e": "The relative pronoun WHO refers to CANDIDATES; use HAVE."
+  },
+  {
+    "topic": "Error detection and correction",
+    "sub": "Verb Basic · Part 1.7 · Question 270/300 · Hard",
+    "q": "Which option is grammatically correct in a formal examination context? (Item 270)",
+    "bn": "",
+    "o": [
+      "She is one of the researchers who work on this project.",
+      "She is one of the researcher who work on this project.",
+      "She is one of the researchers who works on this project.",
+      "She is one of the researchers who working on this project."
+    ],
+    "a": 0,
+    "e": "WHO refers to RESEARCHERS, so the plural verb WORK is used."
+  },
+  {
+    "topic": "Error detection and correction",
+    "sub": "Verb Basic · Part 1.7 · Question 271/300 · Hard",
+    "q": "Which option is grammatically correct in a formal examination context? (Item 271)",
+    "bn": "",
+    "o": [
+      "The only one of the applicants who are submitted the form is absent.",
+      "The only one of the applicants who has submitted the form is absent.",
+      "The only one of the applicants who have submitted the form is absent.",
+      "The only one of the applicants who had submit the form is absent."
+    ],
+    "a": 1,
+    "e": "In “the only one…who”, WHO refers to ONE; singular HAS is correct."
+  },
+  {
+    "topic": "Error detection and correction",
+    "sub": "Verb Basic · Part 1.7 · Question 272/300 · Hard",
+    "q": "Which option is grammatically correct in a formal examination context? (Item 272)",
+    "bn": "",
+    "o": [
+      "She is the only applicant who are meeting every requirement.",
+      "She is the only applicant who had meet every requirement.",
+      "She is the only applicant who have met every requirement.",
+      "She is the only applicant who has met every requirement."
+    ],
+    "a": 3,
+    "e": "WHO refers to the singular noun APPLICANT."
+  },
+  {
+    "topic": "Error detection and correction",
+    "sub": "Verb Basic · Part 1.7 · Question 273/300 · Hard",
+    "q": "Identify the incorrect part: “By the time the doctor arrived, the patient already fainted.”",
+    "bn": "",
+    "o": [
+      "By the time",
+      "the patient",
+      "already fainted",
+      "the doctor arrived"
+    ],
+    "a": 2,
+    "e": "The earlier past action takes past perfect: “had already fainted”."
+  },
+  {
+    "topic": "Error detection and correction",
+    "sub": "Verb Basic · Part 1.7 · Question 274/300 · Hard",
+    "q": "Choose the correct revision: “The guests left before the host arrives.”",
+    "bn": "",
+    "o": [
+      "The guests left before the host arrives.",
+      "The guests were leave before the host arrived.",
+      "The guests have left before the host arrived.",
+      "The guests had left before the host arrived."
+    ],
+    "a": 3,
+    "e": "The earlier of two past actions takes past perfect."
+  },
+  {
+    "topic": "Error detection and correction",
+    "sub": "Verb Basic · Part 1.7 · Question 275/300 · Hard",
+    "q": "Which option is grammatically correct in a formal examination context? (Item 275)",
+    "bn": "",
+    "o": [
+      "No sooner did the bell rang than the students left.",
+      "No sooner the bell had rung when the students left.",
+      "No sooner had the bell rung than the students left.",
+      "No sooner had the bell rang when the students left."
+    ],
+    "a": 2,
+    "e": "NO SOONER takes inversion and is paired with THAN."
+  },
+  {
+    "topic": "Error detection and correction",
+    "sub": "Verb Basic · Part 1.7 · Question 276/300 · Hard",
+    "q": "Which option is grammatically correct in a formal examination context? (Item 276)",
+    "bn": "",
+    "o": [
+      "Hardly did the match began when it started raining.",
+      "Hardly had the match begun when it started raining.",
+      "Hardly the match had begun than it started raining.",
+      "Hardly had the match begin than it started raining."
+    ],
+    "a": 1,
+    "e": "HARDLY takes inversion and pairs with WHEN."
+  },
+  {
+    "topic": "Error detection and correction",
+    "sub": "Verb Basic · Part 1.7 · Question 277/300 · Hard",
+    "q": "Identify the incorrect part: “The proposal, along with its supporting documents, were rejected.”",
+    "bn": "",
+    "o": [
+      "were",
+      "The proposal",
+      "along with its supporting documents",
+      "rejected"
+    ],
+    "a": 0,
+    "e": "The subject is PROPOSAL; the phrase “along with…” does not change its number."
+  },
+  {
+    "topic": "Error detection and correction",
+    "sub": "Verb Basic · Part 1.7 · Question 278/300 · Hard",
+    "q": "Which option is grammatically correct in a formal examination context? (Item 278)",
+    "bn": "",
+    "o": [
+      "The principal, together with the teachers, have invited.",
+      "The principal, together with the teachers, were invited.",
+      "The principal, together with the teachers, was invited.",
+      "The principal, together with the teachers, are invited yesterday."
+    ],
+    "a": 2,
+    "e": "The subject is PRINCIPAL; TOGETHER WITH does not make it plural."
+  },
+  {
+    "topic": "Error detection and correction",
+    "sub": "Verb Basic · Part 1.7 · Question 279/300 · Hard",
+    "q": "Which option is grammatically correct in a formal examination context? (Item 279)",
+    "bn": "",
+    "o": [
+      "The quality of the products has improved.",
+      "The quality of the products are improved.",
+      "The quality of the products were improve.",
+      "The quality of the products have improved."
+    ],
+    "a": 0,
+    "e": "The head subject QUALITY is singular."
+  },
+  {
+    "topic": "Error detection and correction",
+    "sub": "Verb Basic · Part 1.7 · Question 280/300 · Hard",
+    "q": "Which option is grammatically correct in a formal examination context? (Item 280)",
+    "bn": "",
+    "o": [
+      "The cost of these repairs have excessive.",
+      "The cost of these repairs are excessive.",
+      "The costs of this repairs is excessive.",
+      "The cost of these repairs is excessive."
+    ],
+    "a": 3,
+    "e": "The head subject COST is singular."
+  },
+  {
+    "topic": "Error detection and correction",
+    "sub": "Verb Basic · Part 1.7 · Question 281/300 · Hard",
+    "q": "Identify the incorrect part: “The teacher suggested him to revise the chapter.”",
+    "bn": "",
+    "o": [
+      "No error",
+      "The teacher",
+      "the chapter",
+      "suggested him to revise"
+    ],
+    "a": 3,
+    "e": "SUGGEST takes a gerund or a that-clause, not object + to-infinitive: suggested that he revise / suggested revising."
+  },
+  {
+    "topic": "Error detection and correction",
+    "sub": "Verb Basic · Part 1.7 · Question 282/300 · Hard",
+    "q": "Which option is grammatically correct in a formal examination context? (Item 282)",
+    "bn": "",
+    "o": [
+      "The consultant suggested postpone the launch.",
+      "The consultant suggested us to postpone the launch.",
+      "The consultant suggested to postpone the launch.",
+      "The consultant suggested postponing the launch."
+    ],
+    "a": 3,
+    "e": "SUGGEST can take a gerund."
+  },
+  {
+    "topic": "Error detection and correction",
+    "sub": "Verb Basic · Part 1.7 · Question 283/300 · Hard",
+    "q": "Which option is grammatically correct in a formal examination context? (Item 283)",
+    "bn": "",
+    "o": [
+      "She was prevented enter the restricted area.",
+      "She was prevented for entering the restricted area.",
+      "She was prevented to enter the restricted area.",
+      "She was prevented from entering the restricted area."
+    ],
+    "a": 3,
+    "e": "PREVENT is followed by FROM + gerund in the passive."
+  },
+  {
+    "topic": "Error detection and correction",
+    "sub": "Verb Basic · Part 1.7 · Question 284/300 · Hard",
+    "q": "Which option is grammatically correct in a formal examination context? (Item 284)",
+    "bn": "",
+    "o": [
+      "The guard prevented visitors cross the barrier.",
+      "The guard prevented visitors to cross the barrier.",
+      "The guard prevented visitors for crossing the barrier.",
+      "The guard prevented visitors from crossing the barrier."
+    ],
+    "a": 3,
+    "e": "PREVENT someone FROM + gerund."
+  },
+  {
+    "topic": "Error detection and correction",
+    "sub": "Verb Basic · Part 1.7 · Question 285/300 · Hard",
+    "q": "Identify the incorrect part: “I look forward to meet the selection committee.”",
+    "bn": "",
+    "o": [
+      "look forward",
+      "the selection committee",
+      "I",
+      "to meet"
+    ],
+    "a": 3,
+    "e": "In LOOK FORWARD TO, TO is a preposition; use MEETING."
+  },
+  {
+    "topic": "Error detection and correction",
+    "sub": "Verb Basic · Part 1.7 · Question 286/300 · Hard",
+    "q": "Which option is grammatically correct in a formal examination context? (Item 286)",
+    "bn": "",
+    "o": [
+      "I look forward hearing from the panel.",
+      "I look forward to have heard from the panel.",
+      "I look forward to hear from the panel.",
+      "I look forward to hearing from the panel."
+    ],
+    "a": 3,
+    "e": "LOOK FORWARD TO + gerund."
+  },
+  {
+    "topic": "Error detection and correction",
+    "sub": "Verb Basic · Part 1.7 · Question 287/300 · Hard",
+    "q": "Which option is grammatically correct in a formal examination context? (Item 287)",
+    "bn": "",
+    "o": [
+      "He denied to receiving the confidential email.",
+      "He denied having received the confidential email.",
+      "He denied to have received the confidential email.",
+      "He denied receive the confidential email."
+    ],
+    "a": 1,
+    "e": "DENY is followed by a gerund; the perfect gerund marks an earlier action."
+  },
+  {
+    "topic": "Error detection and correction",
+    "sub": "Verb Basic · Part 1.7 · Question 288/300 · Hard",
+    "q": "Which option is grammatically correct in a formal examination context? (Item 288)",
+    "bn": "",
+    "o": [
+      "The witness denied to see the vehicle.",
+      "The witness denied to have saw the vehicle.",
+      "The witness denied having seen the vehicle.",
+      "The witness denied seeing to the vehicle."
+    ],
+    "a": 2,
+    "e": "DENY takes a gerund; the perfect gerund refers to an earlier event."
+  },
+  {
+    "topic": "Error detection and correction",
+    "sub": "Verb Basic · Part 1.7 · Question 289/300 · Hard",
+    "q": "Identify the incorrect part: “The officer made the suspect to repeat his statement.”",
+    "bn": "",
+    "o": [
+      "to repeat",
+      "made the suspect",
+      "his statement",
+      "The officer"
+    ],
+    "a": 0,
+    "e": "MAKE + object + bare infinitive in active voice: made the suspect repeat."
+  },
+  {
+    "topic": "Error detection and correction",
+    "sub": "Verb Basic · Part 1.7 · Question 290/300 · Hard",
+    "q": "Which option is grammatically correct in a formal examination context? (Item 290)",
+    "bn": "",
+    "o": [
+      "The supervisor made the workers leaving the site.",
+      "The supervisor made the workers left the site.",
+      "The supervisor made the workers to leave the site.",
+      "The supervisor made the workers leave the site."
+    ],
+    "a": 3,
+    "e": "MAKE + object + bare infinitive."
+  },
+  {
+    "topic": "Error detection and correction",
+    "sub": "Verb Basic · Part 1.7 · Question 291/300 · Hard",
+    "q": "Which option is grammatically correct in a formal examination context? (Item 291)",
+    "bn": "",
+    "o": [
+      "The suspect was made repeat his statement.",
+      "The suspect was made to repeat his statement.",
+      "The suspect was made repeating his statement.",
+      "The suspect made to repeat his statement."
+    ],
+    "a": 1,
+    "e": "In passive voice, MADE is followed by TO + infinitive."
+  },
+  {
+    "topic": "Error detection and correction",
+    "sub": "Verb Basic · Part 1.7 · Question 292/300 · Hard",
+    "q": "Which option is grammatically correct in a formal examination context? (Item 292)",
+    "bn": "",
+    "o": [
+      "The workers were made leave the site.",
+      "The workers made to leave the site.",
+      "The workers were made leaving the site.",
+      "The workers were made to leave the site."
+    ],
+    "a": 3,
+    "e": "Passive MAKE requires TO + infinitive."
+  },
+  {
+    "topic": "Error detection and correction",
+    "sub": "Verb Basic · Part 1.7 · Question 293/300 · Hard",
+    "q": "Identify the incorrect part: “She is capable to solve the problem independently.”",
+    "bn": "",
+    "o": [
+      "is capable",
+      "She",
+      "to solve",
+      "the problem independently"
+    ],
+    "a": 2,
+    "e": "CAPABLE OF is followed by a noun or gerund: capable of solving."
+  },
+  {
+    "topic": "Error detection and correction",
+    "sub": "Verb Basic · Part 1.7 · Question 294/300 · Hard",
+    "q": "Which option is grammatically correct in a formal examination context? (Item 294)",
+    "bn": "",
+    "o": [
+      "The instrument is capable of measuring minute changes.",
+      "The instrument is capable to measure minute changes.",
+      "The instrument is capable for measure minute changes.",
+      "The instrument is capable measuring minute changes."
+    ],
+    "a": 0,
+    "e": "CAPABLE OF + gerund."
+  },
+  {
+    "topic": "Error detection and correction",
+    "sub": "Verb Basic · Part 1.7 · Question 295/300 · Hard",
+    "q": "Which option is grammatically correct in a formal examination context? (Item 295)",
+    "bn": "",
+    "o": [
+      "The report is worth examined carefully.",
+      "The report is worth examine carefully.",
+      "The report is worth to examine carefully.",
+      "The report is worth examining carefully."
+    ],
+    "a": 3,
+    "e": "WORTH is followed by a gerund."
+  },
+  {
+    "topic": "Error detection and correction",
+    "sub": "Verb Basic · Part 1.7 · Question 296/300 · Hard",
+    "q": "Which option is grammatically correct in a formal examination context? (Item 296)",
+    "bn": "",
+    "o": [
+      "The proposal is worth consider again.",
+      "The proposal is worth considered again.",
+      "The proposal is worth considering again.",
+      "The proposal is worth to consider again."
+    ],
+    "a": 2,
+    "e": "WORTH + gerund."
+  },
+  {
+    "topic": "Error detection and correction",
+    "sub": "Verb Basic · Part 1.7 · Question 297/300 · Hard",
+    "q": "Identify the incorrect part: “He insisted to pay the entire bill himself.”",
+    "bn": "",
+    "o": [
+      "to pay",
+      "He",
+      "the entire bill himself",
+      "insisted"
+    ],
+    "a": 0,
+    "e": "INSIST ON + gerund: insisted on paying."
+  },
+  {
+    "topic": "Error detection and correction",
+    "sub": "Verb Basic · Part 1.7 · Question 298/300 · Hard",
+    "q": "Which option is grammatically correct in a formal examination context? (Item 298)",
+    "bn": "",
+    "o": [
+      "The union insisted for receiving a written assurance.",
+      "The union insisted receiving to a written assurance.",
+      "The union insisted to receive a written assurance.",
+      "The union insisted on receiving a written assurance."
+    ],
+    "a": 3,
+    "e": "INSIST ON + gerund."
+  },
+  {
+    "topic": "Error detection and correction",
+    "sub": "Verb Basic · Part 1.7 · Question 299/300 · Hard",
+    "q": "Which option is grammatically correct in a formal examination context? (Item 299)",
+    "bn": "",
+    "o": [
+      "The employees were prohibited for disclosing the figures.",
+      "The employees were prohibited disclose the figures.",
+      "The employees were prohibited from disclosing the figures.",
+      "The employees were prohibited to disclose the figures."
+    ],
+    "a": 2,
+    "e": "PROHIBIT someone FROM doing something."
+  },
+  {
+    "topic": "Error detection and correction",
+    "sub": "Verb Basic · Part 1.7 · Question 300/300 · Hard",
+    "q": "Which option is grammatically correct in a formal examination context? (Item 300)",
+    "bn": "",
+    "o": [
+      "The policy prohibits staff for sharing passwords.",
+      "The policy prohibits staff share passwords.",
+      "The policy prohibits staff to share passwords.",
+      "The policy prohibits staff from sharing passwords."
+    ],
+    "a": 3,
+    "e": "PROHIBIT someone FROM + gerund."
+  }
+];
+// Shuffle answer choices on every page opening while preserving the correct answer.
+(function shuffleOptionsOnEveryOpen(){
+  for (const question of questions) {
+    const correctAnswer = question.o[question.a];
+    for (let i = question.o.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [question.o[i], question.o[j]] = [question.o[j], question.o[i]];
+    }
+    question.a = question.o.indexOf(correctAnswer);
+  }
+})();
+
+const sourceQuestions=questions.map((q,i)=>({...q,_sourceIndex:i}));
+const originalOptionSets=sourceQuestions.map(q=>({o:[...q.o],a:q.a}));
+function shuffleQuestionOrder(){
+ const order=[...sourceQuestions];
+ for(let i=order.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[order[i],order[j]]=[order[j],order[i]];}
+ questions.splice(0,questions.length,...order);
+ originalOptionSets.splice(0,originalOptionSets.length,...questions.map(q=>({o:[...q.o],a:q.a})));
+}
+function restoreQuestionOrder(savedOrder){
+ if(!Array.isArray(savedOrder)||savedOrder.length!==sourceQuestions.length)return;
+ const byId=new Map(sourceQuestions.map(q=>[q._sourceIndex,q]));
+ if(savedOrder.length!==byId.size||new Set(savedOrder).size!==byId.size||savedOrder.some(id=>!byId.has(id)))return;
+ questions.splice(0,questions.length,...savedOrder.map(id=>byId.get(id)));
+ originalOptionSets.splice(0,originalOptionSets.length,...questions.map(q=>({o:[...q.o],a:q.a})));
+}
+function shuffleFreshOptions(){
+ questions.forEach((q,i)=>{
+  const original=originalOptionSets[i];
+  const correctText=original.o[original.a];
+  const shuffled=[...original.o];
+  for(let j=shuffled.length-1;j>0;j--){
+   const k=Math.floor(Math.random()*(j+1));
+   [shuffled[j],shuffled[k]]=[shuffled[k],shuffled[j]];
+  }
+  q.o=shuffled;
+  q.a=shuffled.indexOf(correctText);
+ });
+}
+function restoreOptionOrders(optionOrders){
+ if(!Array.isArray(optionOrders)||optionOrders.length!==questions.length)return;
+ optionOrders.forEach((saved,i)=>{
+  if(saved&&Array.isArray(saved.o)&&saved.o.length===originalOptionSets[i].o.length&&
+     saved.o.every(x=>originalOptionSets[i].o.includes(x))&&
+     Number.isInteger(saved.a)&&saved.a>=0&&saved.a<saved.o.length&&
+     saved.o[saved.a]===originalOptionSets[i].o[originalOptionSets[i].a]){
+   questions[i].o=[...saved.o];
+   questions[i].a=saved.a;
+  }
+ });
+}
+const $=s=>document.querySelector(s),letters=["A","B","C","D"];
+function optionLabel(op){
+ const raw=String(op);
+ // Options in this question bank use either the explicit ||| separator or
+ // a slash immediately before Bengali text. Keep ordinary English slashes intact.
+ let parts=raw.includes("|||")?raw.split("|||"):(raw.match(/^(.*?)\s*\/\s*(?=[\s\S]*[\u0980-\u09FF])([\s\S]*)$/u)||[null,raw,""]).slice(1);
+ const english=(parts[0]||raw).trim();
+ const bengali=(parts[1]||"").trim();
+ if(language==="bengali")return bengali||english;
+ if(language==="english")return english;
+ return bengali?`${english} / ${bengali}`:english;
+}
+let answers=Array(questions.length).fill(null),burned=Array(questions.length).fill(false),review=Array(questions.length).fill(false),viewed=Array(questions.length).fill(false),times=Array(questions.length).fill(0),expired=Array(questions.length).fill(false),started=false,submitted=false,untimedMode=false,selectedMode="timed",remaining=30,stageSeconds=30,questionRemaining=Array(questions.length).fill(30),lastTick=Date.now(),difficulty="hard",language="english",activeQ=0,currentQuestion=0,observer=null,soundOn=true,audioCtx=null,timerId=null,modalAction=null;
+let notebook=loadNotebook();
+function loadAttempt(){try{return JSON.parse(localStorage.getItem(TEST_KEY+"|attempt")||"null")}catch(e){return null}}
+function saveAttempt(){if(submitted)return;try{localStorage.setItem(TEST_KEY+"|attempt",JSON.stringify({answers,burned,review,viewed,times,expired,remaining:Math.max(0,Number(remaining)||0),stageSeconds,questionRemaining,started,untimedMode,difficulty,language,currentQuestion,questionOrder:questions.map(q=>q._sourceIndex),optionOrders:questions.map(q=>({o:[...q.o],a:q.a}))}))}catch(e){}}
+function restoreAttempt(){
+ const a=loadAttempt();
+ if(!a||!Array.isArray(a.answers)||a.answers.length!==questions.length)return;
+ 
+ answers=a.answers;
+ burned=Array.isArray(a.burned)?a.burned:burned;
+ review=Array.isArray(a.review)?a.review:review;
+ viewed=Array.isArray(a.viewed)?a.viewed:viewed;
+ times=Array.isArray(a.times)&&a.times.length===questions.length?a.times:times;
+ expired=Array.isArray(a.expired)&&a.expired.length===questions.length?a.expired:expired;
+ stageSeconds=[30,60].includes(Number(a.stageSeconds))?Number(a.stageSeconds):30; questionRemaining=Array.isArray(a.questionRemaining)&&a.questionRemaining.length===questions.length?a.questionRemaining:Array(questions.length).fill(stageSeconds); remaining=Math.max(0,Number(questionRemaining[currentQuestion])||0);
+ difficulty="hard";
+ untimedMode=!!a.untimedMode;
+ selectedMode=untimedMode?"unlimited":(Number(a.stageSeconds)===60?"stage60":"stage30");
+ language=["english","bilingual","bengali"].includes(a.language)?a.language:"english";
+ currentQuestion=Math.max(0,Math.min(questions.length-1,Number(a.currentQuestion)||0));
+ $("#levelSelect").value=difficulty;
+ confirmedLevel=difficulty;
+ $("#languageSelect").value=language;
+ $("#liveLanguageSelect").value=language;
+ updateSetupPreview();
+ started=false;
+ submitted=false;
+ // A normal Start Exam action must always begin from Question 1.
+ // Saved progress is not resumed implicitly, preventing stale attempts reopening mid-test.
+ $("#startBtn").textContent="Start Exam";
+ $("#startPanel p").textContent="300 questions • 600 marks • +2 correct • −0.5 incorrect • 0 unanswered.";
+}
+const NOTEBOOK_KEY=TEST_KEY+"|mistakes-only-v2";
+function loadNotebook(){
+ try{
+  const saved=JSON.parse(localStorage.getItem(NOTEBOOK_KEY)||"{}");
+  if(!saved||typeof saved!=="object"||Array.isArray(saved))return{};
+  return Object.fromEntries(Object.entries(saved).filter(([key,item])=>
+   item&&item.question&&Array.isArray(item.question.o)&&
+   Number.isInteger(item.selected)&&Number.isInteger(item.correct)&&
+   item.selected!==item.correct
+  ));
+ }catch(e){return{}}
+}
+function saveNotebook(){
+ try{
+  const mistakes=Object.fromEntries(Object.entries(notebook).filter(([key,item])=>
+   item&&item.question&&Array.isArray(item.question.o)&&
+   Number.isInteger(item.selected)&&Number.isInteger(item.correct)&&
+   item.selected!==item.correct
+  ));
+  notebook=mistakes;
+  localStorage.setItem(NOTEBOOK_KEY,JSON.stringify(mistakes));
+ }catch(e){}
+}
+function applyBurnVisual(card){
+ if(!card)return;
+ card.classList.add("burned-out");
+ const overlay=document.createElement("div");
+ overlay.className="burn-overlay";
+ overlay.setAttribute("aria-hidden","true");
+ const flames=Array.from({length:16},(_,n)=>{
+  const x=(n*37+7)%96,size=20+((n*11)%22),bottom=-4+((n*13)%34);
+  const duration=2.2+((n*7)%15)/10,delay=-((n*9)%22)/10;
+  return `<span class="flame" style="--x:${x}%;--size:${size}px;--bottom:${bottom}px;--duration:${duration}s;--delay:${delay}s">🔥</span>`;
+ }).join("");
+ const embers=Array.from({length:8},(_,n)=>{
+  const x=(n*43+13)%98,bottom=(n*17)%32,duration=2.2+((n*5)%10)/10,delay=-((n*3)%14)/10;
+  return `<i class="ember" style="--x:${x}%;--bottom:${bottom}px;--duration:${duration}s;--delay:${delay}s"></i>`;
+ }).join("");
+ overlay.innerHTML='<div class="heat"></div>'+flames+embers;
+ card.appendChild(overlay);
+ card.querySelectorAll(".option,.qactions button").forEach(el=>{el.disabled=true;});
+ if("IntersectionObserver" in window){
+  const observer=new IntersectionObserver(entries=>entries.forEach(entry=>overlay.classList.toggle("paused",!entry.isIntersecting)),{threshold:0.01});
+  observer.observe(card);
+  card._burnObserver=observer;
+ }
+}
+function render(){
+ $("#questions").innerHTML=questions.map((q,i)=>`<article class="qcard" id="q${i}" data-index="${i}"><div class="qtop"><div class="qmeta"><span class="qnum">QUESTION ${i+1}</span><span class="tag">${q.topic} · ${q.sub}</span><span class="timebadge" id="tb${i}">◷ 0s</span></div><div class="qactions"><button class="mini reviewbtn" data-review="${i}">⚑ Review</button><button class="mini" data-clear="${i}">Clear</button><button class="mini" data-shot="${i}">▧ Screenshot</button><button class="mini solution" data-solution="${i}">View Solution</button></div></div><div class="question">${language==="bengali"?q.bn:q.q}</div>${language==="bilingual"?`<p class="bn">${q.bn}</p>`:""}<div class="options">${q.o.map((op,j)=>{let shown=optionLabel(op);return `<button class="option" data-q="${i}" data-a="${j}"><span class="letter">${letters[j]}</span><span>${shown}</span></button>`}).join("")}</div><div class="solutionbox" id="sol${i}"><strong>Correct answer: ${letters[q.a]}. ${optionLabel(q.o[q.a])}</strong><br>${language==="bengali"?(q.eBn||q.e):language==="bilingual"?q.e+"<br><span class=\"bn\">"+(q.eBn||"")+"</span>":q.e}</div></article>`).join("");
+ $("#questions").insertAdjacentHTML("beforeend",`<div class="question-nav" aria-label="Question navigation"><button type="button" class="prev-question" id="prevQuestion">← Previous</button><button type="button" class="next-question" id="nextQuestion">Next Question →</button></div>`);
+ $("#palette").innerHTML=questions.map((q,i)=>`<button class="pal" data-go="${i}" id="p${i}">${i+1}</button>`).join("");
+ burned.forEach((isBurned,i)=>{if(isBurned)applyBurnVisual($("#q"+i));});
+ viewed.forEach((isViewed,i)=>{if(isViewed){const box=$("#sol"+i);if(box)box.classList.add("show");}});
+ updateUI();setupObserver();
+}
+function updateLiveScore(){
+ let correct=0,wrong=0,score=0;
+ questions.forEach((q,i)=>{if(viewed[i]||answers[i]===null)return;if(answers[i]===q.a){correct++;score+=2}else{wrong++;score-=.5}});
+ const el=$("#liveScore");if(el)el.textContent=`Score: ${score.toFixed(1)}`;
+ return {correct,wrong,score};
+}
+function updateUI(){
+ let n=answers.filter((a,i)=>a!==null&&!viewed[i]&&!expired[i]).length,done=questions.filter((q,i)=>answers[i]!==null||viewed[i]||burned[i]||expired[i]).length;
+ $("#count").textContent=`${n} answered · ${done}/${questions.length} completed`;$("#progress").style.width=(done/questions.length*100)+"%";updateQuestionClock();
+ updateLiveScore();
+ questions.forEach((q,i)=>{let p=$("#p"+i);if(!p)return;p.className="pal"+(expired[i]?" expired":burned[i]?" burned":viewed[i]?" viewed":answers[i]!==null?" answered":"")+(review[i]&&!viewed[i]?" review":"");p.disabled=submitted;let card=$("#q"+i);if(card){card.classList.toggle("active-question",i===currentQuestion);card.querySelectorAll(".option").forEach((b,j)=>{b.classList.toggle("selected",answers[i]===j);b.classList.toggle("feedback-correct",answers[i]!==null&&j===answers[i]&&answers[i]===q.a);b.classList.toggle("feedback-wrong",answers[i]!==null&&j===answers[i]&&answers[i]!==q.a);b.disabled=submitted||viewed[i]||expired[i]||answers[i]!==null;});let rb=card.querySelector(".reviewbtn");if(rb){rb.classList.toggle("active",review[i]);rb.textContent=review[i]?"⚑ Marked":"⚑ Review";}card.querySelectorAll("[data-clear],[data-review],[data-shot],[data-solution]").forEach(b=>b.disabled=submitted||(viewed[i]&&b.hasAttribute("data-clear"))||(answers[i]!==null&&(b.hasAttribute("data-clear")||b.hasAttribute("data-solution"))));}let t=$("#tb"+i);if(t)t.textContent=expired[i]?"⏱ Time expired": "◷ "+formatTime(times[i]);});
+ const prev=$("#prevQuestion"),next=$("#nextQuestion");if(prev)prev.disabled=findNextAvailable(currentQuestion,-1)<0||submitted;if(next){next.disabled=findNextAvailable(currentQuestion,1)<0||submitted;const answered=answers[currentQuestion]!==null||viewed[currentQuestion]||burned[currentQuestion];next.classList.toggle("ready",answered&&!next.disabled);next.textContent="Next Question →";}
+}
+function formatTime(s){return s<60?Math.floor(s)+"s":Math.floor(s/60)+"m "+Math.floor(s%60)+"s"}
+function setupObserver(){
+ if(observer)observer.disconnect();
+ // Keep IntersectionObserver only as a lightweight wake-up signal.
+ if("IntersectionObserver"in window){
+  observer=new IntersectionObserver(()=>{activeQ=findMostVisibleQuestion()},{threshold:[0,.1,.25,.5,.75,1]});
+  document.querySelectorAll(".qcard").forEach(c=>observer.observe(c));
+ }
+ window.addEventListener("scroll",()=>{if(!document.hidden)activeQ=findMostVisibleQuestion()},{passive:true});
+ window.addEventListener("resize",()=>{activeQ=findMostVisibleQuestion()},{passive:true});
+ activeQ=findMostVisibleQuestion();
+}
+function findMostVisibleQuestion(){
+ const cards=document.querySelectorAll(".qcard");
+ const vh=window.innerHeight||document.documentElement.clientHeight;
+ let bestIndex=activeQ,bestArea=0;
+ cards.forEach(card=>{
+  const r=card.getBoundingClientRect();
+  const visibleH=Math.max(0,Math.min(r.bottom,vh)-Math.max(r.top,0));
+  const visibleW=Math.max(0,Math.min(r.right,window.innerWidth)-Math.max(r.left,0));
+  const area=visibleH*visibleW;
+  if(area>bestArea){bestArea=area;bestIndex=Number(card.dataset.index)}
+ });
+ return bestIndex;
+}
+function beep(freq=650,dur=.07,type="sine"){if(!soundOn)return;try{audioCtx=audioCtx||new(window.AudioContext||window.webkitAudioContext)();let o=audioCtx.createOscillator(),g=audioCtx.createGain();o.type=type;o.frequency.value=freq;g.gain.setValueAtTime(.07,audioCtx.currentTime);g.gain.exponentialRampToValueAtTime(.001,audioCtx.currentTime+dur);o.connect(g);g.connect(audioCtx.destination);o.start();o.stop(audioCtx.currentTime+dur)}catch(e){}}
+
+function playButtonSound(el){
+ if(!soundOn||!el)return;
+ let id=el.id||"", key="";
+ if(el.dataset.q!==undefined){return;} // Answer selection has its own correct/incorrect sound.
+ if(el.dataset.go!==undefined){key="palette"}
+ else if(el.id==="prevQuestion"){key="previous"}
+ else if(el.id==="nextQuestion"){key="next"}
+ else if(el.id==="submitBtn"||el.id==="confirmModal"){key="submit"}
+ else if(el.id==="paletteToggle"){key="paletteToggle"}
+ else if(el.id==="darkBtn"){key="theme"}
+ else if(el.id==="soundBtn"){key="sound"}
+ else if(el.id==="fullBtn"){key="fullscreen"}
+ else if(el.id==="startBtn"||el.id==="setupStart"){key="start"}
+ else if(el.id==="startNewBtn"||el.id==="restartBtn"){key="restart"}
+ else if(el.id==="setupCancel"||el.id==="cancelModal"||el.id==="levelRethink"){key="cancel"}
+ else if(el.id==="levelAccept"){key="confirm"}
+ else if(el.dataset.review!==undefined){key="review"}
+ else if(el.dataset.clear!==undefined){key="clear"}
+ else if(el.dataset.shot!==undefined){key="screenshot"}
+ else if(el.dataset.solution!==undefined){key="solution"}
+ else if(el.dataset.burn!==undefined){key="burn"}
+ else if(el.dataset.toggle){key="toggle"}
+ else if(el.id==="retakeBtn"||el.id==="retakeNext"){key="retake"}
+ else if(el.id==="clearNotebook"){key="delete"}
+ else if(el.classList.contains("printbtn")){key="print"}
+ else if(el.classList.contains("primary")){key="primary"}
+ else if(el.classList.contains("secondary")){key="secondary"}
+ else {key="generic:"+id+":"+el.textContent.trim().slice(0,18)}
+ const presets={
+  palette:{f:520,t:"sine",d:.055},previous:{f:390,t:"triangle",d:.07},
+  next:{f:740,t:"sine",d:.075},submit:{f:260,t:"sawtooth",d:.13},
+  paletteToggle:{f:610,t:"triangle",d:.06},theme:{f:470,t:"sine",d:.08},
+  sound:{f:880,t:"sine",d:.05},fullscreen:{f:680,t:"triangle",d:.07},
+  start:{f:660,t:"sine",d:.12},restart:{f:330,t:"sawtooth",d:.1},
+  cancel:{f:300,t:"triangle",d:.07},confirm:{f:790,t:"sine",d:.09},
+  review:{f:570,t:"triangle",d:.07},clear:{f:350,t:"sawtooth",d:.07},
+  screenshot:{f:1000,t:"square",d:.045},solution:{f:550,t:"sine",d:.1},
+  burn:{f:180,t:"sawtooth",d:.16},toggle:{f:620,t:"triangle",d:.06},
+  retake:{f:760,t:"sine",d:.09},delete:{f:220,t:"sawtooth",d:.12},
+  print:{f:920,t:"square",d:.06},primary:{f:700,t:"sine",d:.07},
+  secondary:{f:430,t:"triangle",d:.06}
+ };
+ let cfg=presets[key];
+ if(!cfg){
+  let hash=0;for(let i=0;i<key.length;i++)hash=(hash*31+key.charCodeAt(i))>>>0;
+  cfg={f:420+(hash%520),t:["sine","triangle","square"][hash%3],d:.055};
+ }
+ try{
+  audioCtx=audioCtx||new(window.AudioContext||window.webkitAudioContext)();
+  if(audioCtx.state==="suspended")audioCtx.resume();
+  const o=audioCtx.createOscillator(),g=audioCtx.createGain();
+  o.type=cfg.t;o.frequency.setValueAtTime(cfg.f,audioCtx.currentTime);
+  g.gain.setValueAtTime(.045,audioCtx.currentTime);
+  g.gain.exponentialRampToValueAtTime(.001,audioCtx.currentTime+cfg.d);
+  o.connect(g);g.connect(audioCtx.destination);o.start();o.stop(audioCtx.currentTime+cfg.d);
+ }catch(e){}
+}
+document.addEventListener("click",e=>{
+ const button=e.target.closest("button");
+ if(button&&!button.disabled)playButtonSound(button);
+});
+function updateSetupPreview(){
+ if(selectedMode==="unlimited"){
+  $("#timePreview").textContent="∞";
+  $("#timePerQuestion").textContent="No time limit";
+  $("#levelHint").textContent="Unlimited practice: take as much time as you need. No countdown or automatic advancement.";
+ }else{
+  const sec=selectedMode==="stage60"?60:30;
+  $("#timePreview").textContent=sec+" sec";
+  $("#timePerQuestion").textContent=sec+" seconds per question";
+  $("#levelHint").textContent="Each question gets its own "+sec+"-second countdown. On timeout, the test moves to the next question.";
+ }
+}
+function setPracticeMode(mode){
+ selectedMode=["stage30","stage60","unlimited"].includes(mode)?mode:"stage30";
+ untimedMode=selectedMode==="unlimited";
+ stageSeconds=selectedMode==="stage60"?60:30;
+ $("#timedModeBtn").classList.toggle("active",selectedMode==="stage30");
+ $("#untimedModeBtn").classList.toggle("active",selectedMode==="stage60");
+ $("#unlimitedModeBtn").classList.toggle("active",untimedMode);
+ $("#timedModeBtn").setAttribute("aria-pressed",String(selectedMode==="stage30"));
+ $("#untimedModeBtn").setAttribute("aria-pressed",String(selectedMode==="stage60"));
+ $("#unlimitedModeBtn").setAttribute("aria-pressed",String(untimedMode));
+ $("#timepreviewWrap").classList.toggle("hidden",untimedMode);
+ $("#setupLanguageLabel").classList.remove("hidden");
+ $("#languageSelect").classList.remove("hidden");
+ updateSetupPreview();
+}
+function openSetup(){
+ if(started)return;
+ // Starting from the main Start Exam button always means a clean attempt.
+ try{localStorage.removeItem(TEST_KEY+"|attempt")}catch(e){}
+ currentQuestion=0;
+ activeQ=0;
+ setPracticeMode("stage30");
+ $("#setupModal").classList.add("show");$("#setupModal").setAttribute("aria-hidden","false");updateSetupPreview()
+}
+function start(){
+ if(started)return;
+
+ // Always begin a brand-new attempt at Question 1.
+ // Do not read or restore any saved attempt from localStorage.
+ try{localStorage.removeItem(TEST_KEY+"|attempt")}catch(e){}
+ stageSeconds=selectedMode==="stage60"?60:30;
+ untimedMode=selectedMode==="unlimited";
+ expired=Array(questions.length).fill(false);
+ questionRemaining=Array(questions.length).fill(stageSeconds);
+ remaining=untimedMode?0:stageSeconds;
+ answers=Array(questions.length).fill(null);
+ burned=Array(questions.length).fill(false);
+ review=Array(questions.length).fill(false);
+ viewed=Array(questions.length).fill(false);
+ times=Array(questions.length).fill(0);
+ currentQuestion=0;
+ activeQ=0;
+
+ // Shuffle every question's four options at the start of EVERY new attempt.
+ // The correct answer index is recalculated by shuffleFreshOptions().
+ shuffleFreshOptions();
+
+ language=$("#languageSelect").value;
+ $("#liveLanguageSelect").value=language;
+ render();
+ started=true;
+ updateLiveScore();
+ updateQuestionClock();
+ $("#setupModal").classList.remove("show");
+ $("#setupModal").setAttribute("aria-hidden","true");
+ $("#startPanel").classList.add("hidden");
+ $("#examLayout").classList.remove("hidden");
+ $("#submitBtn").classList.remove("hidden");
+ $("#liveLanguageWrap").classList.remove("hidden");
+ $("#submitBtn").disabled=false;
+ $("#startBtn").disabled=true;
+ $("#startBtn").textContent="Stage Mode Started";
+ lastTick=Date.now();
+ activeQ=0;
+ clearInterval(timerId);
+ timerId=setInterval(tick,100);
+ beep(520,.12);
+ saveAttempt();
+ window.scrollTo({top:0,behavior:"instant"});
+ requestAnimationFrame(()=>{
+  const first=$("#q0");
+  if(first)first.scrollIntoView({block:"start",behavior:"instant"});
+  activeQ=0;
+ });
+}
+function findNextPending(from){
+ for(let k=1;k<=questions.length;k++){
+  const i=(from+k+questions.length)%questions.length;
+  if(!expired[i]&&answers[i]===null&&!viewed[i]&&!burned[i])return i;
+ }
+ return -1;
+}
+function findNextAvailable(from,dir=1){
+ const i=from+dir;
+ return i>=0&&i<questions.length?i:-1;
+}
+function updateQuestionClock(){
+ if(untimedMode){
+  $("#timer").textContent="∞";
+  $("#timer").classList.remove("warn");
+  $("#timerLabel").textContent=`Question ${currentQuestion+1} of ${questions.length} · Unlimited time`;
+  return;
+ }
+ const sec=Math.ceil(remaining);
+ $("#timer").textContent=`00:${String(sec).padStart(2,"0")}`;
+ $("#timer").classList.toggle("warn",remaining<=10);
+ $("#timerLabel").textContent=`Question ${currentQuestion+1} of ${questions.length} · ${stageSeconds}s per question`;
+}
+function accountElapsed(now=Date.now()){
+ const delta=Math.max(0,(now-lastTick)/1000);
+ if(started&&!submitted&&!document.hidden){
+  times[currentQuestion]=(Number(times[currentQuestion])||0)+delta;
+  if(!untimedMode){
+   questionRemaining[currentQuestion]=Math.max(0,(Number(questionRemaining[currentQuestion])||0)-delta);
+   remaining=questionRemaining[currentQuestion];
+  }
+  const badge=$("#tb"+currentQuestion);
+  if(badge)badge.textContent="◷ "+formatTime(times[currentQuestion]);
+ }
+ lastTick=now;
+ return delta;
+}
+function autoAdvanceStage(){
+ if(submitted)return;
+ expired[currentQuestion]=true;
+ questionRemaining[currentQuestion]=0;
+ remaining=0;
+ beep(880,.12,"sine");
+ try{if(navigator.vibrate)navigator.vibrate([70,35,100]);}catch(e){}
+ if(currentQuestion>=questions.length-1){
+  saveAttempt();
+  submit(true);
+  return;
+ }
+ currentQuestion++;
+ activeQ=currentQuestion;
+ remaining=Math.max(0,Number(questionRemaining[currentQuestion])||stageSeconds);
+ if(remaining<=0)remaining=stageSeconds;
+ questionRemaining[currentQuestion]=remaining;
+ lastTick=Date.now();
+ render();
+ updateQuestionClock();
+ saveAttempt();
+ window.scrollTo({top:0,behavior:"smooth"});
+}
+function timeExpired(){
+ if(untimedMode||remaining>0||submitted)return false;
+ autoAdvanceStage();
+ return true;
+}
+function moveToQuestion(i){
+ if(i<0||i>=questions.length||submitted||expired[i])return;
+ if(started){
+  accountElapsed();
+  if(timeExpired())return;
+ }
+ currentQuestion=i;
+ activeQ=i;
+ remaining=untimedMode?0:Math.max(0,Number(questionRemaining[i])||0);
+ if(!untimedMode&&remaining<=0&&!expired[i]){remaining=stageSeconds;questionRemaining[i]=stageSeconds;}
+ lastTick=Date.now();
+ updateUI();
+ updateQuestionClock();
+ saveAttempt();
+ window.scrollTo({top:0,behavior:"smooth"});
+}
+function tick(){
+ if(started&&!submitted&&!document.hidden){
+  accountElapsed();
+  if(timeExpired())return;
+ }
+ updateQuestionClock();
+ saveAttempt();
+}
+
+document.addEventListener("visibilitychange",()=>{
+ // Discard the hidden interval so it is never added to a question's time.
+ lastTick=Date.now();
+ if(!document.hidden)activeQ=findMostVisibleQuestion();
+});
+function showModal(title,msg,yes,cancelLabel="Cancel"){ $("#modalTitle").textContent=title;$("#modalText").textContent=msg;$("#confirmModal").textContent=yes.label||"Confirm";$("#cancelModal").textContent=cancelLabel;modalAction=yes.fn;$("#modal").classList.add("show")}
+$("#cancelModal").onclick=()=>$("#modal").classList.remove("show");
+$("#confirmModal").onclick=()=>{let fn=modalAction;$("#modal").classList.remove("show");if(fn)fn()};
+function submit(auto=false){
+ if(submitted)return;
+ if(!auto){showModal("Submit exam?","Are you sure you want to submit? You will not be able to change your answers.",{label:"Submit exam",fn:()=>finish()});return;}
+ const modal=$("#modal"),cancel=$("#cancelModal"),confirm=$("#confirmModal");
+ $("#modalTitle").textContent="⏰ Time is up!";
+ $("#modalText").textContent="The total test time has ended. Your test is being submitted automatically…";
+ cancel.style.display="none";confirm.style.display="none";
+ modal.classList.add("auto-submit-modal","show");
+ beep(740,.12,"sine");setTimeout(()=>beep(920,.18,"sine"),150);
+ setTimeout(()=>{cancel.style.display="";confirm.style.display="";modal.classList.remove("auto-submit-modal");if(!submitted)finish();},1900);
+}
+function finish(){submitted=true;try{localStorage.removeItem(TEST_KEY+"|attempt")}catch(e){}clearInterval(timerId);if(observer)observer.disconnect();beep(420,.16);$("#startPanel").classList.add("hidden");$("#examLayout").classList.add("hidden");$("#results").style.display="block";$("#submitBtn").disabled=true;calculateResult();window.scrollTo({top:0,behavior:"smooth"})}
+function calculateResult(){
+ let correct=0,wrong=0,unanswered=0,score=0,attempted=0;
+ questions.forEach((q,i)=>{if(viewed[i]){unanswered++;return}if(answers[i]===null){unanswered++;return}attempted++;if(answers[i]===q.a){correct++;score+=2}else{wrong++;score-=.5;let old=notebook[i]||{attemptCount:0};notebook[i]={question:q,selected:answers[i],correct:q.a,explanation:q.e,attemptCount:old.attemptCount+1,lastAttempt:new Date().toLocaleString()}}});
+ saveNotebook();let totalTime=times.reduce((a,b)=>a+b,0),avg=totalTime/questions.length,accuracy=attempted?correct/attempted*100:0,attemptRate=attempted/questions.length*100;
+ $("#score").textContent=`${score.toFixed(1)} / ${questions.length*2}`;$("#resultline").textContent=`${correct} correct • ${wrong} incorrect • ${unanswered} unanswered or solution-viewed`;
+ let fastest=Math.min(...times),slowest=Math.max(...times);
+ $("#metrics").innerHTML=[["Correct",correct],["Incorrect",wrong],["Unanswered / timed out",unanswered],["Solution viewed",viewed.filter(Boolean).length],["Accuracy",accuracy.toFixed(1)+"%"],["Attempt rate",attemptRate.toFixed(1)+"%"],["Time taken",formatTime(totalTime)],["Avg / question",formatTime(avg)],["Fastest",formatTime(fastest)],["Slowest",formatTime(slowest)]].map(x=>`<div class="metric"><b>${x[1]}</b><span>${x[0]}</span></div>`).join("");
+ let topics={};questions.forEach((q,i)=>{let t=topics[q.topic]||{attempted:0,correct:0,incorrect:0};if(!viewed[i]&&answers[i]!==null){t.attempted++;if(answers[i]===q.a)t.correct++;else t.incorrect++}topics[q.topic]=t});
+ let entries=Object.entries(topics).map(([name,t])=>({name,...t,accuracy:t.attempted?t.correct/t.attempted*100:0}));let ranked=entries.filter(t=>t.attempted).sort((a,b)=>b.accuracy-a.accuracy);
+ $("#topicStats").innerHTML=`<table><thead><tr><th>Topic</th><th>Attempted</th><th>Correct</th><th>Incorrect</th><th>Accuracy</th></tr></thead><tbody>${entries.map(t=>`<tr><td>${t.name}</td><td>${t.attempted}</td><td>${t.correct}</td><td>${t.incorrect}</td><td>${t.accuracy.toFixed(0)}%</td></tr>`).join("")}</tbody></table><p style="font-size:11px;color:var(--muted)">Strongest: ${ranked[0]?.name||"—"}${ranked.length>1?" • Weakest: "+ranked[ranked.length-1].name:""}</p>`;
+ $("#timeStats").innerHTML=`<table><thead><tr><th>Q</th><th>Time</th><th>Status</th></tr></thead><tbody>${questions.map((q,i)=>({i,t:times[i]})).sort((a,b)=>b.t-a.t).map(x=>`<tr><td>${x.i+1}</td><td>${formatTime(x.t)}</td><td>${status(x.i)}</td></tr>`).join("")}</tbody></table>`;
+ $("#answerReview").innerHTML=questions.map((q,i)=>`<div class="reviewrow"><b>Q${i+1}. ${q.q}</b><div style="color:var(--muted)">${q.bn}</div><div>Selected: ${answers[i]===null?"Not answered":letters[answers[i]]+". "+optionLabel(q.o[answers[i]])} • Correct: ${letters[q.a]}. ${optionLabel(q.o[q.a])}</div><div class="status ${viewed[i]?"viewed":answers[i]===null?"unanswered":answers[i]===q.a?"correct":"incorrect"}">${status(i)}</div><div style="color:var(--muted);margin-top:3px">${q.e}</div></div>`).join("");
+ renderNotebook();
+}
+function status(i){return expired[i]?"Time expired (0 marks)":viewed[i]?"Solution viewed (0 marks)":burned[i]?"Skipped/locked (0 marks)":answers[i]===null?"Unanswered":answers[i]===questions[i].a?"Correct":"Incorrect"}
+function renderNotebook(){
+ const items=Object.entries(notebook).filter(([key,item])=>
+  item&&item.question&&Array.isArray(item.question.o)&&
+  Number.isInteger(item.selected)&&Number.isInteger(item.correct)&&
+  item.selected!==item.correct
+ );
+ $("#notebookList").innerHTML=items.length
+  ?items.map(([i,item])=>`<div class="notebookitem"><b>Q${Number(i)+1} • ${item.question.topic}</b><br>${item.question.q}<br>Selected: ${letters[item.selected]} • Correct: ${letters[item.correct]} • Attempts: ${item.attemptCount||1}<br><span style="color:var(--muted)">Last attempt: ${item.lastAttempt||"—"}</span><br>${item.explanation||""}</div>`).join("")
+  :"<p style='font-size:12px;color:var(--muted)'>No mistakes recorded yet. Only incorrectly answered questions will appear here.</p>";
+}
+function showRetake(){
+ let entries=Object.entries(notebook).filter(([key,item])=>item&&item.question&&Array.isArray(item.question.o)&&Number.isInteger(item.question.a)&&Number.isInteger(item.selected)&&Number.isInteger(item.correct)&&item.selected!==item.correct);
+ let area=$("#retakeArea");
+ if(!entries.length){area.innerHTML="<p>No incorrect questions to retake yet. Complete and submit the test with at least one incorrect answer first.</p>";area.scrollIntoView({behavior:"smooth",block:"nearest"});return}
+ let idx=0;
+ function draw(){
+  if(idx>=entries.length){area.innerHTML="<h4>Retake complete</h4><p>Correctly answered items have been removed from your notebook.</p>";renderNotebook();area.scrollIntoView({behavior:"smooth",block:"nearest"});return}
+  const [key,item]=entries[idx],q=item.question;
+  area.innerHTML=`<div class="section open" style="margin-top:12px"><h3>Retake ${idx+1} of ${entries.length} • ${q.topic||"Review"}</h3><b>${q.q}</b><p class="bn">${q.bn||""}</p><div id="retakeOptions">${q.o.map((op,j)=>`<button type="button" class="retakeopt" data-ra="${j}">${letters[j]}. ${optionLabel(op)}</button>`).join("")}</div><div class="feedback" id="retakeFeedback" aria-live="polite"></div><div id="retakeExplain" style="font-size:12px;color:var(--muted);margin-top:5px"></div><button type="button" class="primary hidden" id="retakeNext">Next question</button></div>`;
+  area.querySelectorAll("[data-ra]").forEach(b=>b.addEventListener("click",()=>{
+   if(b.disabled)return;
+   const answer=Number(b.dataset.ra),correct=answer===q.a;
+   area.querySelectorAll("[data-ra]").forEach(x=>x.disabled=true);
+   const feedback=area.querySelector("#retakeFeedback"),explain=area.querySelector("#retakeExplain"),next=area.querySelector("#retakeNext");
+   feedback.textContent=correct?"Correct! Removed from your mistake notebook.":"Not quite. This question will stay in your mistake notebook.";
+   feedback.style.color=correct?"var(--green)":"var(--red)";
+   explain.textContent=`Correct answer: ${letters[q.a]}. ${optionLabel(q.o[q.a])}. ${q.e||""}`;
+   if(correct){delete notebook[key];saveNotebook();beep(880,.15)}else{item.attemptCount=(item.attemptCount||0)+1;item.lastAttempt=new Date().toLocaleString();saveNotebook();beep(220,.2,"sawtooth")}
+   next.classList.remove("hidden");
+  }));
+  area.querySelector("#retakeNext").addEventListener("click",()=>{idx++;draw()});
+  area.scrollIntoView({behavior:"smooth",block:"nearest"});
+ }
+ draw();
+}
+$("#retakeBtn").addEventListener("click",showRetake);
+$("#clearNotebook").onclick=()=>showModal("Clear mistake notebook?","This permanently clears the notebook saved in this browser/device.",{label:"Clear notebook",fn:()=>{notebook={};saveNotebook();renderNotebook();$("#retakeArea").innerHTML=""}});
+function screenshot(i){let q=questions[i],scale=2,w=900,pad=44,canvas=document.createElement("canvas"),ctx=canvas.getContext("2d"),font='24px Arial';let lines=[];ctx.font=font;function wrap(text,max){let words=text.split(/\s+/),line="";let out=[];for(let word of words){let test=line?line+" "+word:word;if(ctx.measureText(test).width>max&&line){out.push(line);line=word}else line=test}if(line)out.push(line);return out}
+let qlines=wrap(q.q,w-pad*2),bnlines=wrap(q.bn,w-pad*2),olines=q.o.map((o,j)=>wrap(`${letters[j]}. ${optionLabel(o)}`,w-pad*2-30));let height=pad+34+34+qlines.length*34+bnlines.length*30+20+olines.reduce((s,l)=>s+l.length*32+12,0)+pad;
+canvas.width=w*scale;canvas.height=height*scale;ctx.scale(scale,scale);ctx.fillStyle="#ffffff";ctx.fillRect(0,0,w,height);ctx.fillStyle="#14243b";ctx.fillRect(0,0,w,78);ctx.fillStyle="#fff";ctx.font="bold 22px Arial";ctx.fillText("PIPE AND CISTERN • SSC CGL PYQ PRACTICE",pad,34);ctx.font="15px Arial";ctx.fillText(`QUESTION ${i+1} | ${q.topic} • ${q.sub} | Time: ${formatTime(times[i])}`,pad,60);let y=120;ctx.fillStyle="#1c2938";ctx.font="bold 24px Arial";qlines.forEach(l=>{ctx.fillText(l,pad,y);y+=34});ctx.fillStyle="#526273";ctx.font="20px Arial";bnlines.forEach(l=>{ctx.fillText(l,pad,y);y+=30});y+=15;
+q.o.forEach((o,j)=>{let h=olines[j].length*32+12;ctx.strokeStyle=answers[i]===j?"#2878d0":"#d9e1ea";ctx.lineWidth=1.5;ctx.beginPath();ctx.roundRect(pad,y-22,w-pad*2,h,9);ctx.stroke();ctx.fillStyle="#1c2938";ctx.font="19px Arial";olines[j].forEach((l,k)=>ctx.fillText(l,pad+16,y+k*32));if(answers[i]===j){ctx.fillStyle="#2878d0";ctx.font="bold 14px Arial";ctx.fillText("SELECTED",w-pad-105,y+1)}y+=h+12});
+canvas.toBlob(blob=>{if(!blob)return;let url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download=`SSC_CGL_Pipe_Cistern_30Q_Q${i+1}.png`;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)},"image/png")}
+function carryTimeToNext(i){
+ const next=findNextPending(i);
+ if(next<0){submit(true);return;}
+ moveToQuestion(next);
+}
+$("#questions").addEventListener("click",e=>{let b=e.target.closest("button");if(!b)return;if(b.dataset.q!==undefined){
+ let i=+b.dataset.q,a=+b.dataset.a;
+ if(!started||submitted||i!==currentQuestion||viewed[i]||burned[i]||expired[i]||answers[i]!==null)return;
+ accountElapsed();
+ if(timeExpired())return;
+ answers[i]=a;
+ const correct=a===questions[i].a;
+ beep(correct?820:260,.09,correct?"sine":"triangle");
+ try{if(!correct&&navigator.vibrate)navigator.vibrate([45,35,70]);}catch(err){}
+ updateUI();saveAttempt();
+ setTimeout(()=>{if(!submitted&&currentQuestion===i)carryTimeToNext(i)},280)
+}else if(b.dataset.review!==undefined){let i=+b.dataset.review;if(submitted||viewed[i])return;review[i]=!review[i];updateUI()}else if(b.dataset.clear!==undefined){let i=+b.dataset.clear;if(submitted||viewed[i])return;answers[i]=null;updateUI()}else if(b.dataset.shot!==undefined){screenshot(+b.dataset.shot)}else if(b.dataset.solution!==undefined){let i=+b.dataset.solution;if(viewed[i])return;showModal("View solution?","Revealing the solution will lock this question. It will count as unanswered and earn zero marks.",{label:"Reveal solution",fn:()=>{let y=window.scrollY;viewed[i]=true;answers[i]=null;let box=$("#sol"+i);box.classList.add("show");updateUI();saveAttempt();const next=findNextPending(i);if(next>=0)moveToQuestion(next);else submit(true);}})}});
+$("#questions").addEventListener("click",e=>{
+ const b=e.target.closest("#prevQuestion,#nextQuestion");if(!b)return;
+ if(b.id==="prevQuestion"){
+  const prev=findNextAvailable(currentQuestion,-1);if(prev>=0)moveToQuestion(prev);
+ }else{
+  const next=findNextAvailable(currentQuestion,1);if(next>=0)moveToQuestion(next);
+ }
+});
+const paletteBox=$(".palettebox");
+const paletteButton=$("#paletteToggle");
+function setPaletteOpen(open){
+  paletteBox.classList.toggle("palette-open",open);
+  paletteButton.setAttribute("aria-expanded",String(open));
+  paletteButton.setAttribute("aria-label",open?"Close question palette":"Open question palette");
+  paletteButton.title=open?"Close question palette":"Open question palette";
+}
+$("#palette").addEventListener("click",e=>{
+  let b=e.target.closest("[data-go]");
+  if(b){
+    const target=Number(b.dataset.go);if(expired[target])return;moveToQuestion(target);
+    setPaletteOpen(false);
+  }
+});
+paletteButton.setAttribute("aria-expanded","false");
+paletteButton.addEventListener("click",()=>setPaletteOpen(!paletteBox.classList.contains("palette-open")));
+document.addEventListener("keydown",e=>{if(e.key==="Escape")setPaletteOpen(false)});
+document.addEventListener("click",e=>{
+  if(paletteBox.classList.contains("palette-open") &&
+     !paletteBox.contains(e.target) && !paletteButton.contains(e.target)){
+    setPaletteOpen(false);
+  }
+});
+let confirmedLevel=$("#levelSelect").value;
+const LEVEL_TEASERS={
+ noob:{emoji:"🌱",title:"Everyone starts somewhere!",message:"Let's build your momentum. Take your time and enjoy the challenge! 💪"},
+ medium:{emoji:"⚖️",title:"A balanced challenge!",message:"Show us what you've learned. Stay focused and trust your preparation! 🎯"},
+ pro:{emoji:"🔥",title:"Now things get serious!",message:"Bring your A-game. Accuracy and speed both matter! ⚡"},
+ superhuman:{emoji:"🧠",title:"Only your sharpest thinking will survive!",message:"Five minutes. Fifty questions. Are you ready for the ultimate challenge? 😈"}
+};
+function closeLevelConfirm(){ $("#levelConfirmModal").classList.remove("show");$("#levelConfirmModal").setAttribute("aria-hidden","true"); }
+function showLevelConfirm(level){let t=LEVEL_TEASERS[level]||LEVEL_TEASERS.medium;$("#levelConfirmEmoji").textContent=t.emoji;$("#levelConfirmTitle").textContent=t.title;$("#levelConfirmMessage").textContent=t.message;$("#levelConfirmModal").classList.add("show");$("#levelConfirmModal").setAttribute("aria-hidden","false");}
+$("#startBtn").onclick=openSetup;
+$("#timedModeBtn").onclick=()=>setPracticeMode("stage30");
+$("#untimedModeBtn").onclick=()=>setPracticeMode("stage60");
+$("#unlimitedModeBtn").onclick=()=>setPracticeMode("unlimited");
+function resetToLanding(){
+ clearInterval(timerId);timerId=null;
+ if(observer){observer.disconnect();observer=null}
+ try{localStorage.removeItem(TEST_KEY+"|attempt")}catch(e){}
+ answers=Array(questions.length).fill(null);
+ burned=Array(questions.length).fill(false);
+ review=Array(questions.length).fill(false);
+ viewed=Array(questions.length).fill(false);
+ times=Array(questions.length).fill(0);expired=Array(questions.length).fill(false);
+ started=false;submitted=false;untimedMode=selectedMode==="unlimited";stageSeconds=selectedMode==="stage60"?60:30;remaining=untimedMode?0:stageSeconds;questionRemaining=Array(questions.length).fill(stageSeconds);
+ activeQ=0;currentQuestion=0;lastTick=Date.now();
+ $("#results").style.display="none";
+ $("#examLayout").classList.add("hidden");
+ $("#submitBtn").classList.add("hidden");
+ $("#startPanel").classList.remove("hidden");
+ $("#startBtn").disabled=false;$("#startBtn").textContent="Start Exam";
+ $("#setupModal").classList.remove("show");$("#setupModal").setAttribute("aria-hidden","true");
+ $("#questions").innerHTML="";
+ updateQuestionClock();
+ window.scrollTo({top:0,behavior:"smooth"});
+}
+$("#startNewBtn").onclick=()=>{resetToLanding();openSetup()};
+$("#setupStart").onclick=start;$("#liveLanguageSelect").value=language;$("#languageSelect").onchange=()=>{language=$("#languageSelect").value;};$("#liveLanguageSelect").onchange=()=>{const y=window.scrollY;language=$("#liveLanguageSelect").value;$("#languageSelect").value=language;render();saveAttempt();requestAnimationFrame(()=>window.scrollTo(0,y));};$("#setupCancel").onclick=()=>{$("#setupModal").classList.remove("show");$("#setupModal").setAttribute("aria-hidden","true")};
+$("#levelSelect").onchange=()=>{updateSetupPreview();showLevelConfirm($("#levelSelect").value)};
+$("#levelAccept").onclick=()=>{confirmedLevel=$("#levelSelect").value;closeLevelConfirm();};
+$("#levelRethink").onclick=()=>{$("#levelSelect").value=confirmedLevel;updateSetupPreview();closeLevelConfirm();};
+$("#levelConfirmModal").addEventListener("click",e=>{if(e.target===$("#levelConfirmModal")){$("#levelSelect").value=confirmedLevel;updateSetupPreview();closeLevelConfirm();}});$("#submitBtn").addEventListener("click",e=>{e.preventDefault();if(started&&!submitted)finish();});$("#darkBtn").onclick=()=>{document.body.classList.toggle("dark");$("#darkBtn").textContent=document.body.classList.contains("dark")?"☀":"◐"};
+$("#soundBtn").onclick=()=>{soundOn=!soundOn;$("#soundBtn").textContent=soundOn?"🔊":"🔇";$("#soundBtn").title=soundOn?"Sound on":"Sound off"};
+$("#fullBtn").onclick=async()=>{try{if(!document.fullscreenElement){await document.documentElement.requestFullscreen()}else await document.exitFullscreen()}catch(e){alert("Full screen is not supported by this browser.")}};
+document.addEventListener("fullscreenchange",()=>$("#fullBtn").textContent=document.fullscreenElement?"⤢":"⛶");
+document.querySelectorAll("[data-toggle]").forEach(btn=>btn.addEventListener("click",()=>{
+ const panel=document.getElementById(btn.dataset.toggle);
+ if(!panel)return;
+ const opening=!panel.classList.contains("open");
+ panel.classList.toggle("open",opening);
+ btn.classList.toggle("active",opening);
+ if(opening)panel.scrollIntoView({behavior:"smooth",block:"start"});
+}));
+$("#restartBtn").onclick=()=>{resetToLanding();};
+restoreAttempt();render();
+
+</script>
+</body>
+</html>
