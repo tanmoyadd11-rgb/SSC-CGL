@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#14243b">
+<title>BLACKBOOK — 50 WORDS: SYNONYMS & ANTONYMS</title>
+<style>
+:root{--navy:#14243b;--navy2:#1d3554;--blue:#2878d0;--blue2:#e8f2ff;--bg:#edf2f7;--card:#fff;--ink:#1c2938;--muted:#66768a;--line:#d9e1ea;--green:#168653;--greenbg:#e5f5ed;--red:#c43b42;--redbg:#fff0f0;--amber:#a66b0b;--amberbg:#fff4d9;--shadow:0 3px 12px #1b355015}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-size:14px;line-height:1.48}
+body.dark{--bg:#101923;--card:#1a2735;--ink:#e8eef5;--muted:#a7b5c5;--line:#344455;--blue2:#203b57;--greenbg:#173c30;--redbg:#47272b;--amberbg:#46381f;--shadow:0 3px 14px #0005}
+button{font:inherit;cursor:pointer}button:focus-visible,a:focus-visible{outline:3px solid #75b8ff;outline-offset:2px}
+header{position:sticky;top:0;z-index:30;background:linear-gradient(115deg,var(--navy),var(--navy2));color:white;padding:13px max(14px,calc((100% - 1080px)/2)) 12px;box-shadow:0 3px 14px #0b1b2b35}
+.headline{display:flex;align-items:center;justify-content:space-between;gap:10px}.brand{min-width:0}.brand h1{font-size:17px;line-height:1.2;margin:0 0 3px;font-weight:750;letter-spacing:.1px}.brand p{margin:0;color:#c4d2e2;font-size:11px}
+.toolbar{max-width:1080px;margin:11px auto 0;display:flex;align-items:center;gap:8px;flex-wrap:wrap}.timer{background:#fff;color:#14243b;border-radius:8px;padding:6px 10px;font-size:18px;font-weight:800;min-width:78px;text-align:center;font-variant-numeric:tabular-nums;cursor:pointer;user-select:none;-webkit-tap-highlight-color:transparent}.timer.warn{color:#b4232b;background:#fff0f0}
+.stat{font-size:12px;color:#dce7f3;white-space:nowrap}.progress{height:6px;background:#ffffff35;border-radius:9px;flex:1;min-width:65px;overflow:hidden}.progress span{display:block;height:100%;background:#69b4ff;width:0;transition:width .2s}
+.toolbtn{height:34px;min-width:34px;padding:0 9px;border:1px solid #ffffff45;border-radius:7px;background:#ffffff13;color:white;font-size:12px}.toolbtn.icon{width:34px;padding:0;font-size:16px}.submit{background:#c83d45;border-color:#c83d45;color:white;font-weight:700;padding:0 14px;height:34px;border-radius:7px}
+main{max-width:1080px;margin:14px auto;padding:0 12px 30px}.startpanel{background:var(--card);border:1px solid var(--line);border-radius:11px;padding:18px;box-shadow:var(--shadow);margin-bottom:12px;display:flex;align-items:center;justify-content:space-between;gap:16px}.startpanel h2{margin:0 0 3px;font-size:17px}.startpanel p{margin:0;color:var(--muted);font-size:12px}.primary{background:var(--blue);color:#fff;border:0;border-radius:7px;padding:10px 17px;font-weight:700;white-space:nowrap}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 222px;gap:12px;align-items:start}.questions{min-width:0;max-width:820px;margin:0 auto;width:100%}.question-nav{justify-content:space-between;margin-top:16px}.question-nav button:disabled{opacity:.35;cursor:not-allowed}.palettebox{display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px;box-shadow:var(--shadow)}.palettebox.palette-open{display:block;position:fixed;top:calc(var(--header-bottom, 112px) + 8px);right:max(12px,calc((100% - 1080px)/2));z-index:60;width:min(360px,calc(100vw - 24px));max-height:calc(100dvh - var(--header-bottom, 112px) - 24px);overflow:auto}.palettebox.palette-open .palette{grid-template-columns:repeat(6,minmax(0,1fr))}.palettebox h3{display:flex;align-items:center;justify-content:space-between;margin:0 0 9px;font-size:13px}.palette{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}.pal.burned{background:#351308!important;color:#ff8b3d!important;border-color:#ff6a16!important;box-shadow:inset 0 0 0 1px rgba(255,106,22,.35)}.pal{height:31px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);font-size:11px;font-weight:650}.pal.answered{background:var(--greenbg);border-color:#80c8a5;color:var(--green)}.pal.review{background:var(--amberbg);border-color:#e5c477;color:var(--amber)}.pal.viewed{background:var(--blue2);border-color:#7aaee8;color:var(--blue)}.legend{display:grid;grid-template-columns:1fr 1fr;gap:6px 8px;margin-top:10px;color:var(--muted);font-size:10px}.dot{display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:4px;background:#aab5c1}.dot.g{background:#39a879}.dot.a{background:#d9a43e}.dot.b{background:#428bd5}
+.qcard{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 15px;margin-bottom:11px;box-shadow:var(--shadow);scroll-margin-top:150px}.qtop{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px}.qnum{font-size:12px;font-weight:800;color:var(--blue)}.qmeta{display:flex;gap:6px;align-items:center;flex-wrap:wrap}.tag,.timebadge{font-size:10px;padding:3px 7px;border-radius:20px;background:var(--blue2);color:var(--blue);font-weight:650}.timebadge{background:var(--bg);color:var(--muted);font-variant-numeric:tabular-nums}.qactions{display:flex;gap:5px;flex-wrap:wrap}.mini{font-size:10px;padding:5px 8px;border:1px solid var(--line);background:var(--card);color:var(--muted);border-radius:6px}.mini.reviewbtn.active{background:var(--amberbg);color:var(--amber);border-color:#e5c477}.mini.solution{color:var(--blue);border-color:#9bbfe7}
+.question{font-size:15px;font-weight:730;line-height:1.42;margin:8px 0 4px}.bn{font-family:"Noto Sans Bengali","Nirmala UI","Vrinda",sans-serif;font-weight:500;color:var(--muted);font-size:13px;line-height:1.55;margin:0 0 10px}
+.options{display:grid;gap:7px}.option{display:flex;align-items:flex-start;gap:9px;width:100%;text-align:left;padding:9px 10px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:7px;line-height:1.4;font-size:13px}.option .letter{flex:0 0 22px;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;background:var(--bg);color:var(--muted);font-size:11px;font-weight:750}.option.selected{border-color:var(--blue);background:var(--blue2)}.option.selected .letter{background:var(--blue);color:#fff}.option:disabled{cursor:default;opacity:1}.option.correct{border-color:#3ba779;background:var(--greenbg)}.option.wrong{border-color:#d45b60;background:var(--redbg)}
+.solutionbox{display:none;margin-top:10px;padding:10px 12px;border-radius:7px;background:var(--blue2);border:1px solid #9bbfe7;font-size:12px}.solutionbox.show{display:block}.solutionbox strong{color:var(--blue)}
+.overlay{position:fixed;inset:0;background:#0a1726a8;display:none;align-items:center;justify-content:center;padding:18px;z-index:20}.overlay.show{display:flex}.modal{max-width:390px;width:100%;background:var(--card);color:var(--ink);padding:18px;border-radius:12px;box-shadow:0 15px 55px #0005}.modal h3{margin:0 0 7px}.modal p{font-size:13px;color:var(--muted);margin:0 0 14px}.modalactions{display:flex;justify-content:flex-end;gap:8px}.secondary{background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:7px;padding:8px 13px}
+#results{display:none}#results .section{display:none}#results .section.open{display:block;scroll-margin-top:150px}.resulthead{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:17px;margin-bottom:12px}.score{font-size:34px;font-weight:850;color:var(--blue);line-height:1.15}.metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:13px}.metric{padding:9px;background:var(--bg);border-radius:7px}.metric b{display:block;font-size:16px}.metric span{font-size:10px;color:var(--muted)}
+.section{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;margin-bottom:11px}.section h3{font-size:14px;margin:0 0 10px}.section table{width:100%;border-collapse:collapse;font-size:12px}.section th,.section td{padding:7px 6px;border-bottom:1px solid var(--line);text-align:left}.section th{color:var(--muted);font-weight:650}.reviewrow{padding:10px 0;border-bottom:1px solid var(--line);font-size:12px}.reviewrow:last-child{border:0}.status{font-weight:750}.status.correct{color:var(--green)}.status.incorrect{color:var(--red)}.status.unanswered,.status.viewed{color:var(--amber)}
+footer{text-align:center;color:var(--muted);font-size:11px;padding:18px 10px}footer a{color:var(--blue);text-decoration:none}
+.actionrow{display:flex;gap:7px;flex-wrap:wrap}.hidden{display:none!important}.notebookitem{padding:9px 0;border-bottom:1px solid var(--line);font-size:12px}.retakeopt{display:block;width:100%;text-align:left;margin:6px 0;padding:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:6px}.feedback{margin-top:7px;font-weight:700}
+@media(max-width:700px){.palettebox.palette-open{top:calc(var(--header-bottom, 112px) + 6px);right:8px;width:calc(100vw - 16px);max-height:calc(100dvh - var(--header-bottom, 112px) - 16px)}.palettebox.palette-open .palette{grid-template-columns:repeat(8,minmax(0,1fr))}header{padding:11px 12px}.brand h1{font-size:15px}.layout{grid-template-columns:1fr}.palettebox{position:static;order:-1}.palette{grid-template-columns:repeat(10,minmax(0,1fr));gap:4px}.pal{height:29px;font-size:10px}.legend{grid-template-columns:repeat(4,1fr)}.qcard{padding:12px}.question{font-size:14px}.toolbar{gap:6px}.timer{font-size:16px;min-width:70px}.stat{font-size:11px}.startpanel{align-items:flex-start;flex-direction:column}.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:390px){.toolbtn{height:32px;min-width:32px;padding:0 7px}.toolbtn.icon{width:32px}.submit{height:32px;padding:0 10px}.qactions{gap:4px}.mini{padding:5px 6px;font-size:9px}.palette{grid-template-columns:repeat(10,minmax(0,1fr));gap:3px}.pal{height:27px;font-size:9px}.brand h1{font-size:14px}}
+
+/* Extra clearance in fullscreen so the top header stays below the selfie-camera/notch area. */
+:fullscreen header { padding-top: calc(44px + env(safe-area-inset-top, 0px)); top:0; }
+:fullscreen main { scroll-padding-top: 18px; }
+
+.resultactions{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 12px;position:relative}
+.resultactions button{border:0;border-radius:8px;padding:11px 13px;font-weight:750;font-size:12px;cursor:pointer}
+.printbtn{background:#1769aa;color:#fff;box-shadow:0 2px 5px #1769aa40}
+.resulttoggle{background:var(--blue2);color:var(--blue);border:1px solid #8bb6e5!important}
+.resulttoggle.active{background:var(--blue);color:#fff}
+.restarttop{background:var(--green);color:#fff;margin-left:auto}
+@media(max-width:520px){.resultactions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.resultactions button{width:100%;padding:11px 7px}.restarttop{margin-left:0}}
+@media print{
+  *{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}
+  body{background:#fff!important;color:#172536!important}
+  header,.resultactions,footer,.overlay{display:none!important}
+  #results{display:block!important}
+  #results .section{display:block!important;break-inside:avoid}
+  .resulthead,.section{box-shadow:none!important;border:1px solid #cbd5df!important}
+  .resulthead{background:#eef4fb!important}
+  .metric{background:#edf2f7!important}
+  .score{color:#1769aa!important}
+  .status.correct{color:#168653!important}.status.incorrect{color:#c43b42!important}
+}
+
+
+.setupbackdrop{display:none;position:fixed;inset:0;z-index:100;background:#081525bd;backdrop-filter:blur(5px);padding:18px;align-items:center;justify-content:center}
+.setupbackdrop.show{display:flex}.setupcard{width:min(100%,430px);background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:18px;padding:23px;box-shadow:0 20px 70px #0005;animation:setupPop .18s ease-out}
+@keyframes setupPop{from{opacity:0;transform:translateY(10px) scale(.98)}to{opacity:1;transform:none}}
+.setup-kicker{font-size:10px;font-weight:850;letter-spacing:1.5px;color:var(--blue);margin-bottom:7px}.setupcard h2{font-size:22px;margin:0 0 5px}
+.setup-intro{font-size:13px;color:var(--muted);margin:0 0 19px}.setup-label{display:block;font-size:12px;font-weight:800;margin:14px 0 6px}
+.setup-select{width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:inherit;font-size:14px}
+.levelhint{font-size:11px;color:var(--muted);margin-top:6px;min-height:16px}.timepreview{display:flex;align-items:center;justify-content:space-between;background:var(--blue2);border-radius:11px;padding:12px 14px;margin-top:17px;color:var(--ink)}
+.timepreview span{font-size:12px;font-weight:700}.timepreview strong{font-size:22px;color:var(--blue);font-variant-numeric:tabular-nums}
+.setup-actions{display:flex;gap:9px;margin-top:17px}.setup-actions button{flex:1;border:0;border-radius:10px;padding:12px;font-weight:800}
+.setup-cancel{background:var(--bg);color:var(--ink);border:1px solid var(--line)!important}.setup-start{background:var(--blue);color:white}
+@media(max-width:420px){.setupcard{padding:19px}.setupcard h2{font-size:20px}}
+
+
+.level-confirm-backdrop{position:fixed;inset:0;background:rgba(8,14,30,.72);display:none;align-items:center;justify-content:center;padding:18px;z-index:1200;backdrop-filter:blur(5px)}
+.level-confirm-backdrop.show{display:flex}
+.level-confirm-card{width:min(100%,410px);background:var(--panel,#fff);color:var(--ink,#172033);border:1px solid var(--line,#dce2ed);border-radius:20px;padding:25px 22px 20px;box-shadow:0 24px 80px rgba(0,0,0,.3);text-align:center;animation:levelPop .2s ease-out}
+@keyframes levelPop{from{opacity:0;transform:translateY(10px) scale(.97)}to{opacity:1;transform:translateY(0) scale(1)}}
+.level-confirm-emoji{font-size:35px;margin-bottom:8px}
+.level-confirm-card h3{font-size:22px;line-height:1.25;margin:5px 0 10px}
+.level-confirm-card p{font-size:14px;line-height:1.55;color:var(--muted);margin:0 auto 20px;max-width:330px}
+.level-confirm-actions{display:flex;gap:10px}
+.level-confirm-actions button{flex:1;border:0;border-radius:11px;padding:12px 10px;font-weight:750;font-size:14px;cursor:pointer}
+.level-rethink{background:var(--blue2,#edf3ff);color:var(--ink)}
+.level-accept{background:var(--blue,#315efb);color:white}
+
+/* Lightweight burning-paper effect: fewer animated layers, no expensive filters */
+.burnbtn{color:#d64b12!important;border-color:#ff9a55!important;background:rgba(255,119,35,.09)!important}
+.qcard.burned-out{position:relative!important;isolation:isolate;overflow:hidden!important;border-color:#ef6b21!important;box-shadow:0 0 16px rgba(255,91,0,.22)!important}
+.qcard.burned-out>*:not(.burn-overlay){position:relative;z-index:1}
+.qcard.burned-out .question,.qcard.burned-out .bn{color:var(--ink)}
+.qcard.burned-out .option{opacity:.82}
+.burn-overlay{position:absolute;z-index:8;inset:0;overflow:hidden;pointer-events:none;background:linear-gradient(180deg,rgba(255,70,0,.025),rgba(255,102,0,.055) 55%,rgba(255,48,0,.15))}
+.burn-overlay .flame{position:absolute;bottom:var(--bottom);left:var(--x);font-size:var(--size);line-height:1;opacity:0;animation:paperFlame var(--duration) ease-in-out var(--delay) infinite;will-change:transform,opacity}
+.burn-overlay .ember{position:absolute;width:3px;height:3px;border-radius:50%;background:#ffd16b;box-shadow:0 0 5px 2px #ff6b00;left:var(--x);bottom:var(--bottom);opacity:0;animation:emberDrift var(--duration) linear var(--delay) infinite}
+.burn-overlay .heat{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 100%,rgba(255,111,0,.13),transparent 62%);animation:heatPulse 1.2s ease-in-out infinite alternate}
+.burn-overlay.paused .flame,.burn-overlay.paused .ember,.burn-overlay.paused .heat{animation-play-state:paused}
+@keyframes paperFlame{0%{transform:translate3d(0,20px,0) rotate(-10deg) scale(.7);opacity:0}12%{opacity:.92}45%{transform:translate3d(8px,-25px,0) rotate(7deg) scale(1);opacity:.9}100%{transform:translate3d(-7px,-100px,0) rotate(-8deg) scale(.72);opacity:0}}
+@keyframes emberDrift{0%{transform:translate(0,0);opacity:0}20%{opacity:.8}100%{transform:translate(12px,-110px);opacity:0}}
+@keyframes heatPulse{from{opacity:.25}to{opacity:.75}}
+@media(prefers-reduced-motion:reduce){.burn-overlay .flame,.burn-overlay .ember,.burn-overlay .heat{animation:none}.burn-overlay .flame{opacity:.7}}
+@media print{.burn-overlay{display:none!important}.qcard.burned-out{box-shadow:none!important}}
+.live-language-wrap{display:flex;align-items:center;gap:5px;color:#dce7f3;font-size:11px;white-space:nowrap}
+.live-language-wrap select{height:34px;max-width:112px;padding:0 7px;border:1px solid #ffffff55;border-radius:7px;background:#ffffff16;color:#fff;font-size:12px;font-weight:700}
+.live-language-wrap select option{color:#172033;background:#fff}
+@media(max-width:480px){.live-language-wrap span{display:none}.live-language-wrap select{max-width:94px;font-size:11px;padding:0 4px}}
+
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:9999;background:#173b2b;color:#fff;padding:11px 18px;border-radius:10px;font-weight:800;box-shadow:0 8px 28px #0003;pointer-events:none;animation:toastIn .18s ease-out}@keyframes toastIn{from{opacity:0;transform:translate(-50%,8px)}to{opacity:1;transform:translate(-50%,0)}}
+#languageSelect,#liveLanguageSelect,.live-language-wrap{display:none!important}
+.word-bank{display:grid;grid-template-columns:repeat(auto-fit,minmax(112px,1fr));gap:9px;margin:16px 0}
+.word-chip{border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:10px;padding:11px 8px;min-height:44px;font-weight:750;font-size:14px;cursor:pointer;box-shadow:0 1px 2px #0000000a}
+.word-chip.selected{background:var(--blue2,#e8f0ff);border:2px solid var(--blue,#315efb);color:var(--ink)}
+.word-chip.feedback-correct,.word-chip.feedback-correct.selected{background:#dcfce7!important;border:2px solid #16a34a!important;color:#166534!important}
+.word-chip.feedback-wrong,.word-chip.feedback-wrong.selected{background:#fee2e2!important;border:2px solid #dc2626!important;color:#991b1b!important}
+.word-chip:disabled{opacity:1}
+.word-chip:disabled{opacity:.72;cursor:default}
+.word-stage{border:1px solid var(--line);background:var(--panel);border-radius:12px;padding:14px;margin-top:14px}
+.word-stage h3{margin:0 0 8px;font-size:16px}
+.word-stage p{margin:6px 0;color:var(--muted);font-size:13px}
+.word-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.word-actions button{border:0;border-radius:9px;padding:11px 15px;font-weight:800;cursor:pointer}
+.word-primary{background:var(--blue,#315efb);color:#fff}
+.word-secondary{background:var(--panel);color:var(--ink);border:1px solid var(--line)!important}
+.word-feedback{margin-top:12px;padding:12px;border-radius:10px;background:var(--panel);border:1px solid var(--line);line-height:1.6}
+.word-pos{font-size:13px;color:var(--muted);font-weight:700}
+.notebook-gap{margin:9px 0;padding:10px 12px;border-left:4px solid #16a34a;background:rgba(22,163,74,.08);border-radius:7px}
+.notebook-gap.wrong{border-left-color:#dc2626;background:rgba(220,38,38,.08)}
+.notebook-gap p{margin:5px 0 0;font-size:13px;line-height:1.5}
+.notebook-meta{font-size:11px;color:var(--muted);margin-top:12px}
+
+/* Mobile compact layout */
+@media (max-width: 600px) {
+  body { font-size: 12px; line-height: 1.32; }
+  header { padding: 7px 8px; }
+  .brand h1 { font-size: 12px; margin-bottom: 1px; }
+  .brand p { font-size: 9px; }
+  .toolbar { margin-top: 6px; gap: 4px; }
+  .timer { min-width: 59px; padding: 4px 6px; font-size: 14px; border-radius: 6px; }
+  .stat { font-size: 9px; }
+  .toolbtn { height: 28px; min-width: 28px; padding: 0 6px; font-size: 10px; }
+  .toolbtn.icon { width: 28px; }
+  .submit { height: 28px; padding: 0 9px; font-size: 10px; }
+  main { margin: 7px auto; padding: 0 7px 12px; }
+  .layout { display: block; }
+  .questions { max-width: none; }
+  .qcard { padding: 8px; margin-bottom: 6px; border-radius: 8px; }
+  .qtop { gap: 4px; margin-bottom: 4px; }
+  .qmeta { gap: 4px; }
+  .qnum { font-size: 10px; }
+  .tag, .timebadge { font-size: 9px; padding: 2px 5px; }
+  .qactions { gap: 3px; }
+  .mini { font-size: 9px; padding: 4px 5px; border-radius: 5px; }
+  .question { font-size: 16px; line-height: 1.2; margin: 5px 0 2px; }
+  .word-pos { font-size: 11px; line-height: 1.3; margin: 0 0 5px; }
+  .word-stage { padding: 7px; margin-top: 6px; border-radius: 8px; }
+  .word-stage h3 { font-size: 12px; margin-bottom: 3px; }
+  .word-stage p { font-size: 10px; line-height: 1.25; margin: 3px 0; }
+  .word-bank { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; margin: 7px 0; }
+  .word-chip { min-width: 0; min-height: 32px; padding: 5px 3px; border-radius: 6px; font-size: 10px; line-height: 1.15; overflow-wrap: anywhere; }
+  .word-actions { gap: 5px; margin-top: 6px; }
+  .word-actions button { padding: 7px 8px; font-size: 10px; }
+  .word-feedback { margin-top: 5px; padding: 6px; font-size: 10px; line-height: 1.25; }
+  .question-nav { margin-top: 7px; }
+  .question-nav button { flex: 1; }
+  .solutionbox { margin-top: 6px; padding: 7px; font-size: 10px; }
+  .palettebox.palette-open { top: calc(var(--header-bottom, 84px) + 4px); right: 5px; width: calc(100vw - 10px); max-height: calc(100dvh - var(--header-bottom, 84px) - 10px); padding: 8px; }
+  .palettebox.palette-open .palette { grid-template-columns: repeat(9, minmax(0, 1fr)); gap: 3px; }
+  .pal { height: 25px; font-size: 9px; }
+}
+@media (max-width: 360px) {
+  .brand h1 { font-size: 11px; }
+  .word-bank { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 3px; }
+  .word-chip { min-height: 29px; padding: 4px 2px; font-size: 9px; }
+  .qactions .mini { font-size: 8px; padding: 4px 4px; }
+}
+
+
+/* Touch-friendly mobile refinements */
+@media (max-width: 600px) {
+  .word-chip {
+    font-size: 12px !important;
+    min-height: 38px !important;
+    padding: 7px 4px !important;
+    line-height: 1.2 !important;
+  }
+  .word-actions {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    gap: 8px !important;
+    margin-top: 10px !important;
+  }
+  .word-actions .word-primary {
+    min-width: 150px !important;
+    flex: 1 1 100% !important;
+    min-height: 42px !important;
+    font-size: 12px !important;
+    padding: 10px 16px !important;
+  }
+  .word-actions .word-secondary {
+    min-height: 36px !important;
+    padding: 8px 12px !important;
+  }
+  /* Keep word navigation visually separate from the stage confirm action. */
+  .question-nav {
+    display: flex !important;
+    gap: 10px !important;
+    margin-top: 18px !important;
+    padding-top: 10px !important;
+    border-top: 1px solid var(--line) !important;
+  }
+  .question-nav button {
+    min-height: 42px !important;
+    font-size: 12px !important;
+  }
+}
+@media (max-width: 360px) {
+  .word-chip {
+    font-size: 11px !important;
+    min-height: 36px !important;
+  }
+  .word-actions .word-primary {
+    min-height: 44px !important;
+  }
+  .question-nav {
+    margin-top: 20px !important;
+    gap: 8px !important;
+  }
+}
+
+</style>
+</head>
+<body>
+<header>
+ <div class="headline"><div class="brand"><h1>BLACKBOOK — 36 WORDS: SYNONYMS & ANTONYMS</h1><p>Vocabulary Revision • Words 1–36 • English Only</p></div></div>
+ <div class="toolbar">
+ <div class="timer" id="timer" title="Timer" role="button" aria-label="Exam timer">20:00</div><span class="stat" id="count">0 / 50 completed</span><div class="progress"><span id="progress"></span></div>
+ 
+ <button class="toolbtn hidden" id="paletteToggle" type="button" aria-expanded="false" aria-controls="paletteBox">▦ Questions</button>
+ <button class="toolbtn" id="darkBtn" aria-label="Toggle dark mode" title="Dark mode">◐</button>
+ <button class="toolbtn icon" id="fullBtn" aria-label="Toggle full screen" title="Full screen">⛶</button>
+ <button class="toolbtn icon" id="soundBtn" aria-label="Toggle sound" title="Sound on">🔊</button>
+ <button class="submit hidden" id="submitBtn" type="button">Submit</button>
+ </div>
+</header>
+<main>
+ <section class="startpanel" id="startPanel"><div><h2>Blackbook — 50 Words Revision</h2><p>50 words • Two stages per word • Select all synonyms first, then all antonyms. Only words listed in the PDF are included; no extra distractors.</p></div><div class="actionrow"><button class="primary" id="startBtn">Start Exam</button><button class="secondary" id="startNewBtn" type="button">Start New Test</button></div></section>
+ <div class="setupbackdrop" id="setupModal" aria-hidden="true">
+  <div class="setupcard" role="dialog" aria-modal="true" aria-labelledby="setupTitle">
+   <div class="setup-kicker">PERSONALISE YOUR TEST</div><h2 id="setupTitle">Choose your challenge</h2>
+   <p class="setup-intro">Select your difficulty level before starting. This test is in English only.</p>
+   <label class="setup-label" for="levelSelect">Difficulty level</label>
+   <select id="levelSelect" class="setup-select">
+    <option value="noob">Easy — Beginner</option><option value="medium" selected>Medium — Intermediate</option>
+    <option value="pro">Hard — Expert</option><option value="superhuman">Extreme — Superhuman</option>
+   </select><div class="levelhint" id="levelHint">Balanced challenge with a comfortable time limit.</div>
+   
+   <select id="languageSelect" class="setup-select">
+    <option value="english" selected>English only</option>
+   </select>
+   <div class="timepreview"><span>Time limit <small id="timePerQuestion" style="display:block;font-weight:500;color:var(--muted)">Total time for all 50 words</small></span><strong id="timePreview">14:24</strong></div>
+   <div class="setup-actions"><button class="setup-cancel" id="setupCancel">Cancel</button><button class="setup-start" id="setupStart">Start Test</button></div>
+  </div>
+ </div>
+ <div class="level-confirm-backdrop" id="levelConfirmModal" aria-hidden="true">
+  <div class="level-confirm-card" role="dialog" aria-modal="true" aria-labelledby="levelConfirmTitle">
+   <div class="level-confirm-emoji" id="levelConfirmEmoji">😏</div>
+   <h3 id="levelConfirmTitle">Feeling brave?</h3>
+   <p id="levelConfirmMessage"></p>
+   <div class="level-confirm-actions">
+    <button type="button" class="level-rethink" id="levelRethink">Let me reconsider</button>
+    <button type="button" class="level-accept" id="levelAccept">Bring it on!</button>
+   </div>
+  </div>
+ </div>
+ <div class="layout hidden" id="examLayout">
+ <section class="questions" id="questions"></section>
+ <aside class="palettebox" id="paletteBox"><h3><span>Question Palette</span><button type="button" class="mini" id="paletteClose">✕ Close</button></h3><div class="palette" id="palette"></div><div class="legend"><span><i class="dot g"></i>Answered</span><span><i class="dot a"></i>Review</span><span><i class="dot b"></i>Solution viewed</span><span><i class="dot"></i>Unanswered</span></div></aside>
+ </div>
+ <section id="results">
+ <div class="resultactions" id="resultActions">
+  <button class="printbtn" id="printResultBtn" onclick="window.print()">🖨 Print Result</button>
+  <button class="resulttoggle" data-toggle="topicStatsSection">Topic Analysis</button>
+  <button class="resulttoggle" data-toggle="timeStatsSection">Question Time Analysis</button>
+  <button class="resulttoggle" data-toggle="answerReviewSection">Answer Review</button>
+  <button class="resulttoggle" data-toggle="notebookSection">Mistake Notebook</button>
+  <button class="restarttop" id="restartBtn">Restart Test</button>
+ </div>
+ <div class="resulthead"><div style="font-size:12px;color:var(--muted);font-weight:700">YOUR RESULT</div><div class="score" id="score">0 / 1</div><div id="resultline" style="color:var(--muted);font-size:12px"></div><div class="metrics" id="metrics"></div></div>
+ <div class="section" id="topicStatsSection"><h3>Topic-wise analysis</h3><div id="topicStats"></div></div>
+ <div class="section" id="timeStatsSection"><h3>Question-wise time analysis <small style="font-weight:400;color:var(--muted)">(based on the most visible question)</small></h3><div id="timeStats"></div></div>
+ <div class="section" id="answerReviewSection"><h3>Answer review</h3><div id="answerReview"></div></div>
+ <div class="section" id="notebookSection"><h3>Mistake Notebook</h3><p style="font-size:11px;color:var(--muted)">Incorrectly answered questions are saved on this browser/device only.</p><div class="actionrow"><button class="primary" id="retakeBtn">Retake incorrect questions</button><button class="secondary" id="clearNotebook">Clear notebook</button></div><div id="notebookList"></div><div id="retakeArea"></div></div>
+ <section class="section" id="motivationSlide" style="margin-top:18px;border:2px solid var(--accent);">
+  <div style="text-align:center;padding:14px 8px">
+   <div style="font-size:12px;font-weight:900;letter-spacing:2px;color:var(--accent)">REVISION CHALLENGE</div>
+   <h2 style="font-size:clamp(24px,5vw,38px);margin:12px 0">MASTER ALL 36 WORDS FROM BOTH SIDES.</h2>
+   <p style="font-size:16px;line-height:1.65;max-width:760px;margin:0 auto">For each word, select every synonym in Stage 1. Then identify every antonym from the same complete word bank in Stage 2. Missing a correct word or selecting a distractor reduces your marks.</p>
+   <div style="display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));text-align:left;margin:20px auto;max-width:760px">
+    <div style="padding:16px;border-radius:12px;background:var(--panel);border:1px solid var(--line)"><h3>RECOGNISE</h3><p>Recognise the target word and its meaning.</p></div>
+    <div style="padding:16px;border-radius:12px;background:var(--panel);border:1px solid var(--line)"><h3>UNDERSTAND</h3><p>Identify the exact synonyms and antonyms from the complete word bank.</p></div>
+   </div>
+   <h2 style="font-size:clamp(22px,4.5vw,32px);margin:24px 0 8px">BLACKBOOK — 36 WORDS: SYNONYMS & ANTONYMS</h2>
+   <p style="max-width:720px;margin:0 auto 12px;line-height:1.6;font-weight:800">Know the word. Know its meaning. Recognise its synonyms and antonyms.</p>
+  </div>
+ </section>
+
+ </section>
+</main>
+<div class="overlay" id="modal"><div class="modal"><h3 id="modalTitle">Confirm</h3><p id="modalText"></p><div class="modalactions"><button class="secondary" id="cancelModal">Cancel</button><button class="primary" id="confirmModal">Confirm</button></div></div></div>
+<footer><a href="https://t.me/tanmoyadd44" target="_blank" rel="noopener">Give feedback on Telegram: @tanmoyadd44</a></footer>
+<script>
+"use strict";
+const DATA=[{"word":"Exaggerate","meaning":"To present something as more than it really is","syn":["Magnify","Amplify","Overstate"],"ant":["Unembellish","Understate"],"words":["Magnify","Amplify","Overstate","Unembellish","Understate"]},{"word":"Fastidious","meaning":"Very attentive to accuracy and detail","syn":["Careful","Meticulous","Particular"],"ant":["Lax","Lackadaisical","Sloppy","Easy-going","Indifferent","Careless"],"words":["Careful","Meticulous","Particular","Lax","Lackadaisical","Sloppy","Easy-going","Indifferent","Careless"]},{"word":"Humble","meaning":"Having a modest view of one’s importance","syn":["Meek","Modest","Unassuming"],"ant":["Arrogant","Assertive","Pompous","Proud"],"words":["Meek","Modest","Unassuming","Arrogant","Assertive","Pompous","Proud"]},{"word":"Industrious","meaning":"Showing steady effort and hard work","syn":["Diligent"],"ant":["Lethargic","Indolent","Lazy"],"words":["Diligent","Lethargic","Indolent","Lazy"]},{"word":"Insolent","meaning":"Showing a rude and arrogant lack of respect","syn":["Disrespectful","Bold","Rude","Insulting"],"ant":["Humble","Submissive","Mannerly","Courteous","Affable"],"words":["Disrespectful","Bold","Rude","Insulting","Humble","Submissive","Mannerly","Courteous","Affable"]},{"word":"Laconic","meaning":"Using very few words","syn":["Concise","Crisp","Brief"],"ant":["Verbose","Wordy","Loquacious","Voluble","Longwinded"],"words":["Concise","Crisp","Brief","Verbose","Wordy","Loquacious","Voluble","Longwinded"]},{"word":"Lament","meaning":"To mourn a person’s loss or death; an expression of grief or sorrow","syn":["Mourn","Wail"],"ant":["Rejoice","Celebrate","Applaud","Exultation","Delight"],"words":["Mourn","Wail","Rejoice","Celebrate","Applaud","Exultation","Delight"]},{"word":"Melancholy","meaning":"Feeling thoughtful sadness; deep sadness or gloom","syn":["Sorrowful","Sad","Gloomy","Sadness","Despondency"],"ant":["Cheerful","Pleasant","Ecstasy","Cheery"],"words":["Sorrowful","Sad","Gloomy","Sadness","Despondency","Cheerful","Pleasant","Ecstasy","Cheery"]},{"word":"Naive","meaning":"Showing a lack of experience, wisdom, or judgment","syn":["Ingenuous","Gullible","Simple"],"ant":["Artful","Experienced","Sophisticated","Cynical","Wise"],"words":["Ingenuous","Gullible","Simple","Artful","Experienced","Sophisticated","Cynical","Wise"]},{"word":"Opaque","meaning":"Not able to be seen through or unclear","syn":["Arcane"],"ant":["Transparent","Clear","Pellucid","Intelligible","Obvious"],"words":["Arcane","Transparent","Clear","Pellucid","Intelligible","Obvious"]},{"word":"Peculiar","meaning":"Strange or unusual in nature","syn":["Strange","Unusual","Abnormal"],"ant":["Usual","Normal","Ordinary","Familiar","Common"],"words":["Strange","Unusual","Abnormal","Usual","Normal","Ordinary","Familiar","Common"]},{"word":"Serene","meaning":"Calm, peaceful, and untroubled; tranquil","syn":["Calm","Peaceful"],"ant":["Turbulent","Ruffled","Stressed","Chaotic","Agitated"],"words":["Calm","Peaceful","Turbulent","Ruffled","Stressed","Chaotic","Agitated"]},{"word":"Triumph","meaning":"A great victory or success","syn":["Victory"],"ant":["Defeat","Failure","Sorrow"],"words":["Victory","Defeat","Failure","Sorrow"]},{"word":"Abandon","meaning":"To leave or give up completely; a complete lack of restraint","syn":["Desert","Forsake","Relinquish","Leave","Dereliction","Discontinue","Unrestraint"],"ant":["Retain","Continue","Keep","Adopt","Constraint"],"words":["Desert","Forsake","Relinquish","Leave","Dereliction","Discontinue","Unrestraint","Retain","Continue","Keep","Adopt","Constraint"]},{"word":"Abate","meaning":"To become less intense or to reduce","syn":["Moderate","Subside","Decrease","Diminish","Reduce","Lessen"],"ant":["Increase","Intensify","Aggravate","Grow","Extend"],"words":["Moderate","Subside","Decrease","Diminish","Reduce","Lessen","Increase","Intensify","Aggravate","Grow","Extend"]},{"word":"Abbreviate","meaning":"To shorten a word or phrase","syn":["Shorten","Compress"],"ant":["Expand"],"words":["Shorten","Compress","Expand"]},{"word":"Abdicate","meaning":"To formally give up a position or power","syn":["Abandon","Renounce"],"ant":["Assume","Claim"],"words":["Abandon","Renounce","Assume","Claim"]},{"word":"Abduct","meaning":"To take someone away illegally by force","syn":["Kidnap"],"ant":["Release"],"words":["Kidnap","Release"]},{"word":"Aberration","meaning":"A departure from what is normal","syn":["Deviation"],"ant":["Normality"],"words":["Deviation","Normality"]},{"word":"Abeyance","meaning":"A temporary stopping or suspension","syn":["Suspension","Inactivity","Dormancy"],"ant":["Continuation"],"words":["Suspension","Inactivity","Dormancy","Continuation"]},{"word":"Abide","meaning":"To accept or act in accordance with; to live or reside","syn":["Dwell"],"ant":["Reject","Shun"],"words":["Dwell","Reject","Shun"]},{"word":"Ability","meaning":"The means or skill to do something","syn":["Capacity","Skill","Competence"],"ant":["Weakness","Impairment","Incapacity"],"words":["Capacity","Skill","Competence","Weakness","Impairment","Incapacity"]},{"word":"Abjure","meaning":"To solemnly renounce a belief or claim","syn":["Renounce","Recant","Withdraw"],"ant":["Acquire","Accept"],"words":["Renounce","Recant","Withdraw","Acquire","Accept"]},{"word":"Abolish","meaning":"To formally put an end to something","syn":["Eliminate","Cancel","Eradicate","Destroy"],"ant":["Build","Construct","Establish","Continue","Create","Restore"],"words":["Eliminate","Cancel","Eradicate","Destroy","Build","Construct","Establish","Continue","Create","Restore"]},{"word":"Abominable","meaning":"Causing moral revulsion; very bad or unpleasant","syn":["Obnoxious","Repugnant"],"ant":["Delightful","Admirable"],"words":["Obnoxious","Repugnant","Delightful","Admirable"]},{"word":"Aboriginal","meaning":"Relating to original inhabitants; an original native person","syn":["Native"],"ant":["Immigrant"],"words":["Native","Immigrant"]},{"word":"Abort","meaning":"To terminate prematurely","syn":["End"],"ant":["Commence"],"words":["End","Commence"]},{"word":"Abortive","meaning":"Failing to produce the intended result","syn":["Unsuccessful","Ineffective"],"ant":["Successful"],"words":["Unsuccessful","Ineffective","Successful"]},{"word":"Abound","meaning":"To exist in large numbers or amounts","syn":["Flourish"],"ant":["Lack"],"words":["Flourish","Lack"]},{"word":"Abridge","meaning":"To shorten without losing sense","syn":["Shorten"],"ant":["Stretch","Elongate","Enlarge"],"words":["Shorten","Stretch","Elongate","Enlarge"]},{"word":"Abrogate","meaning":"To repeal or do away with a law or agreement","syn":["Repeal","Abolish","Annul"],"ant":["Establish","Uphold"],"words":["Repeal","Abolish","Annul","Establish","Uphold"]},{"word":"Abrupt","meaning":"Sudden and unexpected","syn":["Sudden"],"ant":["Gradual","Smooth"],"words":["Sudden","Gradual","Smooth"]},{"word":"Abscond","meaning":"To escape or run away secretly","syn":["Flee"],"ant":["Remain","Appear","Endure"],"words":["Flee","Remain","Appear","Endure"]},{"word":"Absolute","meaning":"Total and not restricted; certain","syn":["Complete","Definite"],"ant":["Limited","Incomplete"],"words":["Complete","Definite","Limited","Incomplete"]},{"word":"Absolve","meaning":"To declare free from blame or guilt","syn":["Acquit","Pardon"],"ant":["Condemn","Accuse","Blame"],"words":["Acquit","Pardon","Condemn","Accuse","Blame"]},{"word":"Absorb","meaning":"To take in or soak up","syn":["Soak","Consume"],"ant":["Dismiss","Eject","Emit"],"words":["Soak","Consume","Dismiss","Eject","Emit"]},{"word":"Abstain","meaning":"To restrain oneself from doing something","syn":["Refrain"],"ant":["Indulge","Pursue","Partake"],"words":["Refrain","Indulge","Pursue","Partake"]},{"word":"Abstruse","meaning":"Difficult to understand; obscure","syn":["Complicated","Difficult"],"ant":["Clear","Comprehensible","Obvious"],"words":["Complicated","Difficult","Clear","Comprehensible","Obvious"]},{"word":"Absurd","meaning":"Wildly unreasonable or illogical","syn":["Ridiculous","Irrational","Silly","Foolish","Senseless","Unreasonable"],"ant":["Sensible","Reasonable","Realistic","Rational"],"words":["Ridiculous","Irrational","Silly","Foolish","Senseless","Unreasonable","Sensible","Reasonable","Realistic","Rational"]},{"word":"Abundance","meaning":"A very large quantity of something","syn":["Plethora","Plenty"],"ant":["Scarcity","Dearth","Scantiness","Meagreness","Shortage","Handful"],"words":["Plethora","Plenty","Scarcity","Dearth","Scantiness","Meagreness","Shortage","Handful"]},{"word":"Abundant","meaning":"Existing or available in large quantities","syn":["Plentiful","Ample","Copious","Plenty"],"ant":["Meagre","Insufficient","Deficient","Sparse","Scarce","Scant"],"words":["Plentiful","Ample","Copious","Plenty","Meagre","Insufficient","Deficient","Sparse","Scarce","Scant"]},{"word":"Abusive","meaning":"Involving or characterised by cruel treatment","syn":["Scornful","Harmful"],"ant":["Laudatory","Praiseful"],"words":["Scornful","Harmful","Laudatory","Praiseful"]},{"word":"Accede","meaning":"To agree to a demand or request","syn":["Consent","Comply","Endorse"],"ant":["Deny","Refuse","Disapprove"],"words":["Consent","Comply","Endorse","Deny","Refuse","Disapprove"]},{"word":"Accentuate","meaning":"To make more noticeable or prominent","syn":["Emphasise"],"ant":["Disparage","Obscure"],"words":["Emphasise","Disparage","Obscure"]},{"word":"Accept","meaning":"To agree to receive or take","syn":["Agree"],"ant":["Reject","Deny"],"words":["Agree","Reject","Deny"]},{"word":"Access","meaning":"The right or ability to use","syn":["Avenue"],"ant":["Denial"],"words":["Avenue","Denial"]},{"word":"Accessory","meaning":"An extra item added for usefulness","syn":["Attachment"],"ant":["Essential"],"words":["Attachment","Essential"]},{"word":"Accolade","meaning":"An honor or award","syn":["Praise","Award","Laurels"],"ant":["Blame","Criticism"],"words":["Praise","Award","Laurels","Blame","Criticism"]},{"word":"Accomplish","meaning":"To achieve or complete successfully","syn":["Achieve","Attain"],"ant":["Fail","Miss"],"words":["Achieve","Attain","Fail","Miss"]},{"word":"Accord","meaning":"Agreement or harmony; to grant or give","syn":["Confer"],"ant":["Disagreement"],"words":["Confer","Disagreement"]}];
+const $=s=>document.querySelector(s);
+DATA.forEach(d=>{d.synWords=[...d.syn];d.antWords=[...d.ant];d.syn=d.syn.map(w=>d.words.indexOf(w));d.ant=d.ant.map(w=>d.words.indexOf(w));});
+const KEY="blackbook|S&A88-37|50words|v1";
+let states=DATA.map(d=>({order:shuffle(d.words.length),phase:"syn",syn:[],ant:[],done:false}));
+let started=false,submitted=false,remaining=0,timerId=null,lastTick=0,activeQ=0,currentQ=0,difficulty="medium",soundOn=true,audioCtx=null,review=DATA.map(()=>false),burned=DATA.map(()=>false),viewed=DATA.map(()=>false),times=DATA.map(()=>0),notebook={};
+const totalMax=DATA.reduce((n,d)=>n+d.syn.length+d.ant.length,0);
+function shuffle(n){let a=Array.from({length:n},(_,i)=>i);for(let i=n-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function esc(x){return String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function fmt(t){t=Math.max(0,Math.floor(t));return `${String(Math.floor(t/60)).padStart(2,'0')}:${String(t%60).padStart(2,'0')}`}
+function beep(freq=600,dur=.08){if(!soundOn)return;try{audioCtx=audioCtx||new(window.AudioContext||window.webkitAudioContext)();let o=audioCtx.createOscillator(),g=audioCtx.createGain();o.frequency.value=freq;g.gain.value=.045;o.connect(g);g.connect(audioCtx.destination);o.start();o.stop(audioCtx.currentTime+dur)}catch(e){}}
+function timeFor(level){let base=DATA.length*24;return level==='noob'?base*4:level==='pro'?base/2:level==='superhuman'?base/4:base}
+function stageHtml(i){let d=DATA[i],st=states[i],phase=st.phase==='ant'?'ant':'syn',correct=phase==='syn'?d.syn:d.ant,selected=st[phase];let heading=phase==='syn'?'STAGE 1 — SELECT THE SYNONYMS':'STAGE 2 — SELECT THE ANTONYMS';let instr=phase==='syn'?`Select every word that has the same or nearly the same meaning as ${d.word}.`:`Use the same word bank again. Select every word opposite in meaning to ${d.word}.`;return `<div class="word-stage"><h3>${heading}</h3><p>${instr}</p><div class="word-bank">${st.order.map(j=>{let w=d.words[j],sel=selected.includes(j),cls=sel?(correct.includes(j)?'feedback-correct':'feedback-wrong'):'';return `<button type="button" class="word-chip ${sel?'selected':''} ${cls}" data-word="${j}" data-i="${i}" ${st.done||viewed[i]||burned[i]?'disabled':''}>${esc(w)}</button>`}).join('')}</div>${st.done?'<div class="word-feedback"><strong>Both stages completed.</strong> Your selections are saved. Continue to the next word.</div>':`<div class="word-actions">${phase==='ant'?'<button class="word-secondary" data-back="'+i+'">← Back to synonyms</button>':''}<button class="word-secondary" data-reset="${i}">Clear selection</button><button class="word-primary" data-confirm="${i}">${phase==='syn'?'Confirm synonyms →':'Finish this word →'}</button></div><div class="word-feedback">Choose all matching words. There may be several correct answers.</div>`}</div>`}
+function render(){let i=currentQ,d=DATA[i];activeQ=i;let html=`<article class="qcard" id="q${i}" data-index="${i}"><div class="qtop"><div class="qmeta"><span class="qnum">WORD ${String(i+1).padStart(2,'0')} / ${DATA.length}</span><span class="tag">Vocabulary Revision · ${esc(d.word)}</span><span class="timebadge" id="tb${i}">◷ ${fmt(times[i])}</span></div><div class="qactions"><button class="mini reviewbtn ${review[i]?'active':''}" data-review="${i}">⚑ ${review[i]?'Marked':'Review'}</button><button class="mini burnbtn" data-burn="${i}">🔥 Burn this</button><button class="mini" data-clear="${i}">Clear</button><button class="mini" data-shot="${i}">▧ Screenshot</button><button class="mini solution" data-solution="${i}">View Solution</button></div></div><div class="question"><strong>${esc(d.word)}</strong></div><p class="word-pos">${esc(d.meaning)}</p><div id="stage${i}">${stageHtml(i)}</div><div class="solutionbox ${viewed[i]?'show':''}" id="sol${i}"><strong>Revision key</strong><br><b>Synonyms:</b> ${esc(d.synWords.join(', '))}<br><b>Antonyms:</b> ${esc(d.antWords.join(', '))}</div><div class="word-actions question-nav"><button class="word-secondary" type="button" data-prev="${i}" ${i===0?'disabled':''}>← Previous word</button><button class="word-primary" type="button" data-next="${i}">Next word →</button></div></article>`;$('#questions').innerHTML=html;$('#palette').innerHTML=DATA.map((d,j)=>`<button type="button" class="pal" data-go="${j}" id="p${j}">${j+1}</button>`).join('');updateUI();$('#questions').scrollIntoView({block:'start',behavior:'auto'})}
+function goToQuestion(i){if(i<0||i>=DATA.length)return;currentQ=i;render();save()}
+function goToNextQuestion(){let next=-1;for(let step=1;step<=DATA.length;step++){let j=(currentQ+step)%DATA.length;if(!states[j].done&&!viewed[j]&&!burned[j]){next=j;break}}if(next<0){finish();return}goToQuestion(next)}
+function updateUI(){let done=states.filter(s=>s.done||viewed[states.indexOf(s)]||burned[states.indexOf(s)]).length;$('#count').textContent=`${done} / ${DATA.length} completed` ;$('#progress').style.width=(done/DATA.length*100)+'%';DATA.forEach((d,i)=>{let p=$('#p'+i);if(p)p.className='pal'+(burned[i]?' burned':viewed[i]?' viewed':states[i].done?' answered':review[i]?' review':'');let b=$('#q'+i)?.querySelector('[data-review]');if(b){b.classList.toggle('active',review[i]);b.textContent=review[i]?'⚑ Marked':'⚑ Review'}})}
+function save(){try{localStorage.setItem(KEY,JSON.stringify({states,remaining,difficulty,review,burned,viewed,times,started,currentQ}))}catch(e){}}
+function restore(){try{let x=JSON.parse(localStorage.getItem(KEY)||'null');if(x&&x.states?.length===DATA.length){states=x.states;remaining=x.remaining||0;difficulty=x.difficulty||'medium';review=x.review||review;burned=x.burned||burned;viewed=x.viewed||viewed;times=x.times||times;currentQ=Number.isInteger(x.currentQ)?Math.min(Math.max(x.currentQ,0),DATA.length-1):0;$('#startBtn').textContent='Resume Exam'}}catch(e){}}
+function wrapText(ctx,text,x,y,maxWidth,lineHeight){let line='';for(let word of text.split(' ')){let test=line?line+' '+word:word;if(ctx.measureText(test).width>maxWidth&&line){ctx.fillText(line,x,y);line=word;y+=lineHeight}else line=test}if(line)ctx.fillText(line,x,y)}
+function scoreStage(sel,correct){let good=sel.filter(i=>correct.includes(i)).length,bad=sel.filter(i=>!correct.includes(i)).length,miss=correct.length-good;return good-bad-.5*miss}
+function mistakes(i){let d=DATA[i],s=states[i];return {ms:d.syn.filter(x=>!s.syn.includes(x)),ws:s.syn.filter(x=>!d.syn.includes(x)),ma:d.ant.filter(x=>!s.ant.includes(x)),wa:s.ant.filter(x=>!d.ant.includes(x))}}
+function finish(){if(submitted)return;submitted=true;clearInterval(timerId);$('#startPanel').classList.add('hidden');$('#examLayout').classList.add('hidden');$('#results').style.display='block';$('#results').classList.remove('hidden');let total=0,correct=0,wrong=0,missed=0,completed=0;let rows=[];DATA.forEach((d,i)=>{let st=states[i],valid=st.done&&!viewed[i]&&!burned[i];let ss=valid?scoreStage(st.syn,d.syn):0,as=valid?scoreStage(st.ant,d.ant):0;total+=ss+as;if(valid)completed++;let m=valid?mistakes(i):{ms:d.syn,ws:[],ma:d.ant,wa:[]};correct+=valid?st.syn.filter(x=>d.syn.includes(x)).length+st.ant.filter(x=>d.ant.includes(x)).length:0;wrong+=valid?m.ws.length+m.wa.length:0;missed+=valid?m.ms.length+m.ma.length:0;if(valid&&(m.ms.length+m.ws.length+m.ma.length+m.wa.length)){notebook[i]={...m,syn:[...st.syn],ant:[...st.ant],score:ss+as}}rows.push({d,st,ss,as,m,valid})});try{localStorage.setItem(KEY+'|mistakes',JSON.stringify(notebook));localStorage.removeItem(KEY)}catch(e){}$('#score').textContent=`${total.toFixed(2)} / ${totalMax}`;$('#resultline').textContent=`${completed}/${DATA.length} words completed • Maximum ${totalMax} marks`;$('#metrics').innerHTML=[['Words completed',completed+'/'+DATA.length],['Correct selections',correct],['Wrong selections',wrong],['Missed answers',missed],['Total score',total.toFixed(2)],['Time taken',fmt(times.reduce((a,b)=>a+b,0))]].map(x=>`<div class="metric"><b>${x[1]}</b><span>${x[0]}</span></div>`).join('');$('#topicStats').innerHTML=rows.map(({d,ss,as,m,valid})=>`<div class="reviewrow"><b>${esc(d.word)}</b> — ${valid?(ss+as).toFixed(2):'0.00'} / ${d.syn.length+d.ant.length}<br>Synonyms: ${valid?ss.toFixed(2):'0.00'} / ${d.syn.length} • Antonyms: ${valid?as.toFixed(2):'0.00'} / ${d.ant.length}<br>${valid?`Missed: ${[...m.ms,...m.ma].map(x=>esc(d.words[x])).join(', ')||'None'} • Wrong: ${[...m.ws,...m.wa].map(x=>esc(d.words[x])).join(', ')||'None'}`:'Not completed or solution viewed.'}</div>`).join('');$('#timeStats').innerHTML=DATA.map((d,i)=>`<div class="reviewrow"><b>${esc(d.word)}</b> — ${fmt(times[i])}</div>`).join('');$('#answerReview').innerHTML=rows.map(({d,st,valid})=>`<div class="reviewrow"><b>${esc(d.word)}</b><br><b>Your synonyms:</b> ${valid?st.syn.map(x=>esc(d.words[x])).join(', ')||'None':'Not completed'}<br><b>Book synonyms:</b> ${esc(d.synWords.join(', '))}<br><b>Your antonyms:</b> ${valid?st.ant.map(x=>esc(d.words[x])).join(', ')||'None':'Not completed'}<br><b>Book antonyms:</b> ${esc(d.antWords.join(', '))}</div>`).join('');renderNotebook();window.scrollTo({top:0,behavior:'smooth'})}
+function renderNotebook(){let box=$('#notebookList'),keys=Object.keys(notebook);if(!keys.length){box.innerHTML='<p class="notebook-meta">Your mistake notebook is empty.</p>';return}box.innerHTML=keys.map(k=>{let i=+k,d=DATA[i],m=notebook[k],items=[];m.ms.forEach(w=>items.push(`<div class="notebook-gap"><b>${esc(d.words[w])}</b><p>You left this out of the synonym selection. The PDF lists it as a synonym of ${esc(d.word)}.</p></div>`));m.ws.forEach(w=>items.push(`<div class="notebook-gap wrong"><b>${esc(d.words[w])}</b><p>You selected this as a synonym, but the PDF lists it as an antonym of ${esc(d.word)}.</p></div>`));m.ma.forEach(w=>items.push(`<div class="notebook-gap"><b>${esc(d.words[w])}</b><p>You left this out of the antonym selection. The PDF lists it as an antonym of ${esc(d.word)}.</p></div>`));m.wa.forEach(w=>items.push(`<div class="notebook-gap wrong"><b>${esc(d.words[w])}</b><p>You selected this as an antonym, but the PDF lists it as a synonym of ${esc(d.word)}.</p></div>`));return `<div class="notebookitem"><b>${esc(d.word)}</b> — ${m.score.toFixed(2)} marks${items.join('')}</div>`}).join('')}
+function openSetup(){$('#setupModal').classList.add('show');$('#setupModal').setAttribute('aria-hidden','false')}
+$('#startBtn').onclick=openSetup;$('#setupCancel').onclick=()=>$('#setupModal').classList.remove('show');$('#levelSelect').onchange=()=>{difficulty=$('#levelSelect').value;$('#timePreview').textContent=fmt(timeFor(difficulty));$('#timePerQuestion').textContent='Total time for all 50 words';};$('#levelSelect').value='medium';$('#timePreview').textContent=fmt(timeFor('medium'));$('#timePerQuestion').textContent='Total time for all 50 words';
+$('#setupStart').onclick=()=>{difficulty=$('#levelSelect').value;remaining=remaining>0?remaining:timeFor(difficulty);started=true;submitted=false;render();$('#setupModal').classList.remove('show');$('#startPanel').classList.add('hidden');$('#examLayout').classList.remove('hidden');$('#paletteToggle').classList.remove('hidden');$('#submitBtn').classList.remove('hidden');lastTick=Date.now();timerId=setInterval(tick,250);save();window.scrollTo({top:0,behavior:'smooth'})};
+function tick(){let now=Date.now(),dt=(now-lastTick)/1000;lastTick=now;activeQ=currentQ;times[activeQ]+=dt;let tb=$('#tb'+activeQ);if(tb)tb.textContent='◷ '+fmt(times[activeQ]);remaining=Math.max(0,remaining-dt);let sec=Math.ceil(remaining);$('#timer').textContent=fmt(sec);$('#timer').classList.toggle('warn',remaining<30);if(remaining<=0)finish();else save()}
+$('#questions').addEventListener('click',e=>{let b=e.target.closest('button');if(!b)return;let i=+(b.dataset.i??b.dataset.confirm??b.dataset.reset??b.dataset.back??b.dataset.review??b.dataset.burn??b.dataset.clear??b.dataset.solution??b.dataset.shot??b.dataset.prev??b.dataset.next);if(!Number.isInteger(i)||i<0||i>=DATA.length)return;let st=states[i],d=DATA[i];if(b.dataset.prev!==undefined){goToQuestion(i-1);return}if(b.dataset.next!==undefined){goToQuestion(i+1<DATA.length?i+1:0);return}if(b.dataset.word!==undefined){if(!started||submitted||st.done||viewed[i]||burned[i])return;let idx=+b.dataset.word,phase=st.phase,arr=st[phase],right=(phase==='syn'?d.syn:d.ant).includes(idx),was=arr.includes(idx);st[phase]=was?arr.filter(x=>x!==idx):[...arr,idx];$('#stage'+i).innerHTML=stageHtml(i);if(navigator.vibrate)navigator.vibrate(right?[35,25,35]:[120,45,120]);beep(right?760:220,right?.07:.14);save();return}if(b.dataset.confirm!==undefined){if(st.phase==='syn'){st.phase='ant';$('#stage'+i).innerHTML=stageHtml(i);save()}else{st.done=true;beep(820,.1);updateUI();save();goToNextQuestion();return}updateUI();save();return}if(b.dataset.back!==undefined){st.phase='syn';$('#stage'+i).innerHTML=stageHtml(i);return}if(b.dataset.reset!==undefined){st[st.phase]=[];$('#stage'+i).innerHTML=stageHtml(i);save();return}if(b.dataset.review!==undefined){review[i]=!review[i];updateUI();save();return}if(b.dataset.clear!==undefined){st.syn=[];st.ant=[];st.phase='syn';st.done=false;$('#stage'+i).innerHTML=stageHtml(i);updateUI();save();return}if(b.dataset.burn!==undefined){if(confirm(`Burn ${d.word}? This word will be locked and count as unanswered.`)){burned[i]=true;updateUI();save();goToNextQuestion()}return}if(b.dataset.solution!==undefined){if(confirm(`Reveal the answer key for ${d.word}? This word will be locked and count as unanswered.`)){viewed[i]=true;updateUI();save();goToNextQuestion()}return}if(b.dataset.shot!==undefined){let c=document.createElement('canvas'),ctx=c.getContext('2d');c.width=1200;c.height=620;ctx.fillStyle='#ffffff';ctx.fillRect(0,0,c.width,c.height);ctx.fillStyle='#14243b';ctx.fillRect(0,0,c.width,110);ctx.fillStyle='#ffffff';ctx.font='bold 34px Arial';ctx.fillText('VOCABULARY REVISION',42,48);ctx.font='24px Arial';ctx.fillText(`WORD ${i+1} — ${d.word}`,42,85);ctx.fillStyle='#172536';ctx.font='bold 26px Arial';ctx.fillText('Meaning',42,160);ctx.font='23px Arial';ctx.fillText(d.meaning,42,200);ctx.font='bold 26px Arial';ctx.fillText('Synonyms',42,270);ctx.font='22px Arial';wrapText(ctx,d.synWords.join(', '),42,310,1100,32);ctx.font='bold 26px Arial';ctx.fillText('Antonyms',42,420);ctx.font='22px Arial';wrapText(ctx,d.antWords.join(', '),42,460,1100,32);let a=document.createElement('a');a.href=c.toDataURL('image/png');a.download=`Vocabulary_${d.word}_Revision.png`;a.click()}});
+$('#submitBtn').onclick=()=>{if(confirm('Submit the test now? You cannot change answers afterwards.'))finish()};
+$('#darkBtn').onclick=()=>{document.body.classList.toggle('dark');$('#darkBtn').textContent=document.body.classList.contains('dark')?'☀':'◐'};$('#soundBtn').onclick=()=>{soundOn=!soundOn;$('#soundBtn').textContent=soundOn?'🔊':'🔇'};$('#fullBtn').onclick=async()=>{try{if(!document.fullscreenElement)await document.documentElement.requestFullscreen();else await document.exitFullscreen()}catch(e){alert('Fullscreen is not supported by this browser.')}};document.addEventListener('fullscreenchange',()=>$('#fullBtn').textContent=document.fullscreenElement?'⤢':'⛶');
+$('#paletteToggle').onclick=()=>{let box=$('#paletteBox');box.classList.toggle('palette-open');$('#paletteToggle').setAttribute('aria-expanded',box.classList.contains('palette-open'))};$('#paletteClose').onclick=()=>$('#paletteBox').classList.remove('palette-open');$('#palette').onclick=e=>{let b=e.target.closest('[data-go]');if(!b)return;$('#paletteBox').classList.remove('palette-open');goToQuestion(+b.dataset.go)};
+document.querySelectorAll('[data-toggle]').forEach(b=>b.onclick=()=>{let p=document.getElementById(b.dataset.toggle);p.classList.toggle('open')});$('#restartBtn').onclick=()=>{if(confirm('Start a fresh attempt?')){localStorage.removeItem(KEY);location.reload()}};$('#startNewBtn').onclick=()=>{if(confirm('Discard the saved attempt and start again?')){localStorage.removeItem(KEY);location.reload()}};
+$('#retakeBtn').onclick=()=>{let area=$('#retakeArea'),keys=Object.keys(notebook);if(!keys.length){area.innerHTML='<p>No mistakes to retake.</p>';return}let i=+keys[0],d=DATA[i],phase='syn',sel={syn:[],ant:[]};function draw(){let right=phase==='syn'?d.syn:d.ant;area.innerHTML=`<div class="section open"><h3>Retake ${esc(d.word)} — ${phase==='syn'?'Synonyms':'Antonyms'}</h3><div class="word-bank">${d.words.map((w,j)=>`<button class="word-chip ${sel[phase].includes(j)?'selected':''}" data-ri="${j}">${esc(w)}</button>`).join('')}</div><div class="word-actions"><button class="word-secondary" id="rclear">Clear</button><button class="word-primary" id="rnext">${phase==='syn'?'Next: antonyms':'Check retake'}</button></div><div id="rmsg"></div></div>`;area.querySelectorAll('[data-ri]').forEach(x=>x.onclick=()=>{let j=+x.dataset.ri;sel[phase]=sel[phase].includes(j)?sel[phase].filter(z=>z!==j):[...sel[phase],j];draw()});$('#rclear').onclick=()=>{sel[phase]=[];draw()};$('#rnext').onclick=()=>{if(phase==='syn'){phase='ant';draw();return}let ms=d.syn.filter(x=>!sel.syn.includes(x)),ws=sel.syn.filter(x=>!d.syn.includes(x)),ma=d.ant.filter(x=>!sel.ant.includes(x)),wa=sel.ant.filter(x=>!d.ant.includes(x));if(!ms.length&&!ws.length&&!ma.length&&!wa.length){delete notebook[i];localStorage.setItem(KEY+'|mistakes',JSON.stringify(notebook));renderNotebook();area.innerHTML='<h3>Retake successful!</h3>';return}notebook[i]={ms,ws,ma,wa,syn:sel.syn,ant:sel.ant,score:scoreStage(sel.syn,d.syn)+scoreStage(sel.ant,d.ant)};localStorage.setItem(KEY+'|mistakes',JSON.stringify(notebook));renderNotebook();$('#rmsg').innerHTML=`<p><b>Still costing marks:</b> ${[...ms,...ws,...ma,...wa].map(x=>esc(d.words[x])).join(', ')}</p>`}}draw()};
+$('#clearNotebook').onclick=()=>{if(confirm('Clear all saved mistakes?')){notebook={};localStorage.removeItem(KEY+'|mistakes');renderNotebook()}};
+restore();try{notebook=JSON.parse(localStorage.getItem(KEY+'|mistakes')||'{}')}catch(e){}render();$('#timer').textContent=fmt(remaining||timeFor('medium'));
+</script>
+</body>
+</html>
